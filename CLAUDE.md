@@ -132,7 +132,7 @@ scripts/match.py            # updates data/clips.json and data splits
 CLAUDE.md                this file (keep it current)
 README.md                human-facing overview, build and add-a-day steps
 src/app.html             the whole app: CSS + JS; placeholders __DATA__, __MATERIALS__, __SHEETS__, __VOCAB__, __VIDEOS__, __BUILT__, __BUILT_ISO__
-data/days/dayNN.json     lesson content, one file per day (Days 3–25 now; no 11, no 21 yet)
+data/days/dayNN.json     lesson content, one file per day (Days 3–27 now; no 11, no 21 yet)
 data/clips.json          per-phrase teacher clips {day: {items: {"block.sec.item": {f,s,e,r,approx?,w?}}, splits}} (match.py)
 data/clips_manual.json   hand-checked clips that override match.py
 data/transcripts/        whisper word timestamps per note (transcribe.py)
@@ -184,6 +184,7 @@ Only when Najeem asks. `python3 scripts/build.py` writes `dist/artifact.html`; p
 
 ## 9. History of Najeem's requests (newest first)
 
+- 2026-12-01: Days 26 (Questions 3 · How many? / How far? · كَمْ, 17 phrases, 2 notes) and 27 (Questions 3 · Where? / How? · وِينْ / كَيْفْ, 21 phrases, 2 notes), with teacher clips + word clips (37 of 38; 10 hand-checked) and 16 new words on Verbs & nouns. Day 26's second note (WA0028) was sent after the activity, so it sits in the same block. The export's two PDFs were already in Materials.
 - 2026-12-01: 🔤 Verbs & nouns page (`#words`): only the verbs (83) and nouns (245) from Days 3–25, Gulf form first, Tamil meaning, memory tricks, days, example phrase and teacher word clip; searchable.
 - 2026-12-01: Activity tracker page (`#tracker`): tick, for each lesson day, listened / learned / said out loud / activity / quiz / revised; dates kept in the browser.
 - 2026-11-25: Day 25 (They were · هُمْ كَانُوا / We were · إِحْنَا كِنَّا, 14 phrases, 2 notes, 13 teacher clips + word clips; 5 hand-checked in clips_manual.json); live-class PDF "Question Words in Spoken Arabic" (25 Nov) in Materials, with 1 Cheat sheet (Question words) and 2 On the go sheets (question examples).

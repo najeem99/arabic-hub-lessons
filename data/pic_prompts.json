@@ -4,6 +4,366 @@
  "rule": "Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
  "phrases": [
   {
+   "key": "27.0.0.0",
+   "file": "d27-0-0-0.webp",
+   "day": 27,
+   "ar": "وِينْ إِنْتْ يَا خَالِدْ؟",
+   "ten": "Wein inth ya Khālid?",
+   "en": "Where are you, Khalid?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"Where are you, Khalid?\" (Gulf Arabic: Wein inth ya Khālid?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.0.0.1",
+   "file": "d27-0-0-1.webp",
+   "day": 27,
+   "ar": "وِينْ وَضَعْتِي الْجَوَّالْ؟",
+   "ten": "Wein wadha'thi al-jawwāl?",
+   "en": "Where did you put the mobile?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"Where did you put the mobile?\" (Gulf Arabic: Wein wadha'thi al-jawwāl?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.0.0.2",
+   "file": "d27-0-0-2.webp",
+   "day": 27,
+   "ar": "وِينْ بَيْتْكُمْ؟",
+   "ten": "Wein baithkum?",
+   "en": "Where is your home?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"Where is your home?\" (Gulf Arabic: Wein baithkum?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.0.0.3",
+   "file": "d27-0-0-3.webp",
+   "day": 27,
+   "ar": "وِينْ الْمَطْعَمْ؟",
+   "ten": "Wein al-mat'am?",
+   "en": "Where is the restaurant?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"Where is the restaurant?\" (Gulf Arabic: Wein al-mat'am?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.0.0.4",
+   "file": "d27-0-0-4.webp",
+   "day": 27,
+   "ar": "فُنْدُقْ",
+   "ten": "Fundug",
+   "en": "Hotel",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"Hotel\" (Gulf Arabic: Fundug). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.0.0.5",
+   "file": "d27-0-0-5.webp",
+   "day": 27,
+   "ar": "وِينْ الْكَمَّامَة يَا عَمّْ؟",
+   "ten": "Wein al-kammāma ya 'amm?",
+   "en": "Where is the mask, uncle?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"Where is the mask, uncle?\" (Gulf Arabic: Wein al-kammāma ya 'amm?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.0.0.6",
+   "file": "d27-0-0-6.webp",
+   "day": 27,
+   "ar": "وِينْ تِشْتَغِلْ؟",
+   "ten": "Wein tishtaghil?",
+   "en": "Where do you work?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"Where do you work?\" (Gulf Arabic: Wein tishtaghil?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.0.0.7",
+   "file": "d27-0-0-7.webp",
+   "day": 27,
+   "ar": "وِينْ الْبِيزَاتْ؟",
+   "ten": "Wein al-beezāt?",
+   "en": "Where is the cash?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"Where is the cash?\" (Gulf Arabic: Wein al-beezāt?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.0.0.8",
+   "file": "d27-0-0-8.webp",
+   "day": 27,
+   "ar": "وِينْ دَوَامَكْ؟",
+   "ten": "Wein dawāmak?",
+   "en": "Where is your job?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"Where is your job?\" (Gulf Arabic: Wein dawāmak?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.0.0.9",
+   "file": "d27-0-0-9.webp",
+   "day": 27,
+   "ar": "وِينَكْ يَا عُمْرِي؟",
+   "ten": "Weinak ya umri?",
+   "en": "Where are you, my dear?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"Where are you, my dear?\" (Gulf Arabic: Weinak ya umri?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.0.0.10",
+   "file": "d27-0-0-10.webp",
+   "day": 27,
+   "ar": "وِينْ رُحْتُوا يَا رِجَالْ؟",
+   "ten": "Wein ruhthu ya rijāl?",
+   "en": "Where did you go, men?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"Where did you go, men?\" (Gulf Arabic: Wein ruhthu ya rijāl?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.0.0.11",
+   "file": "d27-0-0-11.webp",
+   "day": 27,
+   "ar": "وِينْ مَرْكَزْ الشُّرْطَة؟",
+   "ten": "Wein markaz ash-shurta?",
+   "en": "Where is the police station?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"Where is the police station?\" (Gulf Arabic: Wein markaz ash-shurta?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.1.0.0",
+   "file": "d27-1-0-0.webp",
+   "day": 27,
+   "ar": "كَيْفْ كَانَتْ الْإِجَازَة؟",
+   "ten": "Keif kānath al-ijāza?",
+   "en": "How was the vacation?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"How was the vacation?\" (Gulf Arabic: Keif kānath al-ijāza?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.1.0.1",
+   "file": "d27-1-0-1.webp",
+   "day": 27,
+   "ar": "كَيْفْ كَانَتْ الرِّحْلَة؟",
+   "ten": "Keif kānath ar-rihla?",
+   "en": "How was the trip?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"How was the trip?\" (Gulf Arabic: Keif kānath ar-rihla?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.1.0.2",
+   "file": "d27-1-0-2.webp",
+   "day": 27,
+   "ar": "كَيْفْ وَصَلْتْ هِنِي؟",
+   "ten": "Keif wasalth hini?",
+   "en": "How did you get here?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"How did you get here?\" (Gulf Arabic: Keif wasalth hini?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.1.0.3",
+   "file": "d27-1-0-3.webp",
+   "day": 27,
+   "ar": "كَيْفْ أَحْصُلْ الْوَظِيفَة؟",
+   "ten": "Keif ahsul al-wadheefa?",
+   "en": "How do I get the job?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"How do I get the job?\" (Gulf Arabic: Keif ahsul al-wadheefa?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.1.0.4",
+   "file": "d27-1-0-4.webp",
+   "day": 27,
+   "ar": "كَيْفْ تَرَى نَفْسَكْ؟",
+   "ten": "Keif tara nafsak?",
+   "en": "How do you see yourself?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"How do you see yourself?\" (Gulf Arabic: Keif tara nafsak?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.1.0.5",
+   "file": "d27-1-0-5.webp",
+   "day": 27,
+   "ar": "كَيْفْ تِقْدَرْ تْسَوِّي كِذَا؟",
+   "ten": "Keif tegdar tesawwi kidha?",
+   "en": "How can you do that?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"How can you do that?\" (Gulf Arabic: Keif tegdar tesawwi kidha?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.1.0.6",
+   "file": "d27-1-0-6.webp",
+   "day": 27,
+   "ar": "كَيْفْ أَرُوحْ إِلَى الْمَطَارْ؟",
+   "ten": "Keif arooh ilal matār?",
+   "en": "How do I go to the airport?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"How do I go to the airport?\" (Gulf Arabic: Keif arooh ilal matār?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.1.0.7",
+   "file": "d27-1-0-7.webp",
+   "day": 27,
+   "ar": "كَيْفْ أَقْدَرْ أَتْحَمَّلْ؟",
+   "ten": "Keif agdar at-hammal?",
+   "en": "How can I afford it?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"How can I afford it?\" (Gulf Arabic: Keif agdar at-hammal?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "27.1.0.8",
+   "file": "d27-1-0-8.webp",
+   "day": 27,
+   "ar": "كَيْفْ تْسِيرِينْ إِلَى دُبَيّْ مُولْ؟",
+   "ten": "Keif tseereen ila Dubai Mall?",
+   "en": "How are you going to the Dubai Mall?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · Where? / How?): the speaker says \"How are you going to the Dubai Mall?\" (Gulf Arabic: Keif tseereen ila Dubai Mall?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.1.0",
+   "file": "d26-0-1-0.webp",
+   "day": 26,
+   "ar": "كَمْ عُمْرَكْ؟",
+   "ten": "Kam umrak?",
+   "en": "How old are you?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How old are you?\" (Gulf Arabic: Kam umrak?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.1.1",
+   "file": "d26-0-1-1.webp",
+   "day": 26,
+   "ar": "كَمْ سِعْرْ هَذَا؟",
+   "ten": "Kam si'r hādha?",
+   "en": "How much is this?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How much is this?\" (Gulf Arabic: Kam si'r hādha?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.1.2",
+   "file": "d26-0-1-2.webp",
+   "day": 26,
+   "ar": "كَمْ رَاتِبَكْ؟",
+   "ten": "Kam rātibak?",
+   "en": "How much is your salary?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How much is your salary?\" (Gulf Arabic: Kam rātibak?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.1.3",
+   "file": "d26-0-1-3.webp",
+   "day": 26,
+   "ar": "كَمْ سَنَة إِنْتْ فِي الْخَلِيجْ؟",
+   "ten": "Kam sana inth fil khaleej?",
+   "en": "How many years have you been in the Gulf?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How many years have you been in the Gulf?\" (Gulf Arabic: Kam sana inth fil khaleej?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.1.4",
+   "file": "d26-0-1-4.webp",
+   "day": 26,
+   "ar": "بِكَمْ اشْتَرَيْتْ؟",
+   "ten": "Bikam ishtaraith?",
+   "en": "How much did you buy it for?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How much did you buy it for?\" (Gulf Arabic: Bikam ishtaraith?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.2.0",
+   "file": "d26-0-2-0.webp",
+   "day": 26,
+   "ar": "كَمْ بَعِيدْ إِلَى مَحَطَّةْ الْقِطَارْ؟",
+   "ten": "Kam ba'eed ila mahattal githār?",
+   "en": "How far is it to the train station?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How far is it to the train station?\" (Gulf Arabic: Kam ba'eed ila mahattal githār?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.2.1",
+   "file": "d26-0-2-1.webp",
+   "day": 26,
+   "ar": "كَمْ الْمَسَافَة إِلَى الْمَطَارْ؟",
+   "ten": "Kamil masāfa ilal matār?",
+   "en": "How far is it to the airport?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How far is it to the airport?\" (Gulf Arabic: Kamil masāfa ilal matār?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.2.2",
+   "file": "d26-0-2-2.webp",
+   "day": 26,
+   "ar": "كَمْ بَعِيدْ مِنْ هِنِي إِلَى الْمُسْتَشْفَى؟",
+   "ten": "Kam ba'eed min hini ilal mustashfa?",
+   "en": "How far is it from here to the hospital?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How far is it from here to the hospital?\" (Gulf Arabic: Kam ba'eed min hini ilal mustashfa?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.3.0",
+   "file": "d26-0-3-0.webp",
+   "day": 26,
+   "ar": "كَمْ الْإِيجَارْ؟",
+   "ten": "Kamil eejār?",
+   "en": "How much is the rent?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How much is the rent?\" (Gulf Arabic: Kamil eejār?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.3.1",
+   "file": "d26-0-3-1.webp",
+   "day": 26,
+   "ar": "كَمْ سِعْرْ الْغُرْفَة؟",
+   "ten": "Kam si'rul ghurfa?",
+   "en": "How much is the room rate?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How much is the room rate?\" (Gulf Arabic: Kam si'rul ghurfa?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.3.2",
+   "file": "d26-0-3-2.webp",
+   "day": 26,
+   "ar": "كَمْ رَقْمْ الْمَبْنَى؟",
+   "ten": "Kam ragmul mabna?",
+   "en": "What is the building number?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"What is the building number?\" (Gulf Arabic: Kam ragmul mabna?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.3.3",
+   "file": "d26-0-3-3.webp",
+   "day": 26,
+   "ar": "كَمْ وَاحِدْ كِيلُو دْيَايْ؟",
+   "ten": "Kam wāhid kilo diyāy?",
+   "en": "How much is one kilo of chicken?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How much is one kilo of chicken?\" (Gulf Arabic: Kam wāhid kilo diyāy?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.3.4",
+   "file": "d26-0-3-4.webp",
+   "day": 26,
+   "ar": "كَمْ الْفَاتُورَة؟",
+   "ten": "Kamil fātoora?",
+   "en": "How much is the bill?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How much is the bill?\" (Gulf Arabic: Kamil fātoora?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.3.5",
+   "file": "d26-0-3-5.webp",
+   "day": 26,
+   "ar": "كَمْ بَاقِي؟",
+   "ten": "Kam bāgi?",
+   "en": "How much is left?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"How much is left?\" (Gulf Arabic: Kam bāgi?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "26.0.3.6",
+   "file": "d26-0-3-6.webp",
+   "day": 26,
+   "ar": "كَمْ رَقْمْ الشَّارِعْ؟",
+   "ten": "Kam ragmush shāri'?",
+   "en": "What is the street number?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Questions 3 · How many? / How far?): the speaker says \"What is the street number?\" (Gulf Arabic: Kam ragmush shāri'?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
    "key": "25.0.0.0",
    "file": "d25-0-0-0.webp",
    "day": 25,
@@ -4765,6 +5125,92 @@
   }
  ],
  "sheets": [
+  {
+   "keys": [
+    "27.0.0.0",
+    "27.0.0.1",
+    "27.0.0.2",
+    "27.0.0.3"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"Where are you, Khalid?\" (Gulf Arabic: Wein inth ya Khālid?). PANEL 2: the speaker says \"Where did you put the mobile?\" (Gulf Arabic: Wein wadha'thi al-jawwāl?). PANEL 3: the speaker says \"Where is your home?\" (Gulf Arabic: Wein baithkum?). PANEL 4: the speaker says \"Where is the restaurant?\" (Gulf Arabic: Wein al-mat'am?). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "27.0.0.4",
+    "27.0.0.5",
+    "27.0.0.6",
+    "27.0.0.7"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"Hotel\" (Gulf Arabic: Fundug). PANEL 2: the speaker says \"Where is the mask, uncle?\" (Gulf Arabic: Wein al-kammāma ya 'amm?). PANEL 3: the speaker says \"Where do you work?\" (Gulf Arabic: Wein tishtaghil?). PANEL 4: the speaker says \"Where is the cash?\" (Gulf Arabic: Wein al-beezāt?). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "27.0.0.8",
+    "27.0.0.9",
+    "27.0.0.10",
+    "27.0.0.11"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"Where is your job?\" (Gulf Arabic: Wein dawāmak?). PANEL 2: the speaker says \"Where are you, my dear?\" (Gulf Arabic: Weinak ya umri?). PANEL 3: the speaker says \"Where did you go, men?\" (Gulf Arabic: Wein ruhthu ya rijāl?). PANEL 4: the speaker says \"Where is the police station?\" (Gulf Arabic: Wein markaz ash-shurta?). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "27.1.0.0",
+    "27.1.0.1",
+    "27.1.0.2",
+    "27.1.0.3"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"How was the vacation?\" (Gulf Arabic: Keif kānath al-ijāza?). PANEL 2: the speaker says \"How was the trip?\" (Gulf Arabic: Keif kānath ar-rihla?). PANEL 3: the speaker says \"How did you get here?\" (Gulf Arabic: Keif wasalth hini?). PANEL 4: the speaker says \"How do I get the job?\" (Gulf Arabic: Keif ahsul al-wadheefa?). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "27.1.0.4",
+    "27.1.0.5",
+    "27.1.0.6",
+    "27.1.0.7"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"How do you see yourself?\" (Gulf Arabic: Keif tara nafsak?). PANEL 2: the speaker says \"How can you do that?\" (Gulf Arabic: Keif tegdar tesawwi kidha?). PANEL 3: the speaker says \"How do I go to the airport?\" (Gulf Arabic: Keif arooh ilal matār?). PANEL 4: the speaker says \"How can I afford it?\" (Gulf Arabic: Keif agdar at-hammal?). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "27.1.0.8"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 1 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"How are you going to the Dubai Mall?\" (Gulf Arabic: Keif tseereen ila Dubai Mall?). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "26.0.1.0",
+    "26.0.1.1",
+    "26.0.1.2",
+    "26.0.1.3"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"How old are you?\" (Gulf Arabic: Kam umrak?). PANEL 2: the speaker says \"How much is this?\" (Gulf Arabic: Kam si'r hādha?). PANEL 3: the speaker says \"How much is your salary?\" (Gulf Arabic: Kam rātibak?). PANEL 4: the speaker says \"How many years have you been in the Gulf?\" (Gulf Arabic: Kam sana inth fil khaleej?). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "26.0.1.4",
+    "26.0.2.0",
+    "26.0.2.1",
+    "26.0.2.2"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"How much did you buy it for?\" (Gulf Arabic: Bikam ishtaraith?). PANEL 2: the speaker says \"How far is it to the train station?\" (Gulf Arabic: Kam ba'eed ila mahattal githār?). PANEL 3: the speaker says \"How far is it to the airport?\" (Gulf Arabic: Kamil masāfa ilal matār?). PANEL 4: the speaker says \"How far is it from here to the hospital?\" (Gulf Arabic: Kam ba'eed min hini ilal mustashfa?). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "26.0.3.0",
+    "26.0.3.1",
+    "26.0.3.2",
+    "26.0.3.3"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"How much is the rent?\" (Gulf Arabic: Kamil eejār?). PANEL 2: the speaker says \"How much is the room rate?\" (Gulf Arabic: Kam si'rul ghurfa?). PANEL 3: the speaker says \"What is the building number?\" (Gulf Arabic: Kam ragmul mabna?). PANEL 4: the speaker says \"How much is one kilo of chicken?\" (Gulf Arabic: Kam wāhid kilo diyāy?). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "26.0.3.4",
+    "26.0.3.5",
+    "26.0.3.6"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 3 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"How much is the bill?\" (Gulf Arabic: Kamil fātoora?). PANEL 2: the speaker says \"How much is left?\" (Gulf Arabic: Kam bāgi?). PANEL 3: the speaker says \"What is the street number?\" (Gulf Arabic: Kam ragmush shāri'?). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
   {
    "keys": [
     "25.0.0.0",

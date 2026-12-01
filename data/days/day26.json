@@ -1,0 +1,616 @@
+{
+ "day": 26,
+ "icon": "question",
+ "title": "Questions 3 · How many? / How far?",
+ "arTitle": "كَمْ؟ · كَمْ بَعِيدْ؟",
+ "ta": "கேள்விகள் 3 · எத்தனை? / எவ்வளவு தூரம்?",
+ "keys": [
+  "كَمْ سِعْرْ هَذَا؟",
+  "كَمْ رَاتِبَكْ؟",
+  "كَمْ بَعِيدْ إِلَى مَحَطَّةْ الْقِطَارْ؟",
+  "كَمْ الْفَاتُورَة؟",
+  "كَمْ بَاقِي؟"
+ ],
+ "activity": {
+  "items": [
+   {
+    "ta": "மீதம் எவ்வளவு இருக்கிறது?",
+    "en": "How much is left?"
+   },
+   {
+    "ta": "உங்களுக்கு எத்தனை குழந்தைகள் இருக்கிறார்கள்?",
+    "en": "How many children do you have?"
+   },
+   {
+    "ta": "நீங்கள் நிறுவனத்தில் சேர்ந்தீர்களா? சம்பளம் எவ்வளவு?",
+    "en": "Did you join the company? How much is the salary?"
+   },
+   {
+    "ta": "இங்கிருந்து பிளாட்டுக்கு எவ்வளவு தூரம் இருக்கிறது? மிகவும் சமீபமாக இருக்கிறது.",
+    "en": "How far is it from here to the flat? It's very near."
+   },
+   {
+    "ta": "ஒரு சாலட்டின்(Salad) விலை எவ்வளவு?",
+    "en": "How much is one salad?"
+   }
+  ],
+  "hint": "كَمْ بَاقِي؟; كَمْ وَلَدْ عِنْدَكْ؟ (Day 15) or الْعِيَالْ (the kids); شَرِكَة (company) + كَمْ رَاتِبَكْ؟ / كَمْ الرَّاتِبْ؟; كَمْ بَعِيدْ مِنْ هِنِي إِلَى …؟ + قَرِيبْ وَايِدْ (very near); كَمْ سِعْرْ وَاحِدْ سَلَطَة؟"
+ },
+ "blocks": [
+  {
+   "audio": [
+    "AUD-20261128-WA0027.mp3",
+    "AUD-20261128-WA0028.mp3"
+   ],
+   "sections": [
+    {
+     "title": "1. How many? / How far?",
+     "ar": "كَمْ · كَمْ بَعِيدْ",
+     "ta": "எத்தனை / எவ்வளவு தூரம்",
+     "grid": true,
+     "note": "كَمْ (kam) = how many / how much. كَمْ بَعِيدْ (kam ba'eed) or كَمْ الْمَسَافَة (kamil masāfa) = how far. Before الْـ, كَمْ is said kamil: كَمْ الْإِيجَارْ = Kamil eejār.",
+     "items": [
+      {
+       "key": true,
+       "ar": "كَمْ",
+       "ten": "Kam",
+       "tta": "கம்",
+       "en": "How many / How much",
+       "tm": "எத்தனை / எவ்வளவு",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ]
+       ],
+       "wa": {
+        "ar": "كم",
+        "lines": [
+         "(கம்)",
+         "(Kam)",
+         "How many",
+         "எத்தனை"
+        ]
+       }
+      },
+      {
+       "key": true,
+       "ar": "كَمْ بَعِيدْ / مَسَافَة",
+       "ten": "Kam ba'eed / masāfa",
+       "tta": "கம் பஈத் / மசாஃபா",
+       "en": "How far",
+       "tm": "எவ்வளவு தூரம்",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ],
+        [
+         "بَعِيدْ",
+         "far"
+        ],
+        [
+         "مَسَافَة",
+         "distance (كَمْ الْمَسَافَة = how far)"
+        ]
+       ],
+       "wa": {
+        "ar": "كم بعيد / مسافة",
+        "lines": [
+         "(கம் பஈத் / மசாஃபா)",
+         "(Kam ba'eed/ masafah)",
+         "How far",
+         "எவ்வளவு தூரம்"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "2. How much? How many?",
+     "ar": "كَمْ؟",
+     "ta": "எவ்வளவு? எத்தனை?",
+     "items": [
+      {
+       "ar": "كَمْ [r:عُمْرَكْ|عُمْرِجْ]؟",
+       "ten": "Kam [r:umrak|umrach]?",
+       "tta": "கம் [r:உம்ரக்|உம்ரிச்]",
+       "en": "How old are you?",
+       "tm": "உன் வயது எத்தனை?",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ],
+        [
+         "[r:عُمْرَكْ]",
+         "your age (to a man; عُمُرْ = age, life)"
+        ],
+        [
+         "[r:عُمْرِجْ]",
+         "your age (to a woman, Gulf ـِجْ)"
+        ]
+       ],
+       "wa": {
+        "ar": "كم عمرك؟",
+        "lines": [
+         "(கம் உம்ரக்)",
+         "(Kam umrak)",
+         "How old are you?",
+         "உன் வயது எத்தனை?"
+        ]
+       }
+      },
+      {
+       "key": true,
+       "ar": "كَمْ سِعْرْ هَذَا؟",
+       "ten": "Kam si'r hādha?",
+       "tta": "கம் சிஃர் ஹாதா",
+       "en": "How much is this?",
+       "tm": "இதன் விலை எவ்வளவு?",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ],
+        [
+         "سِعْرْ",
+         "price (of)"
+        ],
+        [
+         "هَذَا",
+         "this"
+        ]
+       ],
+       "wa": {
+        "ar": "كم سعر هذا؟",
+        "lines": [
+         "(கம் சிஃர் ஹாதா)",
+         "(Kam si'qr hāda)",
+         "How much is this?",
+         "இதன் விலை எவ்வளவு?"
+        ]
+       }
+      },
+      {
+       "key": true,
+       "ar": "كَمْ رَاتِبَكْ؟",
+       "ten": "Kam rātibak?",
+       "tta": "கம் ராதிபக்",
+       "en": "How much is your salary?",
+       "tm": "உனது சம்பளம் எவ்வளவு?",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ],
+        [
+         "رَاتِبَكْ",
+         "your salary (رَاتِبْ salary + ـَكْ your)"
+        ]
+       ],
+       "wa": {
+        "ar": "كم راتبك؟",
+        "lines": [
+         "(கம் ராதிபக்)",
+         "(Kam ratibak)",
+         "How much is your salary?",
+         "உனது சம்பளம் எவ்வளவு?"
+        ]
+       }
+      },
+      {
+       "ar": "كَمْ سَنَة إِنْتْ فِي الْخَلِيجْ؟",
+       "ten": "Kam sana inth fil khaleej?",
+       "tta": "கம் சனா இன்த் ஃபில் ஹலீஜ்",
+       "en": "How many years have you been in the Gulf?",
+       "tm": "நீ எத்தனை வருடங்களாக அரபுநாட்டில் இருந்துவருகிறாய்?",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ],
+        [
+         "سَنَة",
+         "year"
+        ],
+        [
+         "إِنْتْ",
+         "you (man; Gulf)"
+        ],
+        [
+         "فِي",
+         "in"
+        ],
+        [
+         "الْخَلِيجْ",
+         "the Gulf (خ = kh)"
+        ]
+       ],
+       "wa": {
+        "ar": "كم سنة إنت في الخليج؟",
+        "lines": [
+         "(கம் சனா இன்த் ஃபில் ஹலீஜ்)",
+         "(Kam sanah inth fil khaleej)",
+         "How many years are you in the Gulf?",
+         "நீ எத்தனை வருடங்களாக அரபுநாட்டில் இருந்துவருகிறாய்?"
+        ]
+       }
+      },
+      {
+       "ar": "بِكَمْ اشْتَرَيْتْ؟",
+       "ten": "Bikam ishtaraith?",
+       "tta": "பிகம் இஷ்தரைத்",
+       "en": "How much did you buy it for?",
+       "tm": "எவ்வளவு விலைக்கு நீ வாங்கினாய்?",
+       "w": [
+        [
+         "بِكَمْ",
+         "for how much (بِـ for + كَمْ)"
+        ],
+        [
+         "اشْتَرَيْتْ",
+         "you bought"
+        ]
+       ],
+       "wa": {
+        "ar": "بكم اشتريت؟",
+        "lines": [
+         "(பிகம் இஷ்தரைத்)",
+         "(Bikam istaraith )",
+         "How much did you buy?",
+         "எவ்வளவு விலைக்கு நீ வாங்கினாய்?"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "3. How far?",
+     "ar": "كَمْ بَعِيدْ؟",
+     "ta": "எவ்வளவு தூரம்?",
+     "items": [
+      {
+       "key": true,
+       "ar": "كَمْ بَعِيدْ إِلَى مَحَطَّةْ الْقِطَارْ؟",
+       "ten": "Kam ba'eed ila mahattal githār?",
+       "tta": "கம் பஈத் இலா மஹத்தல் கிதார்",
+       "en": "How far is it to the train station?",
+       "tm": "இங்கிருந்து ரயில் நிலையத்திற்கு எவ்வளவு தூரம் இருக்கிறது?",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ],
+        [
+         "بَعِيدْ",
+         "far"
+        ],
+        [
+         "إِلَى",
+         "to"
+        ],
+        [
+         "مَحَطَّةْ",
+         "station (of)"
+        ],
+        [
+         "الْقِطَارْ",
+         "the train (ق = g: githār)"
+        ]
+       ],
+       "wa": {
+        "ar": "كم بعيد إلى محطة القطار؟",
+        "lines": [
+         "(கம் பஈத் இலா மஹத்தல் கிதார்)",
+         "(Kam ba'eed ila mahattal githar)",
+         "How far is it to the train station?",
+         "இங்கிருந்து ரயில் நிலையத்திற்கு எவ்வளவு தூரம் இருக்கிறது?"
+        ]
+       }
+      },
+      {
+       "ar": "كَمْ الْمَسَافَة إِلَى الْمَطَارْ؟",
+       "ten": "Kamil masāfa ilal matār?",
+       "tta": "கமில் மசாஃபா இலல் மதார்",
+       "en": "How far is it to the airport?",
+       "tm": "விமானநிலையத்திற்கு எவ்வளவு தூரம் இருக்கிறது?",
+       "w": [
+        [
+         "كَمْ",
+         "how much (كَمْ الْـ is said kamil)"
+        ],
+        [
+         "الْمَسَافَة",
+         "the distance"
+        ],
+        [
+         "إِلَى",
+         "to (إِلَى الْـ is said ilal)"
+        ],
+        [
+         "الْمَطَارْ",
+         "the airport"
+        ]
+       ],
+       "wa": {
+        "ar": "كم المسافه إلى المطار؟",
+        "lines": [
+         "( கமில் முஸாஃபா இலல் மதார்)",
+         "(Kamil masafa ilal matar)",
+         "How far is it to the airport?",
+         "விமானநிலையத்திற்கு எவ்வளவு தூரம் இருக்கிறது?"
+        ]
+       }
+      },
+      {
+       "ar": "كَمْ بَعِيدْ مِنْ هِنِي إِلَى الْمُسْتَشْفَى؟",
+       "ten": "Kam ba'eed min hini ilal mustashfa?",
+       "tta": "கம் பஈத் மின் ஹினீ இலல் முஸ்தஷ்ஃபா",
+       "en": "How far is it from here to the hospital?",
+       "tm": "இங்கிருந்து மருத்துவமனைக்கு எவ்வளவு தூரம் இருக்கிறது?",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ],
+        [
+         "بَعِيدْ",
+         "far"
+        ],
+        [
+         "مِنْ",
+         "from"
+        ],
+        [
+         "هِنِي",
+         "here (Gulf)"
+        ],
+        [
+         "إِلَى",
+         "to (إِلَى الْـ is said ilal)"
+        ],
+        [
+         "الْمُسْتَشْفَى",
+         "the hospital"
+        ]
+       ],
+       "wa": {
+        "ar": "كم بعيد من هني إلى المستشفى؟",
+        "lines": [
+         "( கம் பஈத் மின் ஹீனீ இலல் முஸ்தஷ்ஃபா)",
+         "(Kam ba'eed min hini ilal Mustashfa)",
+         "How far from here to the hospital?",
+         "இங்கிருந்து மருத்துவமணைக்கு எவ்வளவு தூரம் இருக்கிறது?"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": "4. Rent, bills and numbers",
+     "ar": "كَمْ الْـ…؟",
+     "ta": "வாடகை, பில், எண்",
+     "items": [
+      {
+       "ar": "كَمْ الْإِيجَارْ؟",
+       "ten": "Kamil eejār?",
+       "tta": "கமில் ஈஜார்",
+       "en": "How much is the rent?",
+       "tm": "வாடகை எவ்வளவு?",
+       "w": [
+        [
+         "كَمْ",
+         "how much (كَمْ الْـ is said kamil)"
+        ],
+        [
+         "الْإِيجَارْ",
+         "the rent"
+        ]
+       ],
+       "wa": {
+        "ar": "كم الايجار؟",
+        "lines": [
+         "(கமில் ஈஜார்)",
+         "(Kamil eejar)",
+         "How much is the rent?",
+         "வாடகை எவ்வளவு?"
+        ]
+       }
+      },
+      {
+       "ar": "كَمْ سِعْرْ الْغُرْفَة؟",
+       "ten": "Kam si'rul ghurfa?",
+       "tta": "கம் சிஃருல் குர்ஃபா",
+       "en": "How much is the room rate?",
+       "tm": "அறையின் விலை எவ்வளவு?",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ],
+        [
+         "سِعْرْ",
+         "price (of)"
+        ],
+        [
+         "الْغُرْفَة",
+         "the room"
+        ]
+       ],
+       "wa": {
+        "ar": "كم سعر الغرفة؟",
+        "lines": [
+         "(கம் ஷிஃருல் குர்ஃபா)",
+         "(Kam si'qrul gurfa)",
+         "How much is the room rate?",
+         "அறையின் விலை எவ்வளவு?"
+        ]
+       }
+      },
+      {
+       "ar": "كَمْ رَقْمْ [r:الْمَبْنَى|الْعِمَارَة|الْبِنَايَة]؟",
+       "ten": "Kam ragmul [r:mabna|imāra|banāya]?",
+       "tta": "கம் ரக்முல் [r:மப்னா|இமாரா|பனாயா]",
+       "en": "What is the building number?",
+       "tm": "இந்த கட்டிடத்தின் எண் என்ன?",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ],
+        [
+         "رَقْمْ",
+         "number (of) (ق = g: ragm)"
+        ],
+        [
+         "[r:الْمَبْنَى]",
+         "the building"
+        ],
+        [
+         "[r:الْعِمَارَة]",
+         "the building (block of flats)"
+        ],
+        [
+         "[r:الْبِنَايَة]",
+         "the building"
+        ]
+       ],
+       "wa": {
+        "ar": "كم رقم المبنى/العمارة/البناية؟",
+        "lines": [
+         "(கம் ரக்முல் மப்னா / அல் இமாரா / அல் பனாயா)",
+         "(Kam ragmul mabna/Al-Emara/ Al-Banaya)",
+         "What is the building number?",
+         "இந்த கட்டிடத்தின் எண் என்ன?"
+        ]
+       }
+      },
+      {
+       "ar": "كَمْ وَاحِدْ كِيلُو [r:دْيَايْ|دَجَاجْ]؟",
+       "ten": "Kam wāhid kilo [r:diyāy|dajjāj]?",
+       "tta": "கம் வாஹித் கீலோ [r:தியாய்|தஜ்ஜாஜ்]",
+       "en": "How much is one kilo of chicken?",
+       "tm": "ஒரு கிலோ சிக்கனின் விலை எவ்வளவு?",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ],
+        [
+         "وَاحِدْ",
+         "one"
+        ],
+        [
+         "كِيلُو",
+         "kilo"
+        ],
+        [
+         "[r:دْيَايْ]",
+         "chicken (Emirati, ج→ي)"
+        ],
+        [
+         "[r:دَجَاجْ]",
+         "chicken (lesson word)"
+        ]
+       ],
+       "wa": {
+        "ar": "كم واحد كيلو دجاج ؟",
+        "lines": [
+         "(கம் வாஹித் கீலோ தஜ்ஜாஜ்)",
+         "Kam wahid kilo dajjaj)",
+         "How much is one kilo of chicken?",
+         "ஒரு கிலோ சிக்கனின் விலை எவ்வளவு?"
+        ]
+       }
+      },
+      {
+       "key": true,
+       "ar": "كَمْ الْفَاتُورَة؟",
+       "ten": "Kamil fātoora?",
+       "tta": "கமில் ஃபாதூரா",
+       "en": "How much is the bill?",
+       "tm": "பில் எவ்வளவு?",
+       "w": [
+        [
+         "كَمْ",
+         "how much (كَمْ الْـ is said kamil)"
+        ],
+        [
+         "الْفَاتُورَة",
+         "the bill"
+        ]
+       ],
+       "wa": {
+        "ar": "كم الفاتورة؟",
+        "lines": [
+         "(கமில் ஃபாதூரா)",
+         "(Kamil fatoorah)",
+         "How much is the bill?",
+         "பில் எவ்வளவு?"
+        ]
+       }
+      },
+      {
+       "key": true,
+       "ar": "كَمْ بَاقِي؟",
+       "ten": "Kam bāgi?",
+       "tta": "கம் பாகீ",
+       "en": "How much is left?",
+       "tm": "எவ்வளவு மீதம் இருக்கிறது?",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ],
+        [
+         "بَاقِي",
+         "left / remaining (ق = g: bāgi)"
+        ]
+       ],
+       "wa": {
+        "ar": "كم باقي؟",
+        "lines": [
+         "(கம் பாகீ)",
+         "(Kam bagi)",
+         "How much is left?",
+         "எவ்வளவு மீதம் இருக்கிறது?"
+        ]
+       }
+      },
+      {
+       "ar": "كَمْ رَقْمْ الشَّارِعْ؟",
+       "ten": "Kam ragmush shāri'?",
+       "tta": "கம் ரக்முஷ் ஷாரிஃ",
+       "en": "What is the street number?",
+       "tm": "தெருவின் எண் என்ன?",
+       "w": [
+        [
+         "كَمْ",
+         "how many / how much"
+        ],
+        [
+         "رَقْمْ",
+         "number (of) (ق = g)"
+        ],
+        [
+         "الشَّارِعْ",
+         "the street"
+        ]
+       ],
+       "wa": {
+        "ar": "كم رقم الشارع؟",
+        "lines": [
+         "( கம் ரக்முஷ் ஷாரிஃ)",
+         "(Kam ragmush shari'q)",
+         "What is the street number?",
+         "தெருவின் எண் என்ன?"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

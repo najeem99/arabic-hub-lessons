@@ -135,6 +135,16 @@
     "ar": "رَايْحِينْ",
     "ten": "rāyheen",
     "en": "going (group; lesson ذَاهِبُونْ)"
+   },
+   {
+    "ar": "أَرُوحْ",
+    "ten": "arooh",
+    "en": "I go"
+   },
+   {
+    "ar": "رُحْتُوا",
+    "ten": "ruhtu",
+    "en": "you (all) went"
    }
   ],
   "trick": "rooh = Tamil \"ரூட்\" (route): take the route and go.",
@@ -220,6 +230,15 @@
   "m": [
    "رِجَعْتْ"
   ]
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "وَصَلْتْ",
+  "ten": "wasalt",
+  "tta": "வசல்த்",
+  "en": "you arrived / reached",
+  "tm": "நீ வந்து சேர்ந்தாய்"
  },
  {
   "k": "v",
@@ -814,6 +833,15 @@
  {
   "k": "v",
   "g": "See, know & think",
+  "ar": "تَرَى",
+  "ten": "tara",
+  "tta": "தரா",
+  "en": "you see (Gulf usually تْشُوفْ)",
+  "tm": "நீ பார்க்கிறாய்"
+ },
+ {
+  "k": "v",
+  "g": "See, know & think",
   "ar": "أَدْرِي",
   "ten": "adri",
   "tta": "அத்ரி",
@@ -967,6 +995,11 @@
     "ar": "يِقْدَرْ",
     "ten": "yigdar",
     "en": "he can"
+   },
+   {
+    "ar": "تِقْدَرْ",
+    "ten": "tegdar",
+    "en": "you can"
    }
   ]
  },
@@ -994,7 +1027,23 @@
   "ten": "ashtari",
   "tta": "அஷ்தரி",
   "en": "I buy",
-  "tm": "நான் வாங்குகிறேன்"
+  "tm": "நான் வாங்குகிறேன்",
+  "forms": [
+   {
+    "ar": "اشْتَرَيْتْ",
+    "ten": "ishtarait",
+    "en": "you bought"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Buy, pay & give",
+  "ar": "أَحْصُلْ",
+  "ten": "ahsul",
+  "tta": "அஹ்சுல்",
+  "en": "I get",
+  "tm": "நான் பெறுகிறேன்"
  },
  {
   "k": "v",
@@ -1068,7 +1117,10 @@
   "lesson": {
    "ar": "وَضَعْتَهْ",
    "ten": "wadha'tah"
-  }
+  },
+  "m": [
+   "وَضَعْتِي"
+  ]
  },
  {
   "k": "v",
@@ -1107,6 +1159,15 @@
    }
   ],
   "trick": "ṣār: \"sir, what happened?\""
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "أَتْحَمَّلْ",
+  "ten": "at-hammal",
+  "tta": "அத்ஹம்மல்",
+  "en": "I bear / afford (it)",
+  "tm": "நான் சமாளிக்கிறேன்"
  },
  {
   "k": "v",
@@ -2078,6 +2139,15 @@
   "tta": "ஷுர்தி",
   "en": "policeman",
   "tm": "காவலர்"
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "شُرْطَة",
+  "ten": "shurta",
+  "tta": "ஷுர்தா",
+  "en": "police",
+  "tm": "காவல்துறை"
  },
  {
   "k": "n",
@@ -3164,6 +3234,27 @@
  },
  {
   "k": "n",
+  "g": "Everyday words",
+  "ar": "نَفْسْ",
+  "ten": "nafs",
+  "tta": "நஃப்ஸ்",
+  "en": "self (نَفْسَكْ = yourself)",
+  "tm": "தன்னை",
+  "m": [
+   "نَفْسَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "مَسَافَة",
+  "ten": "masāfa",
+  "tta": "மசாஃபா",
+  "en": "distance",
+  "tm": "தூரம்"
+ },
+ {
+  "k": "n",
   "g": "Places",
   "ar": "بَلَدْ",
   "ten": "balad",
@@ -3295,6 +3386,55 @@
   "m": [
    "الْمَطَارْ"
   ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَرْكَزْ",
+  "ten": "markaz",
+  "tta": "மர்கஜ்",
+  "en": "centre / station (مَرْكَزْ الشُّرْطَة = police station)",
+  "tm": "மையம் / நிலையம்"
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَبْنَى",
+  "ten": "mabna",
+  "tta": "மப்னா",
+  "en": "building",
+  "tm": "கட்டிடம்",
+  "more": [
+   {
+    "ar": "عِمَارَة",
+    "ten": "imāra (block of flats)"
+   },
+   {
+    "ar": "بِنَايَة",
+    "ten": "banāya"
+   }
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "شَارِعْ",
+  "ten": "shāri'",
+  "tta": "ஷாரிஃ",
+  "en": "street",
+  "tm": "தெரு",
+  "m": [
+   "الشَّارِعْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "فُنْدُقْ",
+  "ten": "fundug",
+  "tta": "ஃபுந்துக்",
+  "en": "hotel (ق = g)",
+  "tm": "ஹோட்டல்"
  },
  {
   "k": "n",
@@ -3645,6 +3785,55 @@
   "tta": "ஸிஃர்",
   "en": "price",
   "tm": "விலை"
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "كَمَّامَة",
+  "ten": "kammāma",
+  "tta": "கமாமா",
+  "en": "face mask",
+  "tm": "முகமூடி"
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "كِيلُو",
+  "ten": "kilo",
+  "tta": "கீலோ",
+  "en": "kilo",
+  "tm": "கிலோ"
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "بِيزَاتْ",
+  "ten": "beezāt",
+  "tta": "பீஜாத்",
+  "en": "money / cash (Gulf)",
+  "tm": "பணம்",
+  "trick": "beezāt comes from paisa: Hindi पैसा, money."
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "إِيجَارْ",
+  "ten": "eejār",
+  "tta": "ஈஜார்",
+  "en": "rent",
+  "tm": "வாடகை"
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "رَاتِبْ",
+  "ten": "rātib",
+  "tta": "ராதிப்",
+  "en": "salary",
+  "tm": "சம்பளம்",
+  "m": [
+   "رَاتِبَكْ"
+  ]
  },
  {
   "k": "n",

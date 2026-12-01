@@ -1,0 +1,687 @@
+{
+ "day": 27,
+ "icon": "question",
+ "title": "Questions 3 · Where? / How?",
+ "arTitle": "وِينْ؟ · كَيْفْ؟",
+ "ta": "கேள்விகள் 3 · எங்கே? / எப்படி?",
+ "keys": [
+  "وِينْ تِشْتَغِلْ؟",
+  "وِينْ دَوَامَكْ؟",
+  "كَيْفْ كَانَتْ الْإِجَازَة؟",
+  "كَيْفْ أَرُوحْ إِلَى الْمَطَارْ؟"
+ ],
+ "blocks": [
+  {
+   "audio": [
+    "AUD-20261201-WA0005.mp3"
+   ],
+   "sections": [
+    {
+     "title": "1. Where?",
+     "ar": "وِينْ؟",
+     "ta": "எங்கே?",
+     "note": "وِينْ (wein) = where. وِينَكْ = where are you (وِينْ + ـَكْ). يَا before a name or a word like عَمّْ calls the person: يَا خَالِدْ = Khalid!",
+     "items": [
+      {
+       "key": true,
+       "ar": "وِينْ إِنْتْ يَا خَالِدْ؟",
+       "ten": "Wein inth ya Khālid?",
+       "tta": "வைன் இன்த் யா ஹாலித்",
+       "en": "Where are you, Khalid?",
+       "tm": "நீ எங்கே இருக்கிறாய் ஹாலித்?",
+       "w": [
+        [
+         "وِينْ",
+         "where (Gulf)"
+        ],
+        [
+         "إِنْتْ",
+         "you (man; Gulf)"
+        ],
+        [
+         "يَا",
+         "O (calling someone)"
+        ],
+        [
+         "خَالِدْ",
+         "Khalid (a name; خ = kh)"
+        ]
+       ],
+       "wa": {
+        "ar": "وين إنت يا خالد؟",
+        "lines": [
+         "(வைன் இன்த் யா ஹாலித்)",
+         "(Wein inth ya Khalid?",
+         "Where are you Khalid?",
+         "நீ எங்கே இருக்கிறாய் ஹாலித்?"
+        ]
+       }
+      },
+      {
+       "tag": "To a woman",
+       "ar": "وِينْ وَضَعْتِي الْجَوَّالْ؟",
+       "ten": "Wein wadha'thi al-jawwāl?",
+       "tta": "வைன் வழஃத்தீ அல் ஜவ்வால்",
+       "en": "Where did you put the mobile?",
+       "tm": "மொபைலை எங்கே வைத்தாய்?",
+       "w": [
+        [
+         "وِينْ",
+         "where (Gulf)"
+        ],
+        [
+         "وَضَعْتِي",
+         "you put (to a woman; lesson word, Gulf says حَطَّيْتِي, as in حَطَّيْتَهْ, Day 13)"
+        ],
+        [
+         "الْجَوَّالْ",
+         "the mobile phone"
+        ]
+       ],
+       "wa": {
+        "ar": "وين وضعت الجوال؟👩🏻‍🦰",
+        "lines": [
+         "(வைன் வழஃத்தீ அல் ஜவ்வால்)",
+         "(Wein wadha'thi aljawwal)",
+         "Where did you put the mobile?",
+         "மொபைலை எங்கே வைத்தாய்?"
+        ]
+       }
+      },
+      {
+       "ar": "وِينْ بَيْتْكُمْ؟",
+       "ten": "Wein baithkum?",
+       "tta": "வைன் பைத்கும்",
+       "en": "Where is your home?",
+       "tm": "உனது வீடு எங்கே இருக்கிறது?",
+       "w": [
+        [
+         "وِينْ",
+         "where (Gulf)"
+        ],
+        [
+         "بَيْتْكُمْ",
+         "your home (بَيْتْ house + ـكُمْ your, to a family / group)"
+        ]
+       ],
+       "wa": {
+        "ar": "وين بيتكم؟",
+        "lines": [
+         "(வைன் பைத்கும்)",
+         "(Wein baithkum)",
+         "Where is your home?",
+         "உனது வீடு எங்கே இருக்கிறது?"
+        ]
+       }
+      },
+      {
+       "ar": "وِينْ الْمَطْعَمْ؟",
+       "ten": "Wein al-mat'am?",
+       "tta": "வைன் அல்மத்அம்",
+       "en": "Where is the restaurant?",
+       "tm": "உணவகம் எங்கே இருக்கிறது?",
+       "w": [
+        [
+         "وِينْ",
+         "where (Gulf)"
+        ],
+        [
+         "الْمَطْعَمْ",
+         "the restaurant"
+        ]
+       ],
+       "wa": {
+        "ar": "وين المطعم؟",
+        "lines": [
+         "(வைன் அல்மத்அம்)",
+         "(Wein Al-mata'm)",
+         "Where is the restaurant ?",
+         "உணவகம் எங்கே இருக்கிறது?"
+        ]
+       }
+      },
+      {
+       "ar": "فُنْدُقْ",
+       "ten": "Fundug",
+       "tta": "ஃபுந்துக்",
+       "en": "Hotel",
+       "tm": "ஹோட்டல்",
+       "w": [
+        [
+         "فُنْدُقْ",
+         "hotel (ق = g; وِينْ الْفُنْدُقْ؟ = where is the hotel?)"
+        ]
+       ],
+       "wa": {
+        "ar": "فندق",
+        "lines": [
+         "(ஃபுந்துக்)",
+         "(Funduk)",
+         "Hotel",
+         "ஹோட்டல்"
+        ]
+       }
+      },
+      {
+       "ar": "وِينْ الْكَمَّامَة يَا عَمّْ؟",
+       "ten": "Wein al-kammāma ya 'amm?",
+       "tta": "வைன் அல் கமாமா யா அம்",
+       "en": "Where is the mask, uncle?",
+       "tm": "முகமூடி எங்கே சித்தப்பா/பெரியப்பா?",
+       "w": [
+        [
+         "وِينْ",
+         "where (Gulf)"
+        ],
+        [
+         "الْكَمَّامَة",
+         "the face mask"
+        ],
+        [
+         "يَا",
+         "O (calling someone)"
+        ],
+        [
+         "عَمّْ",
+         "uncle (also said politely to an older man)"
+        ]
+       ],
+       "wa": {
+        "ar": "وين الكمامه يا عم؟",
+        "lines": [
+         "(வைன் அல் கமாமா யா அம்)",
+         "(Wein Al-kamama ya 'am)",
+         "Where is the mask, Uncle?",
+         "முகமூடி எங்கே சித்தப்பா/பெரியப்பா?"
+        ]
+       }
+      },
+      {
+       "key": true,
+       "ar": "وِينْ [r:تِشْتَغِلْ|تِشْتَغْلِينْ]؟",
+       "ten": "Wein [r:tishtaghil|tishtaghleen]?",
+       "tta": "வைன் [r:திஷ்தகில்|திஷ்தக்லீன்]",
+       "en": "Where do you work?",
+       "tm": "நீ எங்கே வேலை செய்கிறாய்?",
+       "w": [
+        [
+         "وِينْ",
+         "where (Gulf)"
+        ],
+        [
+         "[r:تِشْتَغِلْ]",
+         "you work (to a man)"
+        ],
+        [
+         "[r:تِشْتَغْلِينْ]",
+         "you work (to a woman)"
+        ]
+       ],
+       "wa": {
+        "ar": "وين تشتغل؟ / تشتغلين👩‍🦰؟",
+        "lines": [
+         "(வைன் தஷ்தகில்/ தஷ்தகிலீன்👩🏻‍🦰)",
+         "(Wein tashtagil/ tashtagileen)",
+         "Where do you work ?",
+         "நீ எங்கே வேலை செய்கிறாய்?"
+        ]
+       }
+      },
+      {
+       "ar": "وِينْ الْبِيزَاتْ؟",
+       "ten": "Wein al-beezāt?",
+       "tta": "வைன் அல்பீஜாத்",
+       "en": "Where is the cash?",
+       "tm": "பணம் எங்கே இருக்கிறது?",
+       "w": [
+        [
+         "وِينْ",
+         "where (Gulf)"
+        ],
+        [
+         "الْبِيزَاتْ",
+         "the money / cash (Gulf)"
+        ]
+       ],
+       "wa": {
+        "ar": "وين البيزات؟",
+        "lines": [
+         "(வைன் அல்பீஜாத்)",
+         "(Wein Al-beezath)",
+         "Where is the cash?",
+         "பணம் எங்கே இருக்கிறது?"
+        ]
+       }
+      },
+      {
+       "key": true,
+       "ar": "وِينْ دَوَامَكْ؟",
+       "ten": "Wein dawāmak?",
+       "tta": "வைன் துவாமக்",
+       "en": "Where is your job?",
+       "tm": "எங்கே உனது வேலை?",
+       "w": [
+        [
+         "وِينْ",
+         "where (Gulf)"
+        ],
+        [
+         "دَوَامَكْ",
+         "your work / workplace (دَوَامْ = duty, working hours; Gulf)"
+        ]
+       ],
+       "wa": {
+        "ar": "وين دوامك؟",
+        "lines": [
+         "(வைன் துவாமக்)",
+         "(Wein duwamak)",
+         "Where is your job ?",
+         "எங்கே உனது வேலை?"
+        ]
+       }
+      },
+      {
+       "ar": "وِينَكْ يَا عُمْرِي؟",
+       "ten": "Weinak ya umri?",
+       "tta": "வைனக் யா உம்ரீ",
+       "en": "Where are you, my dear?",
+       "tm": "அன்பானவளே எங்கே இருக்கிறாய்?",
+       "w": [
+        [
+         "وِينَكْ",
+         "where are you (وِينْ + ـَكْ)"
+        ],
+        [
+         "يَا",
+         "O (calling someone)"
+        ],
+        [
+         "عُمْرِي",
+         "my dear (lit. my life)"
+        ]
+       ],
+       "wa": {
+        "ar": "وينك يا عمري؟",
+        "lines": [
+         "(வைனக் யா உம்ரீ)",
+         "(Weinak ya umri)",
+         "Where are you my dear?",
+         "அன்பானவளே எங்கே இருக்கிறாய்?"
+        ]
+       }
+      },
+      {
+       "ar": "وِينْ رُحْتُوا يَا رِجَالْ؟",
+       "ten": "Wein ruhthu ya rijāl?",
+       "tta": "வைன் ருஹ்தூ யா ரிஜால்",
+       "en": "Where did you go, men?",
+       "tm": "(ஆண்களே) நீங்கள் எங்கே சென்றீர்கள்?",
+       "w": [
+        [
+         "وِينْ",
+         "where (Gulf)"
+        ],
+        [
+         "رُحْتُوا",
+         "you went (to a group)"
+        ],
+        [
+         "يَا",
+         "O (calling someone)"
+        ],
+        [
+         "رِجَالْ",
+         "men"
+        ]
+       ],
+       "wa": {
+        "ar": "وين رحتوا يا رجال؟",
+        "lines": [
+         "(வைன் ருஹ்தூ யா ரிஜால்)",
+         "(Wein ruhthoo ya rijal)",
+         "Where did you go, men?",
+         "(ஆண்களே)நீங்கள் எங்கே சென்றீர்கள்?"
+        ]
+       }
+      },
+      {
+       "ar": "وِينْ مَرْكَزْ الشُّرْطَة؟",
+       "ten": "Wein markaz ash-shurta?",
+       "tta": "வைன் மர்கஜ் அஷ் ஷுர்தா",
+       "en": "Where is the police station?",
+       "tm": "காவல் நிலையம் எங்கே இருக்கிறது?",
+       "w": [
+        [
+         "وِينْ",
+         "where (Gulf)"
+        ],
+        [
+         "مَرْكَزْ",
+         "centre / station (of)"
+        ],
+        [
+         "الشُّرْطَة",
+         "the police"
+        ]
+       ],
+       "wa": {
+        "ar": "وين مركز الشرطة؟",
+        "lines": [
+         "(வைன் மர்கஜ் அஷ் ஷுர்தா)",
+         "(Wein markaz asshurtha)",
+         "Where is the police station ?",
+         "காவல் நிலையம் எங்கே இருக்கிறது?"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "audio": [
+    "AUD-20261201-WA0006.mp3"
+   ],
+   "sections": [
+    {
+     "title": "2. How?",
+     "ar": "كَيْفْ؟",
+     "ta": "எப்படி?",
+     "note": "كَيْفْ (keif) = how. كَيْفْ كَانَتْ = how was, for a 'she' word like الْإِجَازَة or الرِّحْلَة (كَانَتْ from Day 24).",
+     "items": [
+      {
+       "key": true,
+       "ar": "كَيْفْ كَانَتْ الْإِجَازَة؟",
+       "ten": "Keif kānath al-ijāza?",
+       "tta": "கைஃப் கானத் அல்இஜாசா",
+       "en": "How was the vacation?",
+       "tm": "விடுமுறைநாட்கள் எப்படி இருந்தது?",
+       "w": [
+        [
+         "كَيْفْ",
+         "how"
+        ],
+        [
+         "كَانَتْ",
+         "was (for a 'she' word, Day 24)"
+        ],
+        [
+         "الْإِجَازَة",
+         "the holiday / leave"
+        ]
+       ],
+       "wa": {
+        "ar": "كيف كانت الإجازة؟",
+        "lines": [
+         "(கைஃப் கானத் அல்இஜாசா)",
+         "(Keif kanath Al-ijaza)",
+         "How was the vacation?",
+         "விடுமுறைநாட்கள் எப்படி இருந்தது?"
+        ]
+       }
+      },
+      {
+       "ar": "كَيْفْ كَانَتْ الرِّحْلَة؟",
+       "ten": "Keif kānath ar-rihla?",
+       "tta": "கைஃப் கானத் அர்ரிஹ்லா",
+       "en": "How was the trip?",
+       "tm": "பயணம் எப்படி இருந்தது?",
+       "w": [
+        [
+         "كَيْفْ",
+         "how"
+        ],
+        [
+         "كَانَتْ",
+         "was (for a 'she' word)"
+        ],
+        [
+         "الرِّحْلَة",
+         "the trip"
+        ]
+       ],
+       "wa": {
+        "ar": "كيف كانت الرحلة؟",
+        "lines": [
+         "(கைஃப் கானத் அர்ரிஹ்லா )",
+         "(Keif kanath arrihla)",
+         "How was the trip?",
+         "பயணம் எப்படி இருந்தது?"
+        ]
+       }
+      },
+      {
+       "ar": "كَيْفْ وَصَلْتْ [r:هِنِي|هِنَا]؟",
+       "ten": "Keif wasalth [r:hini|hina]?",
+       "tta": "கைஃப் வசல்த் [r:ஹினி|ஹினா]",
+       "en": "How did you get here?",
+       "tm": "நீ எப்படி இங்கு வந்தாய்?",
+       "w": [
+        [
+         "كَيْفْ",
+         "how"
+        ],
+        [
+         "وَصَلْتْ",
+         "you reached / arrived"
+        ],
+        [
+         "[r:هِنِي]",
+         "here (Gulf)"
+        ],
+        [
+         "[r:هِنَا]",
+         "here (lesson word)"
+        ]
+       ],
+       "wa": {
+        "ar": "كيف وصلت هنا؟",
+        "lines": [
+         "(கைஃப் வசல்த் ஹினா)",
+         "(Keif wasalth hina)",
+         "How did you reach here?",
+         "நீ எப்படி இங்கு வந்தாய்?"
+        ]
+       }
+      },
+      {
+       "ar": "كَيْفْ أَحْصُلْ الْوَظِيفَة؟",
+       "ten": "Keif ahsul al-wadheefa?",
+       "tta": "கைஃப் அஹ்சுல் அல் வழீஃபா",
+       "en": "How do I get the job?",
+       "tm": "என்னால் எப்படி வேலையை பெறமுடியும்?",
+       "w": [
+        [
+         "كَيْفْ",
+         "how"
+        ],
+        [
+         "أَحْصُلْ",
+         "I get"
+        ],
+        [
+         "الْوَظِيفَة",
+         "the job"
+        ]
+       ],
+       "wa": {
+        "ar": "كيف أحصل الوظيفة؟",
+        "lines": [
+         "(கைஃப் அஹ்சுல் அல் வழீஃபா)",
+         "(Keif ahsul al-wadhifa)",
+         "How do I get the job?",
+         "என்னால் எப்படி வேலையை பெறமுடியும்?"
+        ]
+       }
+      },
+      {
+       "ar": "كَيْفْ تَرَى نَفْسَكْ؟",
+       "ten": "Keif tara nafsak?",
+       "tta": "கைஃப் தரா நஃப்ஸக்",
+       "en": "How do you see yourself?",
+       "tm": "உன்னை நீ எப்படி பார்க்கிறாய்?",
+       "w": [
+        [
+         "كَيْفْ",
+         "how"
+        ],
+        [
+         "تَرَى",
+         "you see"
+        ],
+        [
+         "نَفْسَكْ",
+         "yourself (نَفْسْ self + ـَكْ)"
+        ]
+       ],
+       "wa": {
+        "ar": "كيف ترى نفسك؟",
+        "lines": [
+         "(கைஃப் தரா நஃப்ஸக்)",
+         "(Keif Tara nafsak)",
+         "How do you see yourself?",
+         "உன்னை நீ எப்படி பார்க்கிறாய்?"
+        ]
+       }
+      },
+      {
+       "key": true,
+       "ar": "كَيْفْ تِقْدَرْ تْسَوِّي كِذَا؟",
+       "ten": "Keif tegdar tesawwi kidha?",
+       "tta": "கைஃப் திக்தர் திஸவ்வி கிதா",
+       "en": "How can you do that?",
+       "tm": "உன்னால் அதை எப்படி செய்ய முடியும்?",
+       "w": [
+        [
+         "كَيْفْ",
+         "how"
+        ],
+        [
+         "تِقْدَرْ",
+         "you can (ق = g: tegdar)"
+        ],
+        [
+         "تْسَوِّي",
+         "you do (Gulf)"
+        ],
+        [
+         "كِذَا",
+         "like this / that (Gulf)"
+        ]
+       ],
+       "wa": {
+        "ar": "كيف تقدر تسوي كذا؟",
+        "lines": [
+         "(கைஃப் திக்தர் திஸவ்வி கிதா)",
+         "(Keif tegdar tesawwi kitha)",
+         "How can you do that?",
+         "உன்னால் அதை எப்படி செய்ய முடியும்?"
+        ]
+       }
+      },
+      {
+       "key": true,
+       "ar": "كَيْفْ أَرُوحْ إِلَى الْمَطَارْ؟",
+       "ten": "Keif arooh ilal matār?",
+       "tta": "கைஃப் அரூஹ் இலல் மதார்",
+       "en": "How do I go to the airport?",
+       "tm": "நான் விமானநிலையத்திற்கு எப்படி செல்வது?",
+       "w": [
+        [
+         "كَيْفْ",
+         "how"
+        ],
+        [
+         "أَرُوحْ",
+         "I go (Gulf)"
+        ],
+        [
+         "إِلَى",
+         "to (إِلَى الْـ is said ilal)"
+        ],
+        [
+         "الْمَطَارْ",
+         "the airport"
+        ]
+       ],
+       "wa": {
+        "ar": "كيف أروح إلى المطار؟",
+        "lines": [
+         "(கைஃப் அரூஹ் இலல் மதார்)",
+         "(Keif arooh ilal matar)",
+         "How do I go to the airport?",
+         "நான் விமானநிலையத்திற்கு எப்படி செல்வது?"
+        ]
+       }
+      },
+      {
+       "ar": "كَيْفْ أَقْدَرْ أَتْحَمَّلْ؟",
+       "ten": "Keif agdar at-hammal?",
+       "tta": "கைஃப் அக்திர் அத்ஹம்மல்",
+       "en": "How can I afford it?",
+       "tm": "நான் அதை எப்படி சமாளிக்க முடியும்?",
+       "w": [
+        [
+         "كَيْفْ",
+         "how"
+        ],
+        [
+         "أَقْدَرْ",
+         "I can (ق = g: agdar)"
+        ],
+        [
+         "أَتْحَمَّلْ",
+         "I bear / afford (it)"
+        ]
+       ],
+       "wa": {
+        "ar": "كيف أقدر أتحمل؟",
+        "lines": [
+         "(கைஃப் அக்திர் அத்ஹம்மல்)",
+         "(Keif agdir at-hammal)",
+         "How can I afford it?",
+         "நான்‌ அதை எப்படி சமாளிக்க முடியும்?"
+        ]
+       }
+      },
+      {
+       "tag": "To a woman",
+       "ar": "كَيْفْ تْسِيرِينْ إِلَى دُبَيّْ مُولْ؟",
+       "ten": "Keif tseereen ila Dubai Mall?",
+       "tta": "கைஃப் தசீரீன் இலா துபய் மால்",
+       "en": "How are you going to the Dubai Mall?",
+       "tm": "துபாய் மாலுக்கு நீ எப்படி செல்கிறாய்?",
+       "w": [
+        [
+         "كَيْفْ",
+         "how"
+        ],
+        [
+         "تْسِيرِينْ",
+         "you go (to a woman; Gulf)"
+        ],
+        [
+         "إِلَى",
+         "to"
+        ],
+        [
+         "دُبَيّْ مُولْ",
+         "Dubai Mall"
+        ]
+       ],
+       "wa": {
+        "ar": "كيف تسيرين إلى دبي مول؟👩‍🦰",
+        "lines": [
+         "(கைஃப் தசீரீன் இலா துபய் மீல்)",
+         "(Keif tasereen ila Dubai mal)",
+         "How are you going to the Dubai Mall👩‍🦰?",
+         "துபாய் மாலுக்கு நீ எப்படி செல்கிறாய்?"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
