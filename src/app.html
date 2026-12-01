@@ -572,6 +572,41 @@ body.audio-only #day:not(.quizview) .pdf-link{display:none}
 .tk-it[aria-pressed="true"]{border-color:var(--green);background:var(--green-bg)}
 .tk-it[aria-pressed="true"] .bx{background:var(--green);border-color:var(--green)}
 .tk-links{display:flex;gap:8px;flex-wrap:wrap}
+/* ---------- Verbs & nouns (data/vocab.json): every verb and noun from the lessons ---------- */
+.w-kind{display:flex;gap:8px}
+.w-kind .chip{font-size:15px;padding:8px 16px}
+.w-search{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:8px 12px}
+.w-search svg{width:18px;height:18px;color:var(--indigo);flex:0 0 auto}
+.w-search input{all:unset;flex:1;min-width:0;font:500 15px var(--f-ui);color:var(--fg)}
+.w-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.w-tools small{color:var(--muted)}
+.w-count{color:var(--muted);font-size:13px;margin:0}
+.w-ghead{margin:10px 0 0;font:800 15px var(--f-display);display:flex;align-items:baseline;gap:8px;border-bottom:2px solid var(--dc);padding-bottom:4px;scroll-margin-top:110px}
+.w-ghead small{font:500 12px var(--f-ui);color:var(--muted)}
+.w-list{display:grid;grid-template-columns:1fr;gap:10px}
+.wcard{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--dc);border-radius:14px;box-shadow:var(--shadow);padding:10px 12px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.wcard .w-top{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.wcard .wv-ar{font:600 26px/1.5 var(--f-ar);direction:rtl}
+.wcard .w-snd{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13.5px;color:var(--muted)}
+.wcard .w-snd b{color:var(--fg);font-weight:700}
+.wcard .w-snd .ta{font-family:var(--f-ta)}
+.wcard .wv-en{font-weight:700;font-size:15px}
+.wcard .w-tm{font-family:var(--f-ta);color:var(--muted);font-size:13px}
+.wcard .w-les,.wcard .w-more{font-size:13px;color:var(--muted)}
+.wcard .w-les [lang=ar],.wcard .w-more [lang=ar],.wcard .w-forms [lang=ar],.wcard .w-ex [lang=ar]{font-family:var(--f-ar);font-size:17px;color:var(--fg)}
+.wcard .w-forms summary{cursor:pointer;font:600 13px var(--f-ui);color:var(--indigo)}
+.wcard .w-forms ul{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:3px}
+.wcard .w-forms li{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;font-size:13px;border-top:1px dashed var(--line);padding-top:3px}
+.wcard .w-forms li i{color:var(--muted);font-style:normal}
+.wcard .w-trick{font-size:13px;background:var(--surface-2);border-radius:8px;padding:5px 8px}
+.wcard .w-foot{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:2px}
+.wcard .w-day{font:700 11.5px var(--f-ui);border:1px solid var(--line);border-radius:999px;padding:2px 8px;background:var(--surface-2);cursor:pointer;color:var(--fg)}
+.wcard .w-ex{all:unset;cursor:pointer;font-size:12.5px;color:var(--muted);display:block;line-height:1.5}
+.wcard .w-ex:hover{color:var(--fg)}
+.wcard .say.wsay{flex:0 0 auto}
+body.word-test .wcard .wv-ar{filter:blur(8px);cursor:pointer;user-select:none;transition:filter .15s}
+body.word-test .wcard.show .wv-ar{filter:none}
+.w-empty{color:var(--muted);text-align:center;padding:20px}
 /* ---------- Cheat sheets (the chart pages of the PDFs, as tables) ---------- */
 #day.sheetview{max-width:980px}
 .sh-filter{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -869,6 +904,7 @@ const DAYS = __DATA__;
 const MATS = __MATERIALS__;
 const VIDS = __VIDEOS__;
 const SHEETS = __SHEETS__;
+const VOCAB = __VOCAB__;
 const NOTION_CLASS = "https://www.notion.so/3da403f939f28093bedccd24f25e0c0e";
 const HUES = ["--teal","--coral","--sand","--indigo","--green"];
 const $ = s => document.querySelector(s);
@@ -904,7 +940,7 @@ const totalCards = DAYS.reduce((n,d) => n + d.cards, 0), totalAud = DAYS.reduce(
 function renderStats(){
   const h = DAYS.reduce((n,d) => n + heardIn(d), 0), k = DAYS.reduce((n,d) => n + knownIn(d), 0);
   $("#stats").innerHTML = `<span class="stat">${DAYS.length} days</span><span class="stat">${totalCards} phrases</span>
-    <span class="stat">🎧 ${h}/${totalAud} voice notes heard</span><span class="stat">⭐ ${k} phrases known</span><button class="stat" type="button" data-tracker="1" style="color:inherit;font-family:inherit;cursor:pointer">✅ Tracker</button>${MATS.length ? `<button class="stat" type="button" data-mats="1" style="color:inherit;font-family:inherit;cursor:pointer">📄 ${MATS.length} PDFs · ▶ ${VIDS.length} videos</button>` : ""}${SHEET_SETS.map(k => `<button class="stat" type="button" data-sheets="${k}" style="color:inherit;font-family:inherit;cursor:pointer">${SETS[k].emoji} ${SETS[k].title}</button>`).join("")}`;
+    <span class="stat">🎧 ${h}/${totalAud} voice notes heard</span><span class="stat">⭐ ${k} phrases known</span><button class="stat" type="button" data-tracker="1" style="color:inherit;font-family:inherit;cursor:pointer">✅ Tracker</button>${MATS.length ? `<button class="stat" type="button" data-mats="1" style="color:inherit;font-family:inherit;cursor:pointer">📄 ${MATS.length} PDFs · ▶ ${VIDS.length} videos</button>` : ""}${SHEET_SETS.map(k => `<button class="stat" type="button" data-sheets="${k}" style="color:inherit;font-family:inherit;cursor:pointer">${SETS[k].emoji} ${SETS[k].title}</button>`).join("")}${VOCAB.length ? `<button class="stat" type="button" data-words="1" style="color:inherit;font-family:inherit;cursor:pointer">🔤 Verbs & nouns</button>` : ""}`;
 }
 (function letters(){
   if (reduce) return;
@@ -924,7 +960,10 @@ function renderTabs(cur){
   const sheetTab = SHEET_SETS.map(k => `<button class="dtab qtab" role="tab" type="button" id="tab-${k}" aria-selected="${mode==="sheets" && shSet===k}" data-shtab="${k}" style="--dc:${SETS[k].color}">
       <span class="ring"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="${SETS[k].color}"/></svg><span class="ic" style="color:#fff">${icon(SETS[k].icon)}</span></span>
       <span class="txt"><b>${SETS[k].title}</b><small>${SETS[k].sub}</small></span></button>`).join("");
-  $("#tabs").innerHTML = searchTab + quizTab + sheetTab + DAYS_NEWEST().map(d => {
+  const wordTab = VOCAB.length ? `<button class="dtab qtab" role="tab" type="button" id="tab-words" aria-selected="${mode==="words"}" data-words="1" style="--dc:var(--indigo)">
+      <span class="ring"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="var(--indigo)"/></svg><span class="ic" style="color:#fff">${icon("book")}</span></span>
+      <span class="txt"><b>Verbs & nouns</b><small>${VOCAB.length} words</small></span></button>` : "";
+  $("#tabs").innerHTML = searchTab + quizTab + wordTab + sheetTab + DAYS_NEWEST().map(d => {
     const p = d.audios.length ? heardIn(d)/d.audios.length : 0, C = 2*Math.PI*17;
     return `<button class="dtab" role="tab" type="button" id="tab-${d.day}" aria-selected="${mode==="day" && d.day===cur}" data-day="${d.day}" style="--dc:${dayColor(d)}">
       <span class="ring"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="var(--chip)" stroke-width="3.5"/>
@@ -932,9 +971,9 @@ function renderTabs(cur){
         <span class="ic">${icon(d.icon)}</span></span>
       <span class="txt"><b>Day ${d.day}</b><small>${esc(d.title)}</small></span></button>`;
   }).join("");
-  const t = mode === "quiz" ? $("#tab-quiz") : mode === "sheets" ? $(`#tab-${shSet}`) : $(`#tab-${cur}`); if (t) t.scrollIntoView({block:"nearest", inline:"center", behavior: reduce ? "auto" : "smooth"});
+  const t = mode === "quiz" ? $("#tab-quiz") : mode === "words" ? $("#tab-words") : mode === "sheets" ? $(`#tab-${shSet}`) : $(`#tab-${cur}`); if (t) t.scrollIntoView({block:"nearest", inline:"center", behavior: reduce ? "auto" : "smooth"});
 }
-$("#tabs").addEventListener("click", e => { const b = e.target.closest(".dtab"); if (!b) return; if (b.id === "tab-search") { openSearch(); return; } if (b.dataset.quiz) openQuizSetup(true); else if (b.dataset.shtab) openSheets(true, null, b.dataset.shtab); else go(+b.dataset.day, true); });
+$("#tabs").addEventListener("click", e => { const b = e.target.closest(".dtab"); if (!b) return; if (b.id === "tab-search") { openSearch(); return; } if (b.dataset.quiz) openQuizSetup(true); else if (b.dataset.words) return; else if (b.dataset.shtab) openSheets(true, null, b.dataset.shtab); else go(+b.dataset.day, true); });
 
 /* ---------- day ---------- */
 const audioCard = (a) => `
@@ -1022,7 +1061,7 @@ function renderMeter(d){
 
 function go(day, push){
   const d = DAYS.find(x => x.day === day) || DAYS[0];
-  stopAll(); mode = "day"; $("#day").classList.remove("quizview", "matview", "sheetview", "trackview");
+  stopAll(); mode = "day"; $("#day").classList.remove("quizview", "matview", "sheetview", "trackview", "wordview");
   cur = d; renderTabs(d.day); renderDay(d); renderDrawer();
   if (push) { history.replaceState(null, "", `#day-${d.day}`); }
   if (push) window.scrollTo({top: $(".daybar").offsetTop, behavior: reduce ? "auto" : "smooth"});
@@ -1032,6 +1071,7 @@ const fromHash = () => { const m = location.hash.match(/^#day-(\d+)$/); return m
 addEventListener("hashchange", () => { if (location.hash === "#quiz") { if (mode !== "quiz") openQuizSetup(false); return; }
   if (location.hash === "#materials") { if (mode !== "materials") openMaterials(false); return; }
   if (location.hash === "#tracker") { if (mode !== "tracker") openTracker(false); return; }
+  if (location.hash === "#words") { if (mode !== "words") openWords(false); return; }
   const hs = SHEET_SETS.find(k => SETS[k].hash === location.hash); if (hs) { if (mode !== "sheets" || shSet !== hs) openSheets(false, null, hs); return; }
   const n = fromHash(); if (n && (mode !== "day" || !cur || n !== cur.day)) go(n, false); });
 
@@ -1359,7 +1399,7 @@ let qsel = null, qcount = 10, qtype = "mix", Q = null;
 
 function enterQuizMode(){
   stopAll(); mode = "quiz"; renderTabs(cur ? cur.day : null); renderDrawer();
-  const root = $("#day"); root.classList.remove("matview", "sheetview", "trackview"); root.classList.add("quizview"); root.style.setProperty("--dc", "var(--coral)");
+  const root = $("#day"); root.classList.remove("matview", "sheetview", "trackview", "wordview"); root.classList.add("quizview"); root.style.setProperty("--dc", "var(--coral)");
   if (location.hash !== "#quiz") history.replaceState(null, "", "#quiz");
 }
 /* ---------- Materials: the course PDFs (same files as in Notion) ---------- */
@@ -1386,7 +1426,7 @@ function matCard(m){ const d = DAYS.find(x => x.day === m.day); const dc = d ? d
 const kb = n => n >= 1048576 ? (n/1048576).toFixed(1) + " MB" : Math.round(n/1024) + " KB";
 function openMaterials(scroll){
   stopAll(); mode = "materials"; renderTabs(cur ? cur.day : null);
-  const root = $("#day"); root.classList.remove("sheetview", "trackview"); root.classList.add("quizview", "matview"); root.style.setProperty("--dc", "var(--teal)");
+  const root = $("#day"); root.classList.remove("sheetview", "trackview", "wordview"); root.classList.add("quizview", "matview"); root.style.setProperty("--dc", "var(--teal)");
   if (location.hash !== "#materials") history.replaceState(null, "", "#materials");
   root.innerHTML = `
     <div class="qhero"><span class="eyebrow" style="color:var(--teal);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700">Materials · <span lang="ar" style="font-family:var(--f-ar)">الْمَوَادّْ</span></span>
@@ -1456,7 +1496,7 @@ function openSheets(scroll, id, set){
   if (!groups.includes(shGroups[shSet])) shGroups[shSet] = "All";
   if (id) { const s = SHEETS.find(x => x.id === id); if (s && shGroups[shSet] !== "All" && s.group !== shGroups[shSet]) shGroups[shSet] = "All"; shOpen.add(id); }
   stopAll(); mode = "sheets"; renderTabs(cur ? cur.day : null);
-  const root = $("#day"); root.classList.remove("matview", "trackview"); root.classList.add("quizview", "sheetview"); root.style.setProperty("--dc", S.color);
+  const root = $("#day"); root.classList.remove("matview", "trackview", "wordview"); root.classList.add("quizview", "sheetview"); root.style.setProperty("--dc", S.color);
   if (location.hash !== S.hash) history.replaceState(null, "", S.hash);
   const g = shGroups[shSet];
   root.innerHTML = `
@@ -1529,7 +1569,7 @@ function tkSummary(){
 }
 function openTracker(scroll){
   stopAll(); mode = "tracker"; renderTabs(cur ? cur.day : null);
-  const root = $("#day"); root.classList.remove("matview", "sheetview"); root.classList.add("quizview", "trackview"); root.style.setProperty("--dc", "var(--green)");
+  const root = $("#day"); root.classList.remove("matview", "sheetview", "wordview"); root.classList.add("quizview", "trackview"); root.style.setProperty("--dc", "var(--green)");
   if (location.hash !== "#tracker") history.replaceState(null, "", "#tracker");
   root.innerHTML = `
     <div class="qhero"><span class="eyebrow" style="color:var(--green);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700">Tracker · <span lang="ar" style="font-family:var(--f-ar)">مُتَابَعَةْ</span></span>
@@ -1556,6 +1596,83 @@ document.addEventListener("click", e => {
   const was = $(`#tk-${day}`); was.outerHTML = tkDayCard(d); $("#tkSum").innerHTML = tkSummary();
   if (t[k] && tkFull(d)) toast(`<span class="ar">مَبْرُوكْ!</span> Day ${day} all done 🎉`);
   renderDrawer();
+});
+
+/* ---------- Verbs & nouns: every verb and noun in the lessons (data/vocab.json; build.py adds days, first phrase, word clip) ---------- */
+const WK = {v: {title: "Verbs", ar: "أَفْعَالْ", ta: "வினைச்சொற்கள்"}, n: {title: "Nouns", ar: "أَسْمَاءْ", ta: "பெயர்ச்சொற்கள்"}};
+const WHUES = ["var(--coral)", "var(--teal)", "var(--indigo)", "var(--sand)", "var(--green)"];
+let wKind = "v", wSort = "topic", wQ = "";
+try { wKind = localStorage.getItem("alh-wkind") || "v"; wSort = localStorage.getItem("alh-wsort") || "topic"; } catch {}
+const wGroups = k => [...new Set(VOCAB.filter(e => e.k === k).map(e => e.g))];
+const wHue = e => WHUES[wGroups(e.k).indexOf(e.g) % WHUES.length];
+const wHay = () => VOCAB.forEach(e => { if (!e.hay) e.hay = sNorm([e.ar, e.ten, e.tta, e.en, e.tm, e.g, e.lesson?.ar, e.lesson?.ten, ...(e.forms || []).flatMap(f => [f.ar, f.ten, f.en]), ...(e.more || []).flatMap(f => [f.ar, f.ten])].filter(Boolean).join(" | ")); });
+function wCard(e){
+  const days = e.d || [];
+  return `<article class="wcard" style="--dc:${wHue(e)}">
+    <div class="w-top"><span class="wv-ar" lang="ar">${esc(e.ar)}</span>${e.clip ? `<button class="say wsay" type="button" data-f="${esc(e.clip[0])}" data-s="${e.clip[1]}" data-e="${e.clip[2]}" aria-label="Hear the teacher say ${esc(e.ten)}" title="The teacher saying this word"><span class="dot">${icon("play")}</span></button>` : ""}</div>
+    <div class="w-snd"><b>${esc(e.ten)}</b>${e.tta ? `<span class="ta" lang="ta">${esc(e.tta)}</span>` : ""}</div>
+    <div class="wv-en">${esc(e.en)}</div>${e.tm ? `<div class="w-tm" lang="ta">${esc(e.tm)}</div>` : ""}
+    ${e.lesson ? `<div class="w-les">Lesson / formal word: <span lang="ar">${esc(e.lesson.ar)}</span>${e.lesson.ten ? ` ${esc(e.lesson.ten)}` : ""}</div>` : ""}
+    ${e.more ? `<div class="w-more">${e.more.map(m => `<span lang="ar">${esc(m.ar)}</span> ${esc(m.ten || "")}`).join(" · ")}</div>` : ""}
+    ${e.forms ? `<details class="w-forms"><summary>Forms in your lessons (${e.forms.length})</summary><ul>${e.forms.map(f => `<li><span lang="ar">${esc(f.ar)}</span><b>${esc(f.ten)}</b><i>${esc(f.en)}</i></li>`).join("")}</ul></details>` : ""}
+    ${e.trick ? `<div class="w-trick">💡 ${arInline(e.trick)}</div>` : ""}
+    ${e.ex ? `<button class="w-ex" type="button" data-wex="${esc(e.ex.id)}" data-day="${e.ex.day}">e.g. <span lang="ar">${fmt(e.ex.ar)}</span> · ${esc(e.ex.en)} →</button>` : ""}
+    <div class="w-foot">${days.map(d => `<button class="w-day" type="button" data-go="${d}" title="Open Day ${d}">Day ${d}</button>`).join("")}</div>
+  </article>`;
+}
+function wListHtml(){
+  wHay(); const q = sNorm(wQ), terms = q ? q.split(" ") : [];
+  const list = VOCAB.filter(e => e.k === wKind && terms.every(t => e.hay.includes(t)));
+  if (!list.length) return `<p class="w-empty">No ${WK[wKind].title.toLowerCase()} match “${esc(wQ)}”.${wKind === "v" ? " Try Nouns." : " Try Verbs."}</p>`;
+  let groups;
+  if (wSort === "day") {
+    const first = e => e.ex ? e.ex.day : 0;
+    const ds = [...new Set(list.map(first))].sort((a, b) => b - a);
+    groups = ds.map(d => { const D = DAYS.find(x => x.day === d); return {id: `day-${d}`, title: D ? `Day ${d} · ${D.title}` : "Other", hue: D ? dayColor(D) : "var(--indigo)", items: list.filter(e => first(e) === d)}; });
+  } else groups = wGroups(wKind).map(g => ({id: g, title: g, hue: WHUES[wGroups(wKind).indexOf(g) % WHUES.length], items: list.filter(e => e.g === g)})).filter(g => g.items.length);
+  return `<p class="w-count">${list.length} ${WK[wKind].title.toLowerCase()}${q ? " found" : ""}${wSort === "day" ? " · grouped by the day each was first taught, newest first" : ""}</p>` +
+    groups.map(g => `<h3 class="w-ghead" id="wg-${esc(g.id.replace(/\W+/g, "-"))}" style="--dc:${g.hue}">${esc(g.title)} <small>${g.items.length}</small></h3><div class="w-list">${g.items.map(wCard).join("")}</div>`).join("");
+}
+function openWords(scroll){
+  stopAll(); mode = "words"; renderTabs(cur ? cur.day : null);
+  const root = $("#day"); root.classList.remove("matview", "sheetview", "trackview"); root.classList.add("quizview", "wordview"); root.style.setProperty("--dc", "var(--indigo)");
+  if (location.hash !== "#words") history.replaceState(null, "", "#words");
+  const nv = VOCAB.filter(e => e.k === "v").length, nn = VOCAB.length - nv;
+  root.innerHTML = `
+    <div class="qhero"><span class="eyebrow" style="color:var(--indigo);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700">Verbs & nouns · <span lang="ar" style="font-family:var(--f-ar)">أَفْعَالْ وَأَسْمَاءْ</span></span>
+      <h2>🔤 Verbs & nouns</h2><p>Every verb and noun from your lessons, Gulf word first (the lesson's formal word under it). Tap ▶ to hear the teacher say it, a Day to open that lesson, or the example to jump to the phrase.</p>
+      <span class="ta" lang="ta" style="font-family:var(--f-ta);color:var(--muted);font-size:13px">பாடங்களில் வந்த எல்லா வினைச்சொற்களும் பெயர்ச்சொற்களும்</span></div>
+    <div class="w-kind" role="group" aria-label="Verbs or nouns">${["v", "n"].map(k => `<button class="chip" type="button" data-wkind="${k}" aria-pressed="${wKind === k}" style="--dc:var(--indigo)">${WK[k].title} <small>${k === "v" ? nv : nn}</small> <span lang="ar" style="font-family:var(--f-ar)">${WK[k].ar}</span></button>`).join("")}</div>
+    <label class="w-search"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="wInput" type="search" autocomplete="off" spellcheck="false" placeholder="Search Arabic, sound, English or Tamil" aria-label="Search verbs and nouns" value="${esc(wQ)}"></label>
+    <div class="w-tools"><small>Order:</small>${[["topic", "By topic"], ["day", "Newest day first"]].map(([k, l]) => `<button class="chip" type="button" data-wsort="${k}" aria-pressed="${wSort === k}" style="--dc:var(--indigo)">${l}</button>`).join("")}
+      <button class="tbtn" id="wTest" type="button" aria-pressed="${document.body.classList.contains("word-test")}">🙈 Hide Arabic · test me</button></div>
+    <div id="wList">${wListHtml()}</div>
+    <p class="mat-note">Only words from your lessons. Pronouns, numbers, colours and describing words are left out (numbers are in <a href="#onthego">On the go</a>, pronouns in <a href="#sheets">Cheat sheets</a>).</p>`;
+  renderDrawer();
+  if (scroll) window.scrollTo({top: $(".daybar").offsetTop, behavior: reduce ? "auto" : "smooth"});
+}
+function jumpCard(day, id){
+  if (mode !== "day" || !cur || cur.day !== day) go(day, true);
+  requestAnimationFrame(() => {
+    const el = document.querySelector(`.card[data-id="${id}"]`); if (!el) return;
+    const fs = el.closest("section.collapsed"); if (fs) { setFold(fs, false); foldBtnSync(); }
+    el.querySelector("details.words")?.setAttribute("open", "");
+    el.scrollIntoView({block: "center", behavior: reduce ? "auto" : "smooth"});
+    el.classList.remove("found"); void el.offsetWidth; el.classList.add("found");
+  });
+}
+document.addEventListener("input", e => { if (e.target.id === "wInput") { wQ = e.target.value; $("#wList").innerHTML = wListHtml(); } });
+document.addEventListener("click", e => {
+  const t = e.target;
+  if (t.closest("[data-words]")) { e.preventDefault(); if (drawer.classList.contains("open")) drawerOpen(false); openWords(true); return; }
+  if (mode !== "words") return;
+  const k = t.closest("[data-wkind]"); if (k) { wKind = k.dataset.wkind; try { localStorage.setItem("alh-wkind", wKind); } catch {} openWords(false); return; }
+  const so = t.closest("[data-wsort]"); if (so) { wSort = so.dataset.wsort; try { localStorage.setItem("alh-wsort", wSort); } catch {} openWords(false); return; }
+  const ex = t.closest("[data-wex]"); if (ex) { jumpCard(+ex.dataset.day, ex.dataset.wex); return; }
+  const dy = t.closest(".w-day"); if (dy) { go(+dy.dataset.go, true); return; }
+  if (t.closest("#wTest")) { const on = document.body.classList.toggle("word-test"); t.closest("#wTest").setAttribute("aria-pressed", on);
+    document.querySelectorAll(".wcard.show").forEach(c => c.classList.remove("show")); if (on) toast("Say it out loud, then tap to check"); return; }
+  const wa = t.closest(".wcard .wv-ar"); if (wa && document.body.classList.contains("word-test")) wa.closest(".wcard").classList.toggle("show");
 });
 
 let dlApi = null;
@@ -1793,12 +1910,13 @@ function drawerOpen(on){
 }
 const drFold = new Set();  // Cheat sheets / On the go lists in the menu: closed until opened
 function renderDrawer(){
-  const quiz = mode === "quiz", mats = mode === "materials", shs = mode === "sheets", trk = mode === "tracker";
-  $("#mcur").innerHTML = trk ? `<b>Tracker</b><small>What you did each day</small>` : quiz ? `<b>Quiz</b><small>Pick days · score</small>` : mats ? `<b>Materials</b><small>PDFs & videos</small>` : shs ? `<b>${SETS[shSet].title}</b><small>${SETS[shSet].sub}</small>` : `<b>Day ${cur.day}</b><small>${esc(cur.title)}</small>`;
+  const quiz = mode === "quiz", mats = mode === "materials", shs = mode === "sheets", trk = mode === "tracker", wds = mode === "words";
+  $("#mcur").innerHTML = wds ? `<b>Verbs & nouns</b><small>${VOCAB.length} words</small>` : trk ? `<b>Tracker</b><small>What you did each day</small>` : quiz ? `<b>Quiz</b><small>Pick days · score</small>` : mats ? `<b>Materials</b><small>PDFs & videos</small>` : shs ? `<b>${SETS[shSet].title}</b><small>${SETS[shSet].sub}</small>` : `<b>Day ${cur.day}</b><small>${esc(cur.title)}</small>`;
   $("#drQuizMode").setAttribute("aria-pressed", document.body.classList.contains("quiz"));
   $("#drOpen").setAttribute("aria-pressed", $("#openBtn")?.getAttribute("aria-pressed") === "true");
-  $("#drSecTitle").textContent = trk ? "Tracker" : quiz ? "Quiz" : mats ? "Materials" : shs ? SETS[shSet].title : `Day ${cur.day} · sections`;
-  $("#drSections").innerHTML = trk ? DAYS_NEWEST().map(d => `<button class="dr-link sec" type="button" data-drtk="${d.day}" style="--dc:${dayColor(d)}"><span class="n">${tkFull(d) ? "✓" : d.day}</span><span class="t"><b>Day ${d.day}</b><small>${tkDone(d)}/${tkItems(d).length} ticked</small></span></button>`).join("")
+  $("#drSecTitle").textContent = wds ? `Verbs & nouns · ${WK[wKind].title}` : trk ? "Tracker" : quiz ? "Quiz" : mats ? "Materials" : shs ? SETS[shSet].title : `Day ${cur.day} · sections`;
+  $("#drSections").innerHTML = wds ? wGroups(wKind).map((g, i) => `<button class="dr-link sec" type="button" data-wgo="${esc(g.replace(/\W+/g, "-"))}" style="--dc:${WHUES[i % WHUES.length]}"><span class="n">${i+1}</span><span class="t"><b>${esc(g)}</b><small>${VOCAB.filter(e => e.k === wKind && e.g === g).length} ${WK[wKind].title.toLowerCase()}</small></span></button>`).join("")
+    : trk ? DAYS_NEWEST().map(d => `<button class="dr-link sec" type="button" data-drtk="${d.day}" style="--dc:${dayColor(d)}"><span class="n">${tkFull(d) ? "✓" : d.day}</span><span class="t"><b>Day ${d.day}</b><small>${tkDone(d)}/${tkItems(d).length} ticked</small></span></button>`).join("")
     : quiz ? `<button class="dr-link sec" type="button" data-drq="1"><span class="n">🎯</span><span class="t"><b>Quiz setup</b><small>Choose days and start</small></span></button>`
     : shs ? setSheets(shSet).map((s, i) => `<button class="dr-link sec" type="button" data-sheet="${esc(s.id)}" style="--dc:${shColor(s)}"><span class="n">${i+1}</span><span class="t"><b>${esc(s.title)}</b><small>${esc(s.group)} · ${s.rows.length} rows</small></span>${s.ar ? `<span class="ar" lang="ar">${esc(s.ar.split(" ")[0])}</span>` : ""}</button>`).join("")
     : mats ? matList().map(m => `<a class="dr-link sec" href="materials/${esc(m.file)}" data-read="${esc(m.file)}" style="text-decoration:none"><span class="n">📄</span><span class="t"><b>${esc(m.title)}</b><small>${m.date ? fmtDate(m.date) + " · " : ""}${esc(matLab(m))} · ${m.pages} ${m.pages > 1 ? "pages" : "page"}</small></span></a>`).join("")
@@ -1807,9 +1925,10 @@ function renderDrawer(){
       + `<button class="dr-link sec" type="button" data-drq="day"><span class="n">🎯</span><span class="t"><b>Quiz this day</b><small>10 random questions</small></span></button>`;
   $("#drDays").innerHTML = DAYS_NEWEST().map(d => `<button class="dr-link" type="button" data-drd="${d.day}" aria-current="${mode === "day" && cur.day === d.day}" style="--dc:${dayColor(d)}">${icon(d.icon)}
       <span class="t"><b>Day ${d.day}</b><small>${esc(d.title)}</small></span><span class="pc">🎧${heardIn(d)}/${d.audios.length}</span></button>`).join("") +
-    `<p class="dr-more">Tracker · Quiz · Materials · Sheets</p>` +
+    `<p class="dr-more">Tracker · Quiz · Words · Materials · Sheets</p>` +
     `<button class="dr-link" type="button" data-tracker="1" aria-current="${trk}" style="--dc:var(--green)">${icon("calendar")}<span class="t"><b>Activity tracker</b><small>${DAYS.filter(tkFull).length}/${DAYS.length} days done</small></span></button>` +
     `<button class="dr-link" type="button" data-drq="1" aria-current="${quiz}" style="--dc:var(--coral)">${icon("target")}<span class="t"><b>Quiz</b><small>Pick one or more days</small></span></button>` +
+    (VOCAB.length ? `<button class="dr-link" type="button" data-words="1" aria-current="${wds}" style="--dc:var(--indigo)">${icon("book")}<span class="t"><b>Verbs & nouns</b><small>${VOCAB.filter(e => e.k === "v").length} verbs · ${VOCAB.filter(e => e.k === "n").length} nouns</small></span></button>` : "") +
     (MATS.length ? `<button class="dr-link" type="button" data-drm="1" aria-current="${mats}" style="--dc:var(--teal)">${icon("file")}<span class="t"><b>Materials</b><small>${MATS.length} PDFs · ${VIDS.length} videos</small></span></button>` : "") +
     SHEET_SETS.map(k => `<div class="dr-fold${drFold.has(k) ? " open" : ""}"><div class="dr-frow"><button class="dr-link" type="button" data-sheets="${k}" aria-current="${shs && shSet === k}" style="--dc:${SETS[k].color}">${icon(SETS[k].icon)}<span class="t"><b>${SETS[k].title}</b><small>${SETS[k].sub} · ${setSheets(k).length} sheets</small></span></button>
       <button class="dr-chev" type="button" data-drfold="${k}" aria-expanded="${drFold.has(k)}" aria-label="Show the ${SETS[k].title} list">›</button></div>
@@ -1853,6 +1972,8 @@ drawer.addEventListener("click", e => {
   if (tk) { drawerOpen(false); $(`#tk-${tk.dataset.drtk}`)?.scrollIntoView({behavior: reduce ? "auto" : "smooth"}); return; }
   const sh = e.target.closest("[data-sheet], [data-sheets]");
   if (sh) { drawerOpen(false); return; }  // the document click handler opens the sheet
+  const wg = e.target.closest("[data-wgo]");
+  if (wg) { drawerOpen(false); if (wSort !== "topic" || wQ) { wSort = "topic"; wQ = ""; openWords(false); } $(`#wg-${wg.dataset.wgo}`)?.scrollIntoView({behavior: reduce ? "auto" : "smooth"}); return; }  // the document click handler opens the sheet
   if (m) { drawerOpen(false); openMaterials(true); }
   else if (s) { drawerOpen(false); const sec = $(`#sec-${s.dataset.drs}`); if (sec?.classList.contains("collapsed")) { setFold(sec, false); foldBtnSync(); } sec?.scrollIntoView({behavior: reduce ? "auto" : "smooth"}); }
   else if (d) { drawerOpen(false); go(+d.dataset.drd, true); }
@@ -2024,5 +2145,6 @@ go(DAYS.some(d => d.day === startDay) ? startDay : DAYS[DAYS.length-1].day, fals
 if (location.hash === "#quiz") openQuizSetup(false);
 if (location.hash === "#materials") openMaterials(false);
 if (location.hash === "#tracker") openTracker(false);
+if (location.hash === "#words") openWords(false);
 { const hs = SHEET_SETS.find(k => SETS[k].hash === location.hash); if (hs) openSheets(false, null, hs); }
 </script>

@@ -113,6 +113,82 @@ def prepare(path):
     return page, used
 
 
+# ---------- Verbs & nouns page (data/vocab.json) ----------
+import re
+_HARAKAT = re.compile("[\u064B-\u0652\u0670\u0640]")
+
+
+def vnorm(t):
+    t = _HARAKAT.sub("", t)
+    t = re.sub("[أإآٱ]", "ا", t).replace("ة", "ه").replace("ى", "ي").replace("چ", "ك")
+    t = re.sub("[؟?!.,،…()]", " ", t)
+    out = []
+    for w in t.split():
+        for pre in ("وال", "بال", "فال", "لل", "ال"):
+            if w.startswith(pre) and len(w) - len(pre) >= 2:
+                w = w[len(pre):]
+                break
+        out.append(w)
+    return " ".join(out)
+
+
+def unmark(t):  # [r:A|B] -> "A B" (every alternative)
+    return re.sub(r"\[[rbg]:([^\]]*)\]", lambda m: " " + m.group(1).replace("|", " ") + " ", t)
+
+
+def vocab(days):
+    """Fill in, for each word: the days it appears on (d), its first phrase (ex) and the teacher saying it (clip).
+    Every Arabic form listed for a word must appear in the lessons (never invent words): warn otherwise."""
+    path = os.path.join(DATA, "vocab.json")
+    if not os.path.exists(path):
+        return []
+    V = json.load(open(path, encoding="utf-8"))
+    cards = []  # (day, card index, item, " text ", [(row text, clip)])
+    for d in days:
+        c = 0
+        for s in d["sections"]:
+            for it in s["items"]:
+                if "audio" in it:
+                    continue
+                wc = (it.get("clip") or {}).get("w") or []
+                rows = [(" " + vnorm(unmark(r[0])) + " ", (it["clip"]["f"], wc[k][0], wc[k][1]) if k < len(wc) and wc[k] else None)
+                        for k, r in enumerate(it["w"])]
+                text = " " + vnorm(unmark(it["ar"])) + " | " + " | ".join(r for r, _ in rows) + " "
+                notes = " " + vnorm(" | ".join([r[1] for r in it["w"] if isinstance(r[1], str)] + [s["note"] if isinstance(s.get("note"), str) else ""])) + " "  # "(lesson: …)" notes
+                cards.append((d["day"], c, it, text, rows, notes))
+                c += 1
+    bad = 0
+    for e in V:
+        keys = [e["ar"]] + [x["ar"] for x in e.get("forms", []) + e.get("more", [])] + e.get("m", [])
+        own_keys = [k for k in dict.fromkeys(" " + vnorm(k) + " " for k in keys) if k.strip()]
+        if e.get("lesson"):  # the formal lesson word: checked, but not used to place the word on days
+            keys += e["lesson"]["ar"].split("/")
+        keys = [k for k in dict.fromkeys(" " + vnorm(k) + " " for k in keys) if k.strip()]
+        head = keys[0]
+        hits = [x for x in cards if any(k in x[3] for k in own_keys)]
+        shown = keys[1:] if len(keys) > 1 else keys  # the headword may be the plain form of a lesson word (قَلْبَكْ -> قَلْبْ)
+        if not hits:
+            print(f"WARNING vocab: {e['ar']} ({e['en']}) is not in any lesson")
+            bad += 1
+        for k in shown:
+            if not any(k in x[3] or k in x[5] for x in cards):
+                print(f"WARNING vocab: {k.strip()} ({e['en']}) is not in any lesson")
+                bad += 1
+        e["d"] = sorted({x[0] for x in hits})
+        if hits:
+            own = [x for x in hits if head in x[3]] or hits  # an example with the word itself, else with one of its forms
+            first = min(own, key=lambda x: (x[0], x[1]))
+            e["ex"] = {"day": first[0], "id": f"d{first[0]}-{first[1]}", "ar": first[2]["ar"], "en": first[2]["en"]}
+        clips = [(r == head, x[0], cl) for x in hits for r, cl in x[4] if cl and any(r == k for k in own_keys)]
+        if clips:
+            best = sorted(clips, key=lambda t: (not t[0], t[1]))[0]
+            e["clip"] = list(best[2])
+        e.pop("m", None)
+    print(f"Verbs & nouns: {sum(e['k'] == 'v' for e in V)} verbs, {sum(e['k'] == 'n' for e in V)} nouns"
+          f", {sum(1 for e in V if 'clip' in e)} with the teacher's word clip" + (f", {bad} WARNINGS" if bad else ""))
+    return V
+
+
 def main():
     days, used = [], []
     for p in sorted(glob.glob(os.path.join(DATA, "days", "day*.json"))):
@@ -140,7 +216,8 @@ def main():
     body = (tpl.replace("__DATA__", json.dumps(days, ensure_ascii=False, separators=(",", ":")))
                .replace("__MATERIALS__", json.dumps(mats, ensure_ascii=False, separators=(",", ":")))
                .replace("__SHEETS__", json.dumps(sheets, ensure_ascii=False, separators=(",", ":")))
-               .replace("__VIDEOS__", json.dumps(vids, ensure_ascii=False, separators=(",", ":"))))
+               .replace("__VIDEOS__", json.dumps(vids, ensure_ascii=False, separators=(",", ":")))
+               .replace("__VOCAB__", json.dumps(vocab(days), ensure_ascii=False, separators=(",", ":"))))
     # "Last updated" stamp at the end of the side menu: build time in UAE time (Asia/Dubai)
     from datetime import datetime
     from zoneinfo import ZoneInfo

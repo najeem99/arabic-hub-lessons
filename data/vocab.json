@@ -1,0 +1,4691 @@
+[
+ {
+  "k": "v",
+  "g": "Be & have",
+  "ar": "كَانْ",
+  "ten": "kān",
+  "tta": "கான்",
+  "en": "was (he was)",
+  "tm": "இருந்தான்",
+  "lesson": {
+   "ar": "كُنْتُ",
+   "ten": "kuntu"
+  },
+  "forms": [
+   {
+    "ar": "كِنْتْ",
+    "ten": "kint",
+    "en": "I was"
+   },
+   {
+    "ar": "كَانَتْ",
+    "ten": "kānat",
+    "en": "she was"
+   },
+   {
+    "ar": "كَانُوا",
+    "ten": "kānu",
+    "en": "they were"
+   },
+   {
+    "ar": "كِنَّا",
+    "ten": "kinna",
+    "en": "we were (lesson كُنَّا kunna)"
+   }
+  ],
+  "trick": "kān sounds like Tamil \"kaanom\" (missing): he was here, now he's gone!"
+ },
+ {
+  "k": "v",
+  "g": "Be & have",
+  "ar": "عِنْدِي",
+  "ten": "'indi",
+  "tta": "இந்தி",
+  "en": "I have (lit. with me)",
+  "tm": "என்னிடம் உள்ளது",
+  "forms": [
+   {
+    "ar": "عِنْدَكْ",
+    "ten": "'indak",
+    "en": "you have"
+   },
+   {
+    "ar": "عِنْدِجْ",
+    "ten": "'indich",
+    "en": "you have (to a woman)"
+   },
+   {
+    "ar": "عِنْدَه",
+    "ten": "'indah",
+    "en": "he has"
+   }
+  ],
+  "trick": "'indi = \"Hindi\": I have a Hindi book. (Not a verb in Arabic, عِنْدْ = with, but it is how you say \"have\".)"
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "أَسِيرْ",
+  "ten": "asīr",
+  "tta": "அஸீர்",
+  "en": "I go (UAE)",
+  "tm": "நான் போகிறேன்",
+  "forms": [
+   {
+    "ar": "تْسِيرْ",
+    "ten": "tsīr",
+    "en": "you go"
+   },
+   {
+    "ar": "تْسِيرِينْ",
+    "ten": "tsīreen",
+    "en": "you go (to a woman)"
+   },
+   {
+    "ar": "تْسِيرُونْ",
+    "ten": "tsīroon",
+    "en": "you (all) go"
+   },
+   {
+    "ar": "يْسِيرْ",
+    "ten": "ysīr",
+    "en": "he goes"
+   },
+   {
+    "ar": "سِرْتْ",
+    "ten": "sirt",
+    "en": "I went"
+   }
+  ],
+  "trick": "asīr: \"a-SEER\": I go to see the seer.",
+  "m": [
+   "أَسِيرِ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "يْرُوحْ",
+  "ten": "yrooh",
+  "tta": "ய்ரூஹ்",
+  "en": "he goes",
+  "tm": "அவன் போகிறான்",
+  "forms": [
+   {
+    "ar": "رُوحْ",
+    "ten": "rooh",
+    "en": "go!"
+   },
+   {
+    "ar": "تِرُوحْ",
+    "ten": "tirooh",
+    "en": "you go"
+   },
+   {
+    "ar": "رِحْتْ",
+    "ten": "riht",
+    "en": "I went"
+   },
+   {
+    "ar": "رَاحْ",
+    "ten": "rāh",
+    "en": "he went"
+   },
+   {
+    "ar": "رَايْحِينْ",
+    "ten": "rāyheen",
+    "en": "going (group; lesson ذَاهِبُونْ)"
+   }
+  ],
+  "trick": "rooh = Tamil \"ரூட்\" (route): take the route and go.",
+  "m": [
+   "ذَاهِبُونْ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "أَيِي",
+  "ten": "ayi",
+  "tta": "அயீ",
+  "en": "I come (UAE, ج said y)",
+  "tm": "நான் வருகிறேன்",
+  "lesson": {
+   "ar": "أَجِي",
+   "ten": "aji"
+  },
+  "forms": [
+   {
+    "ar": "يِيِي",
+    "ten": "yiyi",
+    "en": "he comes (lesson يِيجِي)"
+   },
+   {
+    "ar": "يَايْ",
+    "ten": "yāy",
+    "en": "coming (lesson جَايْ)"
+   },
+   {
+    "ar": "يِيتْ",
+    "ten": "yeet",
+    "en": "you came (lesson جِئْتْ)"
+   },
+   {
+    "ar": "بِتْيِي",
+    "ten": "bityi",
+    "en": "you will come"
+   },
+   {
+    "ar": "بِتْيِينْ",
+    "ten": "bityeen",
+    "en": "you will come (to a woman)"
+   }
+  ],
+  "trick": "ayi sounds like \"aayi\" (Hindi: has come): aayi = I come.",
+  "m": [
+   "جَايْ",
+   "يِيجِي",
+   "جِئْتْ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "تَعَالْ",
+  "ten": "ta'āl",
+  "tta": "தஆல்",
+  "en": "come! (to a man)",
+  "tm": "வா"
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "رَدَّيْتْ",
+  "ten": "raddait",
+  "tta": "ரத்தைத்",
+  "en": "I went back (Gulf)",
+  "tm": "நான் திரும்பிப் போனேன்",
+  "lesson": {
+   "ar": "رِجَعْتْ",
+   "ten": "rija't"
+  },
+  "forms": [
+   {
+    "ar": "تِرْجَعْ",
+    "ten": "tirja'",
+    "en": "you return"
+   }
+  ],
+  "trick": "radd = \"red light\": at the red light I turned back.",
+  "m": [
+   "رِجَعْتْ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "أَسَافِرْ",
+  "ten": "asāfir",
+  "tta": "அஸாஃபிர்",
+  "en": "I travel",
+  "tm": "நான் பயணம் செய்கிறேன்",
+  "forms": [
+   {
+    "ar": "بِتْسَافِرْ",
+    "ten": "bitsāfir",
+    "en": "you will travel"
+   },
+   {
+    "ar": "بِتْسَافْرِينْ",
+    "ten": "bitsāfreen",
+    "en": "you will travel (to a woman)"
+   }
+  ],
+  "trick": "safar = Hindi/Urdu \"safar\" (journey)."
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "نْغَادِرْ",
+  "ten": "nghādir",
+  "tta": "ன்காதிர்",
+  "en": "we leave / depart",
+  "tm": "நாங்கள் புறப்படுகிறோம்",
+  "forms": [
+   {
+    "ar": "غَادَرْ",
+    "ten": "ghādar",
+    "en": "he left"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "تَرَكْتْ",
+  "ten": "tarakt",
+  "tta": "தரக்த்",
+  "en": "I left / quit",
+  "tm": "நான் விட்டுவிட்டேன்"
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "أَطْلَعْ",
+  "ten": "aṭla'",
+  "tta": "அத்லஃ",
+  "en": "I go out",
+  "tm": "நான் வெளியே போகிறேன்"
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "اِمْشِ",
+  "ten": "imshi",
+  "tta": "இம்ஷி",
+  "en": "walk! / go on",
+  "tm": "நட"
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "خِذْ",
+  "ten": "khidh",
+  "tta": "கித்",
+  "en": "take! (a turn)",
+  "tm": "எடு / திரும்பு",
+  "forms": [
+   {
+    "ar": "خُشّْ",
+    "ten": "khushsh",
+    "en": "turn / enter (Gulf)"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "رَاكْبِينْ",
+  "ten": "rākbeen",
+  "tta": "ராக்பீன்",
+  "en": "riding / getting in (group)",
+  "tm": "ஏறிக்கொண்டிருக்கிறார்கள்",
+  "lesson": {
+   "ar": "رَاكِبُونْ",
+   "ten": "rākiboon"
+  }
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "يْسُوقْ",
+  "ten": "ysoog",
+  "tta": "ய்ஸூக்",
+  "en": "he drives (ق = g)",
+  "tm": "அவன் ஓட்டுகிறான்",
+  "lesson": {
+   "ar": "يَسُوقْ",
+   "ten": "yasooq"
+  },
+  "forms": [
+   {
+    "ar": "سَايِقْ",
+    "ten": "sāyig",
+    "en": "driver (see Nouns)"
+   }
+  ],
+  "trick": "ysoog: drives to the \"souk\"."
+ },
+ {
+  "k": "v",
+  "g": "Sit, sleep & rest",
+  "ar": "أَيْلِسْ",
+  "ten": "aylis",
+  "tta": "அய்லிஸ்",
+  "en": "I sit (UAE, ج said y)",
+  "tm": "நான் உட்காருகிறேன்",
+  "lesson": {
+   "ar": "أَجْلِسْ",
+   "ten": "ajlis"
+  },
+  "forms": [
+   {
+    "ar": "يَالْسِينْ",
+    "ten": "yālseen",
+    "en": "sitting (group; lesson جَالِسُونْ)"
+   },
+   {
+    "ar": "جَالْسَة",
+    "ten": "jālsa",
+    "en": "sitting (a woman)"
+   }
+  ],
+  "m": [
+   "جَالِسُونْ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Sit, sleep & rest",
+  "ar": "تَنَامْ",
+  "ten": "tanām",
+  "tta": "தனாம்",
+  "en": "you sleep",
+  "tm": "நீ தூங்குகிறாய்",
+  "forms": [
+   {
+    "ar": "نَايْمَة",
+    "ten": "nāyma",
+    "en": "sleeping (a woman; lesson نَائِمَة)"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Sit, sleep & rest",
+  "ar": "قِمْتْ",
+  "ten": "gimt",
+  "tta": "கிம்த்",
+  "en": "you got up (ق = g)",
+  "tm": "நீ எழுந்தாய்"
+ },
+ {
+  "k": "v",
+  "g": "Sit, sleep & rest",
+  "ar": "نِرْتَاحْ",
+  "ten": "nirtāh",
+  "tta": "நிர்தாஹ்",
+  "en": "we rest / get relief",
+  "tm": "நாங்கள் ஓய்வெடுக்கிறோம்",
+  "forms": [
+   {
+    "ar": "مِرْتَاحْ",
+    "ten": "mirtāh",
+    "en": "comfortable / at ease"
+   }
+  ],
+  "trick": "rāha = \"raahat\" (Hindi: relief)."
+ },
+ {
+  "k": "v",
+  "g": "Sit, sleep & rest",
+  "ar": "تِصْبَحْ",
+  "ten": "tisbah",
+  "tta": "திஸ்பஹ்",
+  "en": "may you wake up (تِصْبَحْ عَلَى خَيْرْ = good night)",
+  "tm": "நீ விழித்தெழு",
+  "forms": [
+   {
+    "ar": "تِصْبَحِينْ",
+    "ten": "tisbaheen",
+    "en": "(to a woman)"
+   }
+  ],
+  "trick": "subh = morning: wake up to the morning."
+ },
+ {
+  "k": "v",
+  "g": "Live & work",
+  "ar": "يِسْكِنْ",
+  "ten": "yiskin",
+  "tta": "யிஸ்கின்",
+  "en": "he lives (stays)",
+  "tm": "அவன் வசிக்கிறான்",
+  "forms": [
+   {
+    "ar": "سَاكِنْ",
+    "ten": "sākin",
+    "en": "living (a man)"
+   },
+   {
+    "ar": "سَاكْنَة",
+    "ten": "sākna",
+    "en": "living (a woman)"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Live & work",
+  "ar": "نَعِيشْ",
+  "ten": "na'eesh",
+  "tta": "நஈஷ்",
+  "en": "we live",
+  "tm": "நாங்கள் வாழ்கிறோம்"
+ },
+ {
+  "k": "v",
+  "g": "Live & work",
+  "ar": "أَشْتَغِلْ",
+  "ten": "ashtaghil",
+  "tta": "அஷ்தகில்",
+  "en": "I work",
+  "tm": "நான் வேலை செய்கிறேன்",
+  "forms": [
+   {
+    "ar": "يِشْتَغِلْ",
+    "ten": "yishtaghil",
+    "en": "he works"
+   },
+   {
+    "ar": "تِشْتَغِلْ",
+    "ten": "tishtaghil",
+    "en": "you work"
+   },
+   {
+    "ar": "تِشْتَغْلِينْ",
+    "ten": "tishtaghleen",
+    "en": "you work (to a woman)"
+   },
+   {
+    "ar": "نِشْتَغِلْ",
+    "ten": "nishtaghil",
+    "en": "we work (lesson نَعْمَلْ)"
+   }
+  ],
+  "m": [
+   "نَعْمَلْ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Live & work",
+  "ar": "يِدْرِسُونْ",
+  "ten": "yidrisoon",
+  "tta": "யித்ரிஸூன்",
+  "en": "they study",
+  "tm": "அவர்கள் படிக்கிறார்கள்",
+  "trick": "madrasa (school) has the same root d-r-s."
+ },
+ {
+  "k": "v",
+  "g": "Live & work",
+  "ar": "تْخَرَّجْتْ",
+  "ten": "tkharrajt",
+  "tta": "த்கர்ரஜ்த்",
+  "en": "I graduated",
+  "tm": "நான் பட்டம் பெற்றேன்",
+  "forms": [
+   {
+    "ar": "مِتْخَرِّجْ",
+    "ten": "mitkharrij",
+    "en": "graduated"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Live & work",
+  "ar": "نُدَرِّبْ",
+  "ten": "nudarrib",
+  "tta": "நுதர்ரிப்",
+  "en": "we train (teach)",
+  "tm": "நாங்கள் பயிற்சி அளிக்கிறோம்",
+  "forms": [
+   {
+    "ar": "مُدَرِّبَة",
+    "ten": "mudarriba",
+    "en": "trainer (a woman)"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Live & work",
+  "ar": "نُمَارِسْ",
+  "ten": "numāris",
+  "tta": "நுமாரிஸ்",
+  "en": "we practise / do (a sport)",
+  "tm": "நாங்கள் பயிற்சி செய்கிறோம்"
+ },
+ {
+  "k": "v",
+  "g": "Live & work",
+  "ar": "نَلْعَبْ",
+  "ten": "nal'ab",
+  "tta": "நல்அப்",
+  "en": "we play",
+  "tm": "நாங்கள் விளையாடுகிறோம்"
+ },
+ {
+  "k": "v",
+  "g": "Live & work",
+  "ar": "اِلْتَحَقْتْ",
+  "ten": "iltahagt",
+  "tta": "இல்தஹக்த்",
+  "en": "I joined / enrolled",
+  "tm": "நான் சேர்ந்தேன்"
+ },
+ {
+  "k": "v",
+  "g": "Live & work",
+  "ar": "شَارَكْتْ",
+  "ten": "shārakt",
+  "tta": "ஷாரக்த்",
+  "en": "I took part",
+  "tm": "நான் பங்கேற்றேன்",
+  "trick": "\"share-akt\": I shared in the act."
+ },
+ {
+  "k": "v",
+  "g": "Eat & drink",
+  "ar": "يَاكْلُونْ",
+  "ten": "yākloon",
+  "tta": "யாக்லூன்",
+  "en": "they eat",
+  "tm": "அவர்கள் சாப்பிடுகிறார்கள்"
+ },
+ {
+  "k": "v",
+  "g": "Eat & drink",
+  "ar": "أَشْرَبْ",
+  "ten": "ashrab",
+  "tta": "அஷ்ரப்",
+  "en": "I drink",
+  "tm": "நான் குடிக்கிறேன்",
+  "forms": [
+   {
+    "ar": "تِشْرَبْ",
+    "ten": "tishrab",
+    "en": "you drink"
+   },
+   {
+    "ar": "لَا تِشْرَبْ",
+    "ten": "la tishrab",
+    "en": "don't drink"
+   }
+  ],
+  "trick": "sharbat (Hindi drink) comes from shariba, to drink.",
+  "m": [
+   "أَشْرَبِ",
+   "تِشْرَبِ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Say, talk & call",
+  "ar": "أَتْكَلَّمْ",
+  "ten": "atkallam",
+  "tta": "அத்கல்லம்",
+  "en": "I talk / speak",
+  "tm": "நான் பேசுகிறேன்",
+  "forms": [
+   {
+    "ar": "بَتْكَلَّمْ",
+    "ten": "batkallam",
+    "en": "I'm going to talk (Gulf)"
+   },
+   {
+    "ar": "تِتْكَلَّمْ",
+    "ten": "titkallam",
+    "en": "you speak"
+   },
+   {
+    "ar": "يِتْكَلَّمْ",
+    "ten": "yitkallam",
+    "en": "he talks"
+   },
+   {
+    "ar": "نِتْكَلَّمْ",
+    "ten": "nitkallam",
+    "en": "we talk (lesson نِتْحَدَّثْ)"
+   },
+   {
+    "ar": "تْكَلَّمْ",
+    "ten": "tkallam",
+    "en": "speak!"
+   }
+  ],
+  "trick": "kalām (talk) = \"kalam\" (pen) of the mouth.",
+  "m": [
+   "نِتْحَدَّثْ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Say, talk & call",
+  "ar": "أَرْمِسْ",
+  "ten": "armis",
+  "tta": "அர்மிஸ்",
+  "en": "I talk (Emirati)",
+  "tm": "நான் பேசுகிறேன் (எமிராத்தி)",
+  "lesson": {
+   "ar": "أَتْكَلَّمْ",
+   "ten": "atkallam"
+  },
+  "forms": [
+   {
+    "ar": "بْهَالرَّمْسَة",
+    "ten": "bhar-ramsa",
+    "en": "by this talk (Emirati)"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Say, talk & call",
+  "ar": "أَكَلِّمَكْ",
+  "ten": "akallimak",
+  "tta": "அகல்லிமக்",
+  "en": "I'll talk to you / call you",
+  "tm": "உன்னிடம் பேசுகிறேன்",
+  "forms": [
+   {
+    "ar": "بَكَلِّمَكْ",
+    "ten": "bakallimak",
+    "en": "I will talk to you (Gulf بـ = will; lesson رَاحْ أَكَلِّمَكْ)"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Say, talk & call",
+  "ar": "تْقُولْ",
+  "ten": "tgool",
+  "tta": "த்கூல்",
+  "en": "you say (ق = g)",
+  "tm": "நீ சொல்கிறாய்",
+  "forms": [
+   {
+    "ar": "لَا تْقُولْ",
+    "ten": "la tgool",
+    "en": "don't say"
+   },
+   {
+    "ar": "تْقُولِينْ",
+    "ten": "tgooleen",
+    "en": "you say (to a woman)"
+   },
+   {
+    "ar": "قِلْتْ",
+    "ten": "gilt",
+    "en": "you said"
+   },
+   {
+    "ar": "قَالْ",
+    "ten": "gāl",
+    "en": "he said"
+   },
+   {
+    "ar": "قَالِّي",
+    "ten": "gālli",
+    "en": "he told me"
+   }
+  ],
+  "trick": "gāl = \"gaal\" (cheek): words come out past the cheeks."
+ },
+ {
+  "k": "v",
+  "g": "Say, talk & call",
+  "ar": "تْخَبِّرْنِي",
+  "ten": "tkhabbirni",
+  "tta": "த்கப்பிர்னி",
+  "en": "you tell me / inform me",
+  "tm": "நீ எனக்குச் சொல்",
+  "forms": [
+   {
+    "ar": "أَخْبَارْ",
+    "ten": "akhbār",
+    "en": "news (see Nouns)"
+   }
+  ],
+  "trick": "khabar = Hindi \"khabar\" (news)."
+ },
+ {
+  "k": "v",
+  "g": "Say, talk & call",
+  "ar": "دَقَّيْتْ",
+  "ten": "daggait",
+  "tta": "தக்கைத்",
+  "en": "you rang / called (Gulf, ق = g)",
+  "tm": "நீ அழைத்தாய்",
+  "lesson": {
+   "ar": "اتَّصَلْتْ",
+   "ten": "ittasalt"
+  },
+  "forms": [
+   {
+    "ar": "اتَّصِلْ",
+    "ten": "ittasil",
+    "en": "call!"
+   }
+  ],
+  "trick": "dagg = knock: \"dug-dug\" on the door, ringing.",
+  "m": [
+   "اتَّصَلْتْ",
+   "اتَّصِلْ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "See, know & think",
+  "ar": "أَشُوفْ",
+  "ten": "ashoof",
+  "tta": "அஷூஃப்",
+  "en": "I see",
+  "tm": "நான் பார்க்கிறேன்",
+  "forms": [
+   {
+    "ar": "تْشُوفْ",
+    "ten": "tshoof",
+    "en": "you see"
+   },
+   {
+    "ar": "تْشُوفِينْ",
+    "ten": "tshoofeen",
+    "en": "you see (to a woman)"
+   },
+   {
+    "ar": "تْشُوفُونْ",
+    "ten": "tshoofoon",
+    "en": "you (all) see"
+   },
+   {
+    "ar": "شِفْتْ",
+    "ten": "shift",
+    "en": "I saw"
+   },
+   {
+    "ar": "شِفْتَهْ",
+    "ten": "shiftah",
+    "en": "I saw him"
+   },
+   {
+    "ar": "شِفْتْنِي",
+    "ten": "shiftni",
+    "en": "you saw me"
+   },
+   {
+    "ar": "أَشُوفَكْ",
+    "ten": "ashoofak",
+    "en": "see you (to a man)"
+   },
+   {
+    "ar": "أَشُوفِجْ",
+    "ten": "ashoofich",
+    "en": "see you (to a woman)"
+   }
+  ],
+  "trick": "shoof = \"show\": show me, I see.",
+  "m": [
+   "أَشُوفِ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "See, know & think",
+  "ar": "أَدْرِي",
+  "ten": "adri",
+  "tta": "அத்ரி",
+  "en": "I know (Gulf)",
+  "tm": "எனக்குத் தெரியும்",
+  "lesson": {
+   "ar": "أَعْرِفْ",
+   "ten": "a'rif"
+  },
+  "forms": [
+   {
+    "ar": "مَا أَدْرِي",
+    "ten": "ma adri",
+    "en": "I don't know"
+   }
+  ],
+  "m": [
+   "أَعْرِفْ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "See, know & think",
+  "ar": "أَتْذَكَّرْ",
+  "ten": "atdhakkar",
+  "tta": "அத்தக்கர்",
+  "en": "I remember",
+  "tm": "எனக்கு நினைவிருக்கிறது"
+ },
+ {
+  "k": "v",
+  "g": "See, know & think",
+  "ar": "نْسِيتْ",
+  "ten": "nseet",
+  "tta": "ன்ஸீத்",
+  "en": "I forgot",
+  "tm": "நான் மறந்துவிட்டேன்",
+  "trick": "nseet sounds like \"naseeb\": by bad naseeb I forgot."
+ },
+ {
+  "k": "v",
+  "g": "See, know & think",
+  "ar": "يِتْخَيَّلْ",
+  "ten": "yitkhayyal",
+  "tta": "யித்கய்யல்",
+  "en": "he imagines",
+  "tm": "அவன் கற்பனை செய்கிறான்",
+  "trick": "khayāl = Hindi \"khayal\" (thought)."
+ },
+ {
+  "k": "v",
+  "g": "See, know & think",
+  "ar": "تَقْصِدْ",
+  "ten": "tagsid",
+  "tta": "தக்ஸித்",
+  "en": "you mean (ق = g)",
+  "tm": "நீ சொல்ல வருகிறாய்"
+ },
+ {
+  "k": "v",
+  "g": "Want, like & can",
+  "ar": "أَبَا",
+  "ten": "abā",
+  "tta": "அபா",
+  "en": "I want (UAE)",
+  "tm": "எனக்கு வேண்டும்",
+  "lesson": {
+   "ar": "أَبْغَى",
+   "ten": "abgha"
+  },
+  "forms": [
+   {
+    "ar": "أَبِي",
+    "ten": "abi",
+    "en": "I want (Gulf)"
+   },
+   {
+    "ar": "أَبْغَى",
+    "ten": "abgha",
+    "en": "I want (Saudi)"
+   },
+   {
+    "ar": "تِبَا",
+    "ten": "tibā",
+    "en": "you want (UAE)"
+   },
+   {
+    "ar": "تِبْغَى",
+    "ten": "tibgha",
+    "en": "you want (Saudi)"
+   },
+   {
+    "ar": "تِبِي",
+    "ten": "tibi",
+    "en": "you want (Najdi)"
+   },
+   {
+    "ar": "يَبَا",
+    "ten": "yabā",
+    "en": "he wants"
+   },
+   {
+    "ar": "تِبَانِي",
+    "ten": "tibāni",
+    "en": "you want me"
+   },
+   {
+    "ar": "أَبَاهْ",
+    "ten": "abāh",
+    "en": "I want it"
+   }
+  ],
+  "trick": "abā = \"appa\": I want appa!"
+ },
+ {
+  "k": "v",
+  "g": "Want, like & can",
+  "ar": "أَحِبّْ",
+  "ten": "ahibb",
+  "tta": "அஹிப்",
+  "en": "I like / love",
+  "tm": "நான் விரும்புகிறேன்",
+  "lesson": {
+   "ar": "أُحِبُّ",
+   "ten": "uhibbu"
+  },
+  "forms": [
+   {
+    "ar": "مَا أَحِبّْ",
+    "ten": "ma ahibb",
+    "en": "I don't like"
+   }
+  ],
+  "trick": "habibi (my love) is from the same word."
+ },
+ {
+  "k": "v",
+  "g": "Want, like & can",
+  "ar": "أَقْدَرْ",
+  "ten": "agdar",
+  "tta": "அக்தர்",
+  "en": "I can (ق = g)",
+  "tm": "என்னால் முடியும்",
+  "forms": [
+   {
+    "ar": "أَرُومْ",
+    "ten": "aroom",
+    "en": "I can (UAE)"
+   },
+   {
+    "ar": "يِقْدَرْ",
+    "ten": "yigdar",
+    "en": "he can"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Want, like & can",
+  "ar": "مُمْكِنْ",
+  "ten": "mumkin",
+  "tta": "மும்கின்",
+  "en": "possible / can (you)?",
+  "tm": "முடியுமா?",
+  "forms": [
+   {
+    "ar": "مُمْكِنْ تِسَكِّرْ…?",
+    "ten": "mumkin tsakkir",
+    "en": "can you shut…?"
+   }
+  ],
+  "trick": "mumkin = Hindi \"mumkin\" (possible). Same word!"
+ },
+ {
+  "k": "v",
+  "g": "Buy, pay & give",
+  "ar": "أَشْتَرِي",
+  "ten": "ashtari",
+  "tta": "அஷ்தரி",
+  "en": "I buy",
+  "tm": "நான் வாங்குகிறேன்"
+ },
+ {
+  "k": "v",
+  "g": "Buy, pay & give",
+  "ar": "أَدْفَعْ",
+  "ten": "adfa'",
+  "tta": "அத்ஃபஃ",
+  "en": "I pay",
+  "tm": "நான் பணம் கட்டுகிறேன்",
+  "forms": [
+   {
+    "ar": "بَدْفَعْ",
+    "ten": "badfa'",
+    "en": "I'll pay (Gulf)"
+   },
+   {
+    "ar": "سَأَدْفَعْ",
+    "ten": "sa'adfa'",
+    "en": "I will pay (formal)"
+   }
+  ],
+  "trick": "adfa': \"a dafa\" (Hindi: one time): pay one time."
+ },
+ {
+  "k": "v",
+  "g": "Buy, pay & give",
+  "ar": "عَطْنِي",
+  "ten": "'atni",
+  "tta": "அத்னி",
+  "en": "give me! (to a man)",
+  "tm": "எனக்குக் கொடு",
+  "forms": [
+   {
+    "ar": "عْطِينِي",
+    "ten": "'teeni",
+    "en": "give me (to a woman)"
+   },
+   {
+    "ar": "تَعْطِينِي",
+    "ten": "ta'teeni",
+    "en": "you give me"
+   },
+   {
+    "ar": "أَعْطِيكْ",
+    "ten": "a'teek",
+    "en": "I give you"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Buy, pay & give",
+  "ar": "أَيِيبْ",
+  "ten": "ayeeb",
+  "tta": "அயீப்",
+  "en": "I bring (UAE, ج said y)",
+  "tm": "நான் கொண்டு வருகிறேன்",
+  "lesson": {
+   "ar": "أَجِيبْ",
+   "ten": "ajeeb"
+  }
+ },
+ {
+  "k": "v",
+  "g": "Buy, pay & give",
+  "ar": "حَطَّيْتَهْ",
+  "ten": "hattaitah",
+  "tta": "ஹத்தைதஹ்",
+  "en": "I put it (Gulf)",
+  "tm": "நான் அதை வைத்தேன்",
+  "lesson": {
+   "ar": "وَضَعْتَهْ",
+   "ten": "wadha'tah"
+  }
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "تْسَوِّي",
+  "ten": "tsawwi",
+  "tta": "த்ஸவ்வி",
+  "en": "you do / make",
+  "tm": "நீ செய்கிறாய்",
+  "forms": [
+   {
+    "ar": "سَوَّيْتْ",
+    "ten": "sawwait",
+    "en": "you did"
+   },
+   {
+    "ar": "شُو تْسَوِّي?",
+    "ten": "shu tsawwi",
+    "en": "what are you doing?"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "صَارْ",
+  "ten": "ṣār",
+  "tta": "ஸார்",
+  "en": "happened",
+  "tm": "நடந்தது",
+  "forms": [
+   {
+    "ar": "شُو صَارْ?",
+    "ten": "shu ṣār",
+    "en": "what happened?"
+   }
+  ],
+  "trick": "ṣār: \"sir, what happened?\""
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "تِسَكِّرْ",
+  "ten": "tsakkir",
+  "tta": "த்ஸக்கிர்",
+  "en": "you shut / close (Gulf)",
+  "tm": "நீ மூடு",
+  "lesson": {
+   "ar": "تِقْفِلْ",
+   "ten": "tigfil"
+  },
+  "trick": "sakkir: \"sugar\": close the sugar tin!",
+  "m": [
+   "تِسَكِّرِ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "تِزْعِجْنِي",
+  "ten": "tiz'ijni",
+  "tta": "திஸ்இஜ்னி",
+  "en": "you disturb me (to a man)",
+  "tm": "நீ என்னைத் தொந்தரவு செய்கிறாய்",
+  "forms": [
+   {
+    "ar": "تِزْعِجِينِي",
+    "ten": "tiz'ijeeni",
+    "en": "(to a woman)"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "حَاوَلْتْ",
+  "ten": "hāwalt",
+  "tta": "ஹாவல்த்",
+  "en": "I tried",
+  "tm": "நான் முயற்சித்தேன்"
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "خَفِّفْ",
+  "ten": "khaffif",
+  "tta": "கஃப்பிஃப்",
+  "en": "reduce! / lighten",
+  "tm": "குறை",
+  "forms": [
+   {
+    "ar": "خَفِّفْ السُّرْعَة",
+    "ten": "khaffif as-sur'a",
+    "en": "slow down"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "صَدَمْنِي",
+  "ten": "sadamni",
+  "tta": "ஸதம்னி",
+  "en": "(he) hit / crashed into me",
+  "tm": "என் மேல் மோதினான்",
+  "trick": "sadam = Hindi/Urdu \"sadma\" (a shock, a hit)."
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "يْصُبّْ",
+  "ten": "ysubb",
+  "tta": "ய்ஸுப்",
+  "en": "(it) pours",
+  "tm": "கொட்டுகிறது"
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "يْنَاسْبَكْ",
+  "ten": "ynāsbak",
+  "tta": "ய்னாஸ்பக்",
+  "en": "suits you",
+  "tm": "உனக்குப் பொருந்தும்",
+  "forms": [
+   {
+    "ar": "مْنَاسِبْ",
+    "ten": "mnāsib",
+    "en": "suitable"
+   }
+  ],
+  "trick": "munasib = Hindi \"munasib\" (suitable)."
+ },
+ {
+  "k": "v",
+  "g": "Wait & hurry",
+  "ar": "تَرَيَّا",
+  "ten": "tarayya",
+  "tta": "தரய்யா",
+  "en": "wait! (Emirati)",
+  "tm": "காத்திரு",
+  "lesson": {
+   "ar": "اِنْتَظِرْ",
+   "ten": "intadhir"
+  },
+  "forms": [
+   {
+    "ar": "اِتْرَيَّا",
+    "ten": "itrayya",
+    "en": "wait (UAE)"
+   }
+  ],
+  "m": [
+   "اِنْتَظِرْ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Wait & hurry",
+  "ar": "اِصْبِرْ",
+  "ten": "isbir",
+  "tta": "இஸ்பிர்",
+  "en": "be patient / wait",
+  "tm": "பொறுமையாக இரு",
+  "trick": "sabr = Hindi/Urdu \"sabr\" (patience)."
+ },
+ {
+  "k": "v",
+  "g": "Wait & hurry",
+  "ar": "تِسْتَعْجِلْ",
+  "ten": "tista'jil",
+  "tta": "திஸ்தஃஜில்",
+  "en": "you hurry (Gulf)",
+  "tm": "நீ அவசரப்படுகிறாய்",
+  "lesson": {
+   "ar": "تِعْجَلْ",
+   "ten": "ti'jal"
+  },
+  "forms": [
+   {
+    "ar": "لَا تِسْتَعْجِلْ",
+    "ten": "la tista'jil",
+    "en": "don't hurry"
+   }
+  ],
+  "m": [
+   "تِعْجَلْ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Wait & hurry",
+  "ar": "تْأَخَّرْتْ",
+  "ten": "t'akhkhart",
+  "tta": "த்அக்கர்த்",
+  "en": "you were late",
+  "tm": "நீ தாமதமாக வந்தாய்",
+  "forms": [
+   {
+    "ar": "مِتْأَخِّرْ",
+    "ten": "mit'akhkhir",
+    "en": "late"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Meet & greet",
+  "ar": "نِلْتِقِي",
+  "ten": "niltigi",
+  "tta": "நில்திகி",
+  "en": "we meet",
+  "tm": "நாங்கள் சந்திக்கிறோம்",
+  "forms": [
+   {
+    "ar": "بِلِقَاكْ",
+    "ten": "bi ligāk",
+    "en": "(nice) to meet you"
+   }
+  ],
+  "m": [
+   "نِلْتَقِي"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Meet & greet",
+  "ar": "سَمَحْتْ",
+  "ten": "samaht",
+  "tta": "ஸமஹ்த்",
+  "en": "you allowed (لَوْ سَمَحْتْ = please)",
+  "tm": "நீ அனுமதித்தாய்",
+  "forms": [
+   {
+    "ar": "إِسْمَحْ لِي",
+    "ten": "ismah li",
+    "en": "allow me / excuse me (lesson إِسْمَحْنِي)"
+   }
+  ],
+  "trick": "samah: \"summa\": please, just (summa) allow me."
+ },
+ {
+  "k": "v",
+  "g": "Meet & greet",
+  "ar": "تْشَرَّفْنَا",
+  "ten": "tsharrafna",
+  "tta": "த்ஷர்ரஃப்னா",
+  "en": "we are honoured (nice to meet you)",
+  "tm": "எங்களுக்குப் பெருமை"
+ },
+ {
+  "k": "v",
+  "g": "Meet & greet",
+  "ar": "نَوَّرْتْ",
+  "ten": "nawwart",
+  "tta": "நவ்வர்த்",
+  "en": "you lit up (the place) = welcome",
+  "tm": "நீ ஒளியூட்டினாய்",
+  "forms": [
+   {
+    "ar": "نُورْ",
+    "ten": "noor",
+    "en": "light (see Nouns)"
+   }
+  ],
+  "trick": "noor = light, like \"Noor\" the name."
+ },
+ {
+  "k": "v",
+  "g": "Meet & greet",
+  "ar": "أَسْتَوْدِعَكْ",
+  "ten": "astawdi'ak",
+  "tta": "அஸ்தவ்திஅக்",
+  "en": "I entrust you (to God) = goodbye",
+  "tm": "உன்னை (இறைவனிடம்) ஒப்படைக்கிறேன்"
+ },
+ {
+  "k": "v",
+  "g": "Meet & greet",
+  "ar": "قَصَّرْتْ",
+  "ten": "gassart",
+  "tta": "கஸ்ஸர்த்",
+  "en": "you fell short (مَا قَصَّرْتْ = thank you, you did your best)",
+  "tm": "நீ குறைவைத்தாய்"
+ },
+ {
+  "k": "v",
+  "g": "Meet & greet",
+  "ar": "فَاتَتْ",
+  "ten": "fātat",
+  "tta": "ஃபாதத்",
+  "en": "(it) passed",
+  "tm": "கடந்து போனது",
+  "forms": [
+   {
+    "ar": "طَافَتْ",
+    "ten": "ṭāfat",
+    "en": "passed (Gulf)"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Blessings (God …)",
+  "ar": "يِطَوِّلْ",
+  "ten": "yitawwil",
+  "tta": "யிதவ்வில்",
+  "en": "may (God) lengthen (your life)",
+  "tm": "(இறைவன்) நீட்டட்டும்",
+  "lesson": {
+   "ar": "طَوَّلَ",
+   "ten": "tawwala"
+  },
+  "m": [
+   "طَوَّلَ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Blessings (God …)",
+  "ar": "يِجْزِيكْ",
+  "ten": "yijzeek",
+  "tta": "யிஜ்ஸீக்",
+  "en": "may (God) reward you",
+  "tm": "(இறைவன்) உனக்குக் கூலி தரட்டும்",
+  "lesson": {
+   "ar": "جَزَاكَ",
+   "ten": "jazāka"
+  },
+  "m": [
+   "جَزَاكَ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Blessings (God …)",
+  "ar": "يِعِزَّكْ",
+  "ten": "yi'izzak",
+  "tta": "யிஇஸ்ஸக்",
+  "en": "may (God) honour you",
+  "tm": "(இறைவன்) உன்னை கண்ணியப்படுத்தட்டும்",
+  "lesson": {
+   "ar": "دَامَ",
+   "ten": "dāma (keep lasting)"
+  },
+  "m": [
+   "دَامَ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Blessings (God …)",
+  "ar": "يِبَارِكْ",
+  "ten": "yibārik",
+  "tta": "யிபாரிக்",
+  "en": "may (God) bless",
+  "tm": "(இறைவன்) அருள் புரியட்டும்",
+  "lesson": {
+   "ar": "بَارَكَ",
+   "ten": "bāraka"
+  },
+  "forms": [
+   {
+    "ar": "مَبْرُوكْ",
+    "ten": "mabrook",
+    "en": "congratulations (blessed)"
+   }
+  ],
+  "trick": "mubarak / mabrook: \"Eid Mubarak\".",
+  "m": [
+   "بَارَكَ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Blessings (God …)",
+  "ar": "يِسَلِّمَكْ",
+  "ten": "yisallimak",
+  "tta": "யிஸல்லிமக்",
+  "en": "may (God) keep you safe (thank you)",
+  "tm": "(இறைவன்) உன்னைப் பாதுகாக்கட்டும்",
+  "forms": [
+   {
+    "ar": "تِسْلَمْ",
+    "ten": "tislam",
+    "en": "thanks (may you be safe)"
+   }
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Blessings (God …)",
+  "ar": "يِسْعِدَكْ",
+  "ten": "yis'idak",
+  "tta": "யிஸ்இதக்",
+  "en": "may (God) make you happy",
+  "tm": "(இறைவன்) உன்னை மகிழ்விக்கட்டும்",
+  "lesson": {
+   "ar": "أَسْعَدَ",
+   "ten": "as'ada"
+  },
+  "m": [
+   "أَسْعَدَ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Blessings (God …)",
+  "ar": "يِحْفَظَكْ",
+  "ten": "yihfadhak",
+  "tta": "யிஹ்ஃபதக்",
+  "en": "may (God) protect you",
+  "tm": "(இறைவன்) உன்னைக் காக்கட்டும்",
+  "lesson": {
+   "ar": "حَفِظَكَ",
+   "ten": "hafidhaka"
+  },
+  "trick": "hifazat = Hindi/Urdu \"hifazat\" (protection).",
+  "m": [
+   "حَفِظَكَ"
+  ]
+ },
+ {
+  "k": "v",
+  "g": "Blessings (God …)",
+  "ar": "كَثَّرَ",
+  "ten": "kaththara",
+  "tta": "கத்தர",
+  "en": "(God) multiply (people like you)",
+  "tm": "அதிகப்படுத்தட்டும்"
+ },
+ {
+  "k": "v",
+  "g": "Blessings (God …)",
+  "ar": "عَطَّرَ",
+  "ten": "'aṭṭara",
+  "tta": "அத்தர",
+  "en": "(God) perfume (your tongue)",
+  "tm": "மணமூட்டட்டும்",
+  "trick": "'itr = \"attar\" (perfume oil)."
+ },
+ {
+  "k": "v",
+  "g": "Blessings (God …)",
+  "ar": "حَيَّاكَ",
+  "ten": "hayyāk",
+  "tta": "ஹய்யாக்",
+  "en": "(God) greet you = welcome",
+  "tm": "(இறைவன்) உன்னை வரவேற்கட்டும்"
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "رَيَّالْ",
+  "ten": "rayyāl",
+  "tta": "ரய்யால்",
+  "en": "man (Gulf)",
+  "tm": "ஆண்",
+  "lesson": {
+   "ar": "رَجُلْ",
+   "ten": "rajul"
+  },
+  "more": [
+   {
+    "ar": "رْيَايِيلْ",
+    "ten": "ryāyeel (lesson رِجَالْ)"
+   }
+  ],
+  "trick": "rayyāl: \"royal\" man."
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "حُرْمَة",
+  "ten": "hurma",
+  "tta": "ஹுர்மா",
+  "en": "woman (Gulf)",
+  "tm": "பெண்",
+  "lesson": {
+   "ar": "اِمْرَأَة",
+   "ten": "imra'a"
+  }
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "وَلَدْ",
+  "ten": "walad",
+  "tta": "வலத்",
+  "en": "boy / son",
+  "tm": "பையன் / மகன்",
+  "more": [
+   {
+    "ar": "عْيَالْ",
+    "ten": "'yāl (children)"
+   }
+  ],
+  "m": [
+   "الْوَلَدْ",
+   "وَلَدِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "بِنْتْ",
+  "ten": "bint",
+  "tta": "பின்த்",
+  "en": "girl / daughter",
+  "tm": "பெண் பிள்ளை / மகள்",
+  "more": [
+   {
+    "ar": "بَنَاتْ",
+    "ten": "banāt"
+   }
+  ],
+  "trick": "bint: \"bindi\": the girl wears a bindi.",
+  "m": [
+   "بِنْتِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "عْيَالْ",
+  "ten": "'yāl",
+  "tta": "ஈயால்",
+  "en": "children / kids (Gulf)",
+  "tm": "பிள்ளைகள்",
+  "m": [
+   "الْعِيَالْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "يْهَالْ",
+  "ten": "yhāl",
+  "tta": "ய்ஹால்",
+  "en": "children / kids (Gulf; ج said y: جْهَالْ)",
+  "tm": "குழந்தைகள்"
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "رْبِيعْ",
+  "ten": "rbee'",
+  "tta": "ர்பீஃ",
+  "en": "friend (Gulf)",
+  "tm": "நண்பன்",
+  "lesson": {
+   "ar": "صَدِيقْ",
+   "ten": "sadeeg"
+  },
+  "more": [
+   {
+    "ar": "رْبِيعَة",
+    "ten": "rbee'a (a woman)"
+   }
+  ],
+  "trick": "rabee' = spring: a friend is like spring.",
+  "m": [
+   "رْبِيعِي",
+   "رْبِيعَةْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "صَاحِبْ",
+  "ten": "ṣāhib",
+  "tta": "ஸாஹிப்",
+  "en": "buddy / owner (of)",
+  "tm": "நண்பன் / உரிமையாளர்",
+  "trick": "sāhib = Hindi \"sahib\": the owner, the boss.",
+  "m": [
+   "صَاحْبِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "زَمِيلْ",
+  "ten": "zameel",
+  "tta": "ஸமீல்",
+  "en": "colleague / classmate",
+  "tm": "சக ஊழியர்",
+  "more": [
+   {
+    "ar": "زَمِيلَة",
+    "ten": "zameela (a woman)"
+   }
+  ],
+  "m": [
+   "زَمِيلْتِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "حَبِيبْ",
+  "ten": "habeeb",
+  "tta": "ஹபீப்",
+  "en": "dear / love",
+  "tm": "அன்பே",
+  "more": [
+   {
+    "ar": "حَبِيبِي",
+    "ten": "habeebi (my dear, to a man)"
+   },
+   {
+    "ar": "حَبِيبْتِي",
+    "ten": "habeebti (to a woman)"
+   }
+  ],
+  "trick": "habibi, as in every Arabic song.",
+  "m": [
+   "حَبِيبِي",
+   "حَبِيبْتِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "جِيرَانْ",
+  "ten": "jeerān",
+  "tta": "ஜீரான்",
+  "en": "neighbours",
+  "tm": "அண்டை வீட்டார்"
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "نَاسْ",
+  "ten": "nās",
+  "tta": "நாஸ்",
+  "en": "people",
+  "tm": "மக்கள்",
+  "m": [
+   "النَّاسْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "سُيَّاحْ",
+  "ten": "suyyāh",
+  "tta": "ஸுய்யாஹ்",
+  "en": "tourists",
+  "tm": "சுற்றுலாப் பயணிகள்"
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "زُوَّارْ",
+  "ten": "zuwwār",
+  "tta": "ஸுவ்வார்",
+  "en": "visitors",
+  "tm": "பார்வையாளர்கள்"
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "مُسْلِمِينْ",
+  "ten": "muslimeen",
+  "tta": "முஸ்லிமீன்",
+  "en": "Muslims",
+  "tm": "முஸ்லிம்கள்"
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "هِنْدِي",
+  "ten": "hindi",
+  "tta": "ஹிந்தி",
+  "en": "an Indian",
+  "tm": "இந்தியர்",
+  "more": [
+   {
+    "ar": "هُنُودْ",
+    "ten": "hunood"
+   }
+  ]
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "بَاكِسْتَانِي",
+  "ten": "bākistāni",
+  "tta": "பாகிஸ்தானி",
+  "en": "a Pakistani",
+  "tm": "பாகிஸ்தானியர்"
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "سَعُودِي",
+  "ten": "sa'oodi",
+  "tta": "ச'வூதி",
+  "en": "a Saudi",
+  "tm": "சவுதி நாட்டவர்",
+  "more": [
+   {
+    "ar": "سَعُودِيِّينْ",
+    "ten": "sa'oodiyyeen"
+   }
+  ],
+  "m": [
+   "سَعُودِيِّينْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "شِيخْ",
+  "ten": "sheekh",
+  "tta": "ஷீக்",
+  "en": "sheikh / sir",
+  "tm": "ஷேக் / ஐயா"
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "كَذَّابْ",
+  "ten": "kadhdhāb",
+  "tta": "கத்தாப்",
+  "en": "liar",
+  "tm": "பொய்யன்"
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "كَفِيلْ",
+  "ten": "kafeel",
+  "tta": "கஃபீல்",
+  "en": "sponsor (visa)",
+  "tm": "ஸ்பான்சர்",
+  "trick": "kafeel: the man on your visa.",
+  "m": [
+   "كَفِيلَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "فَايْزِينْ",
+  "ten": "fāyzeen",
+  "tta": "ஃபாய்ஸீன்",
+  "en": "winners",
+  "tm": "வெற்றியாளர்கள்",
+  "lesson": {
+   "ar": "فَائِزُونْ",
+   "ten": "fā'izoon"
+  }
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "رَجُلْ أَعْمَالْ",
+  "ten": "rajul a'māl",
+  "tta": "ரஜுல் அஃமால்",
+  "en": "businessman",
+  "tm": "தொழிலதிபர்"
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "طَالِبْ",
+  "ten": "ṭālib",
+  "tta": "தாலிப்",
+  "en": "student (a man)",
+  "tm": "மாணவன்",
+  "more": [
+   {
+    "ar": "طَالْبَة",
+    "ten": "ṭālba (a woman)"
+   },
+   {
+    "ar": "طُلَّابْ",
+    "ten": "ṭullāb (students)"
+   }
+  ],
+  "trick": "ṭālib = Urdu \"talib-e-ilm\" (seeker of knowledge).",
+  "m": [
+   "طَالْبَة",
+   "طُلَّابْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "مُعَلِّمْ",
+  "ten": "mu'allim",
+  "tta": "முஅல்லிம்",
+  "en": "teacher (a man)",
+  "tm": "ஆசிரியர்",
+  "more": [
+   {
+    "ar": "مُعَلِّمَة",
+    "ten": "mu'allima (a woman)"
+   },
+   {
+    "ar": "مُعَلِّمَاتْ",
+    "ten": "mu'allimāt (women)"
+   }
+  ],
+  "trick": "'ilm = knowledge (Urdu \"ilm\").",
+  "m": [
+   "مُعَلِّمَة",
+   "مُعَلِّمَاتْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "مُدَرِّسَة",
+  "ten": "mudarrisa",
+  "tta": "முதர்ரிஸா",
+  "en": "teacher (a woman, school)",
+  "tm": "பள்ளி ஆசிரியை",
+  "more": [
+   {
+    "ar": "مُدَرِّسَاتْ",
+    "ten": "mudarrisāt"
+   }
+  ],
+  "trick": "madrasa = school, same root.",
+  "m": [
+   "مُدَرِّسَاتْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "مُدَرِّبَة",
+  "ten": "mudarriba",
+  "tta": "முதர்ரிபா",
+  "en": "trainer (a woman)",
+  "tm": "பயிற்சியாளர்"
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "أُسْتَاذْ",
+  "ten": "ustādh",
+  "tta": "உஸ்தாத்",
+  "en": "teacher",
+  "tm": "ஆசிரியர்",
+  "trick": "ustād = Hindi \"ustad\" (master teacher).",
+  "m": [
+   "أُسْتَاذِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "أَبْلَة",
+  "ten": "abla",
+  "tta": "அப்லா",
+  "en": "teacher, a woman (Gulf, what children call her)",
+  "tm": "ஆசிரியை"
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "مُهَنْدِسْ",
+  "ten": "muhandis",
+  "tta": "முஹந்திஸ்",
+  "en": "engineer",
+  "tm": "பொறியாளர்"
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "مُدِيرْ",
+  "ten": "mudeer",
+  "tta": "முதீர்",
+  "en": "manager",
+  "tm": "மேலாளர்",
+  "m": [
+   "مُدِيرَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "مُحَاسِبْ",
+  "ten": "muhāsib",
+  "tta": "முஹாஸிப்",
+  "en": "accountant (a man)",
+  "tm": "கணக்காளர்",
+  "more": [
+   {
+    "ar": "مُحَاسْبَة",
+    "ten": "muhāsba (a woman)"
+   }
+  ],
+  "trick": "hisāb = Hindi \"hisaab\" (accounts).",
+  "m": [
+   "مُحَاسْبَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "طَبِيبَة",
+  "ten": "ṭabeeba",
+  "tta": "தபீபா",
+  "en": "doctor (a woman)",
+  "tm": "மருத்துவர்",
+  "more": [
+   {
+    "ar": "أَطِبَّاءْ",
+    "ten": "aṭibbā' (doctors)"
+   }
+  ],
+  "trick": "tabeeb = Urdu \"tabib\" (healer).",
+  "m": [
+   "أَطِبَّاءْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "مُمَرِّضَة",
+  "ten": "mumarridha",
+  "tta": "மும்மர்ரிதா",
+  "en": "nurse (a woman)",
+  "tm": "செவிலியர்"
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "سَايِقْ",
+  "ten": "sāyig",
+  "tta": "ஸாயிக்",
+  "en": "driver (ق = g)",
+  "tm": "ஓட்டுநர்",
+  "more": [
+   {
+    "ar": "سَوَّاقِينْ",
+    "ten": "sawwāgeen (lesson سَائِقِينْ)"
+   }
+  ],
+  "m": [
+   "سَوَّاقِينْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "طَبَّاخْ",
+  "ten": "ṭabbākh",
+  "tta": "தப்பாக்",
+  "en": "cook / chef",
+  "tm": "சமையல்காரர்"
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "بَايِعْ",
+  "ten": "bāyi'",
+  "tta": "பாயிஃ",
+  "en": "seller",
+  "tm": "விற்பனையாளர்",
+  "more": [
+   {
+    "ar": "بَايْعِينْ",
+    "ten": "bāy'een (lesson بَائِعُونْ)"
+   }
+  ],
+  "m": [
+   "بَايْعِينْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "عُمَّالْ",
+  "ten": "'ummāl",
+  "tta": "உம்மால்",
+  "en": "workers",
+  "tm": "தொழிலாளர்கள்"
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "كُتَّابْ",
+  "ten": "kuttāb",
+  "tta": "குத்தாப்",
+  "en": "writers",
+  "tm": "எழுத்தாளர்கள்",
+  "lesson": {
+   "ar": "كَاتِبُونْ",
+   "ten": "kātiboon"
+  },
+  "trick": "kitāb (book) = Hindi \"kitaab\": writers write kitaabs.",
+  "m": [
+   "كَاتِبُونْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "شُرْطِي",
+  "ten": "shurṭi",
+  "tta": "ஷுர்தி",
+  "en": "policeman",
+  "tm": "காவலர்"
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "طَيَّارْ",
+  "ten": "ṭayyār",
+  "tta": "தய்யார்",
+  "en": "pilot",
+  "tm": "விமானி",
+  "trick": "ṭayyār: \"tayyar\" (Hindi: ready): the pilot is ready."
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "وَزِيرْ",
+  "ten": "wazeer",
+  "tta": "வஸீர்",
+  "en": "minister",
+  "tm": "அமைச்சர்",
+  "more": [
+   {
+    "ar": "وَزِيرَة",
+    "ten": "wazeera (a woman)"
+   },
+   {
+    "ar": "الْوُزَرَاءْ",
+    "ten": "al-wuzarā' (the ministers)"
+   }
+  ],
+  "trick": "wazir = Hindi \"wazir\".",
+  "m": [
+   "وَزِيرَة",
+   "الْوُزَرَاءْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "رَئِيسْ",
+  "ten": "ra'ees",
+  "tta": "ரஈஸ்",
+  "en": "head / chief (رَئِيسْ الْوُزَرَاءْ = prime minister)",
+  "tm": "தலைவர்",
+  "trick": "raees = Hindi \"raees\" (rich, chief)."
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "شَرِيكْ",
+  "ten": "shareek",
+  "tta": "ஷரீக்",
+  "en": "partner",
+  "tm": "கூட்டாளி",
+  "trick": "shareek = Hindi \"shareek\" (taking part).",
+  "m": [
+   "شَرِيكِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "عَالِمْ",
+  "ten": "'ālim",
+  "tta": "ஆலிம்",
+  "en": "scholar",
+  "tm": "அறிஞர்",
+  "trick": "'ālim, like \"Aalim\" the religious scholar."
+ },
+ {
+  "k": "n",
+  "g": "Jobs",
+  "ar": "رَبَّة الْبَيْتْ",
+  "ten": "rabbat al-bait",
+  "tta": "ரப்பத் அல்-பைத்",
+  "en": "housewife (lady of the house)",
+  "tm": "இல்லத்தரசி",
+  "m": [
+   "رَبَّة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "الْعَايْلَة",
+  "ten": "al-'āyla",
+  "tta": "அல்-ஆய்லா",
+  "en": "the family",
+  "tm": "குடும்பம்",
+  "lesson": {
+   "ar": "الْعَائِلَة / الْأُسْرَة",
+   "ten": "al-'ā'ila / al-usra"
+  },
+  "more": [
+   {
+    "ar": "الْأَهْلْ",
+    "ten": "al-ahl (folks, Gulf)"
+   }
+  ],
+  "m": [
+   "الْعَائِلَة",
+   "الْأُسْرَة",
+   "الْأَهْلْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "بَابَا",
+  "ten": "bāba",
+  "tta": "பாபா",
+  "en": "dad",
+  "tm": "அப்பா",
+  "lesson": {
+   "ar": "الْأَبْ / وَالِدْ",
+   "ten": "al-ab / wālid"
+  },
+  "m": [
+   "الْأَبْ",
+   "وَالِدْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "مَامَا",
+  "ten": "māma",
+  "tta": "மாமா",
+  "en": "mum",
+  "tm": "அம்மா",
+  "lesson": {
+   "ar": "الْأُمّْ / وَالِدَة",
+   "ten": "al-umm / wālida"
+  },
+  "trick": "Careful: Arabic māma = mum, Tamil மாமா = uncle!",
+  "m": [
+   "الْأُمّْ",
+   "وَالِدَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "وِلْدِي",
+  "ten": "wildi",
+  "tta": "வில்தி",
+  "en": "my son (Gulf)",
+  "tm": "என் மகன்",
+  "lesson": {
+   "ar": "إِبْنِي / نَجْلْ",
+   "ten": "ibni / najl"
+  },
+  "m": [
+   "إِبْنِي",
+   "إِبْنْ",
+   "نَجْلْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "أَخُويْ",
+  "ten": "akhooy",
+  "tta": "அகூய்",
+  "en": "my brother (Gulf)",
+  "tm": "என் சகோதரன்",
+  "lesson": {
+   "ar": "أَخِي",
+   "ten": "akhi"
+  },
+  "trick": "akh: \"akka\" is sister in Tamil, akh is brother here.",
+  "m": [
+   "أَخِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "زَوْجْ",
+  "ten": "zawj",
+  "tta": "ஸவ்ஜ்",
+  "en": "husband",
+  "tm": "கணவன்",
+  "more": [
+   {
+    "ar": "زَوْجَة",
+    "ten": "zawja (wife)"
+   }
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "زَوْجَة",
+  "ten": "zawja",
+  "tta": "ஸவ்ஜா",
+  "en": "wife",
+  "tm": "மனைவி",
+  "more": [
+   {
+    "ar": "زَوْجْتِي",
+    "ten": "zawjti (my wife)"
+   }
+  ],
+  "m": [
+   "زَوْجْتِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "جَدّْ",
+  "ten": "jadd",
+  "tta": "ஜத்",
+  "en": "grandfather",
+  "tm": "தாத்தா"
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "جَدَّة",
+  "ten": "jadda",
+  "tta": "ஜத்தா",
+  "en": "grandmother",
+  "tm": "பாட்டி",
+  "trick": "Jeddah city is named after \"grandmother\" (Eve)."
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "حَفِيدْ",
+  "ten": "hafeed",
+  "tta": "ஹஃபீத்",
+  "en": "grandson",
+  "tm": "பேரன்"
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "عَمّْ",
+  "ten": "'amm",
+  "tta": "அம்",
+  "en": "paternal uncle (dad's brother)",
+  "tm": "சித்தப்பா / பெரியப்பா",
+  "trick": "Careful: 'amm = dad's brother, not Tamil அம்மா."
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "عَمَّة",
+  "ten": "'amma",
+  "tta": "அம்மா",
+  "en": "paternal aunt (dad's sister)",
+  "tm": "அத்தை",
+  "trick": "Careful: 'amma = dad's sister, not Tamil அம்மா."
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "خَالْ",
+  "ten": "khāl",
+  "tta": "கால்",
+  "en": "maternal uncle (mum's brother)",
+  "tm": "தாய்மாமன்"
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "خَالَة",
+  "ten": "khāla",
+  "tta": "காலா",
+  "en": "maternal aunt (mum's sister)",
+  "tm": "சித்தி / பெரியம்மா",
+  "trick": "khāla = Urdu \"khala\" (aunt)."
+ },
+ {
+  "k": "n",
+  "g": "Family",
+  "ar": "الْأَقْرِبَاءْ",
+  "ten": "al-agribā'",
+  "tta": "அல்-அக்ரிபா",
+  "en": "the relatives (ق = g)",
+  "tm": "உறவினர்கள்",
+  "trick": "garīb = near: relatives are near ones."
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "رْيُوقْ",
+  "ten": "ryoog",
+  "tta": "ர்யூக்",
+  "en": "breakfast (Emirati)",
+  "tm": "காலை உணவு",
+  "lesson": {
+   "ar": "فْطُورْ",
+   "ten": "ftoor"
+  },
+  "m": [
+   "فْطُورْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "غَدَا",
+  "ten": "ghada",
+  "tta": "கதா",
+  "en": "lunch",
+  "tm": "மதிய உணவு"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "عَشَا",
+  "ten": "'asha",
+  "tta": "அஷா",
+  "en": "dinner",
+  "tm": "இரவு உணவு"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "عِيشْ",
+  "ten": "'eish",
+  "tta": "ஈஷ்",
+  "en": "rice (Gulf)",
+  "tm": "சோறு",
+  "lesson": {
+   "ar": "رِزّْ / الْأَرُزّْ",
+   "ten": "rizz / al-aruzz"
+  },
+  "m": [
+   "رِزّْ",
+   "الْأَرُزّْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "خُبُزْ",
+  "ten": "khubuz",
+  "tta": "குபுஸ்",
+  "en": "bread",
+  "tm": "ரொட்டி",
+  "trick": "khubz = \"kuboos\", the bread at every UAE grocery."
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "دْيَايْ",
+  "ten": "dyāy",
+  "tta": "த்யாய்",
+  "en": "chicken (Emirati, ج said y)",
+  "tm": "கோழி",
+  "lesson": {
+   "ar": "دَجَاجْ",
+   "ten": "dajāj"
+  },
+  "m": [
+   "دَجَاجْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "لَحَمْ",
+  "ten": "laham",
+  "tta": "லஹம்",
+  "en": "meat",
+  "tm": "இறைச்சி"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "سَمَچْ",
+  "ten": "samach",
+  "tta": "ஸமச்",
+  "en": "fish (Gulf, ك said ch)",
+  "tm": "மீன்",
+  "lesson": {
+   "ar": "سَمَكْ",
+   "ten": "samak"
+  },
+  "m": [
+   "سَمَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "بِيضْ",
+  "ten": "baidh",
+  "tta": "பைத்",
+  "en": "eggs",
+  "tm": "முட்டைகள்",
+  "more": [
+   {
+    "ar": "بِيضَة",
+    "ten": "baidha (an egg)"
+   }
+  ],
+  "m": [
+   "بِيضَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "مَرَقْ",
+  "ten": "marag",
+  "tta": "மரக்",
+  "en": "stew / curry (ق = g)",
+  "tm": "குழம்பு",
+  "more": [
+   {
+    "ar": "إِدَامْ",
+    "ten": "idām (side stew)"
+   }
+  ],
+  "m": [
+   "إِدَامْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "بِرْيَانِي",
+  "ten": "biryāni",
+  "tta": "பிர்யானி",
+  "en": "biryani",
+  "tm": "பிரியாணி",
+  "trick": "Same word as at home!"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "مَنْدِي",
+  "ten": "mandi",
+  "tta": "மந்தி",
+  "en": "mandi (rice & meat dish)",
+  "tm": "மந்தி"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "كَبْسَة",
+  "ten": "kabsa",
+  "tta": "கப்ஸா",
+  "en": "kabsa (rice & meat dish)",
+  "tm": "கப்ஸா"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "سَلَطَة",
+  "ten": "salaṭa",
+  "tta": "ஸலதா",
+  "en": "salad",
+  "tm": "சாலட்"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "سُكَّرْ",
+  "ten": "sukkar",
+  "tta": "ஸுக்கர்",
+  "en": "sugar",
+  "tm": "சர்க்கரை",
+  "trick": "sukkar = \"sakkarai\" (Tamil sugar). Same word!"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "مِلْحْ",
+  "ten": "milh",
+  "tta": "மில்ஹ்",
+  "en": "salt",
+  "tm": "உப்பு"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "ثُومْ",
+  "ten": "thoom",
+  "tta": "தூம்",
+  "en": "garlic",
+  "tm": "பூண்டு"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "حَلِيبْ",
+  "ten": "haleeb",
+  "tta": "ஹலீப்",
+  "en": "milk",
+  "tm": "பால்"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "لَبَنْ",
+  "ten": "laban",
+  "tta": "லபன்",
+  "en": "laban (buttermilk)",
+  "tm": "மோர்"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "زَبَادِي",
+  "ten": "zabādi",
+  "tta": "ஸபாதி",
+  "en": "yoghurt",
+  "tm": "தயிர்"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "عَصِيرْ",
+  "ten": "'aseer",
+  "tta": "அஸீர்",
+  "en": "juice",
+  "tm": "பழச்சாறு"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "قَهْوَة",
+  "ten": "gahwa",
+  "tta": "கஹ்வா",
+  "en": "coffee (ق = g)",
+  "tm": "காபி",
+  "trick": "gahwa = \"kahwa\" (Kashmiri tea): coffee.",
+  "m": [
+   "الْقَهْوَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "چَايْ",
+  "ten": "chāy",
+  "tta": "சாய்",
+  "en": "tea (Gulf)",
+  "tm": "டீ",
+  "lesson": {
+   "ar": "شَايْ",
+   "ten": "shāy"
+  },
+  "trick": "chāy = \"chai\". Same word!",
+  "m": [
+   "شَايْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "مَايْ",
+  "ten": "māy",
+  "tta": "மாய்",
+  "en": "water (UAE)",
+  "tm": "தண்ணீர்",
+  "lesson": {
+   "ar": "مَاءْ",
+   "ten": "mā'"
+  },
+  "more": [
+   {
+    "ar": "مُويَة",
+    "ten": "moya (Saudi)"
+   }
+  ],
+  "m": [
+   "مُويَة",
+   "مَاءْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "حَلَاوَة",
+  "ten": "halāwa",
+  "tta": "ஹலாவா",
+  "en": "sweets / candy",
+  "tm": "இனிப்பு",
+  "trick": "halwa = \"alwa\" (Tamil sweet). Same word!"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "شُوكُولَاتَة",
+  "ten": "shookolāta",
+  "tta": "ஷூகொலாதா",
+  "en": "chocolate",
+  "tm": "சாக்லேட்"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "مْرَبَّى",
+  "ten": "mrabba",
+  "tta": "ம்ரப்பா",
+  "en": "jam",
+  "tm": "ஜாம்",
+  "trick": "murabba = Hindi \"murabba\" (fruit preserve)."
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "فَوَاكِهْ",
+  "ten": "fawākih",
+  "tta": "ஃபவாகிஹ்",
+  "en": "fruits",
+  "tm": "பழங்கள்"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "خُضَارْ",
+  "ten": "khudhār",
+  "tta": "குதார்",
+  "en": "vegetables",
+  "tm": "காய்கறிகள்",
+  "lesson": {
+   "ar": "خَضْرَاوَاتْ",
+   "ten": "khadhrawāt"
+  },
+  "trick": "khudhār from akhdhar (green).",
+  "m": [
+   "خَضْرَاوَاتْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "تُفَّاحْ",
+  "ten": "tuffāh",
+  "tta": "துஃப்பாஹ்",
+  "en": "apple",
+  "tm": "ஆப்பிள்"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "مُوزْ",
+  "ten": "mooz",
+  "tta": "மூஸ்",
+  "en": "banana",
+  "tm": "வாழைப்பழம்"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "بُرْتُقَالْ",
+  "ten": "burtugāl",
+  "tta": "புர்துகால்",
+  "en": "orange (ق = g)",
+  "tm": "ஆரஞ்சு",
+  "trick": "burtugāl = Portugal: oranges came from Portugal."
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "عِنَبْ",
+  "ten": "'inab",
+  "tta": "இனப்",
+  "en": "grapes",
+  "tm": "திராட்சை"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "أَنَانَاسْ",
+  "ten": "anānās",
+  "tta": "அனானாஸ்",
+  "en": "pineapple",
+  "tm": "அன்னாசி",
+  "trick": "anānās = \"annasi\" (Tamil). Same word!"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "فَرَاوْلَة",
+  "ten": "farāwla",
+  "tta": "ஃபராவ்லா",
+  "en": "strawberry",
+  "tm": "ஸ்ட்ராபெர்ரி"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "هَمْبَا",
+  "ten": "hamba",
+  "tta": "ஹம்பா",
+  "en": "mango (Gulf)",
+  "tm": "மாம்பழம்",
+  "lesson": {
+   "ar": "مَانْجَا",
+   "ten": "manja"
+  },
+  "m": [
+   "مَانْجَا"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "يِحّْ",
+  "ten": "yihh",
+  "tta": "யிஹ்",
+  "en": "watermelon (UAE)",
+  "tm": "தர்பூசணி",
+  "lesson": {
+   "ar": "بَطِّيخْ",
+   "ten": "baṭṭeekh"
+  },
+  "more": [
+   {
+    "ar": "حَبْحَبْ",
+    "ten": "habhab (Saudi)"
+   }
+  ],
+  "m": [
+   "بَطِّيخْ",
+   "حَبْحَبْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "طَمَاطْ",
+  "ten": "ṭamāṭ",
+  "tta": "தமாத்",
+  "en": "tomato (Gulf)",
+  "tm": "தக்காளி",
+  "lesson": {
+   "ar": "طَمَاطِمْ",
+   "ten": "ṭamāṭim"
+  },
+  "trick": "ṭamāṭ = \"tamatar\" (Hindi)."
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "بَطَاطْ",
+  "ten": "baṭāṭ",
+  "tta": "பதாத்",
+  "en": "potato (Gulf)",
+  "tm": "உருளைக்கிழங்கு",
+  "lesson": {
+   "ar": "بَطَاطِسْ",
+   "ten": "baṭāṭis"
+  },
+  "trick": "baṭāṭ = \"batata\" (Hindi/Marathi)."
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "بَيْذَنْجَانْ",
+  "ten": "baidhanjān",
+  "tta": "பைதன்ஜான்",
+  "en": "aubergine / brinjal",
+  "tm": "கத்தரிக்காய்",
+  "lesson": {
+   "ar": "بَاذِنْجَانْ",
+   "ten": "bādhinjān"
+  },
+  "trick": "baidhanjān = \"baingan\" (Hindi)."
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "مَاعِزْ",
+  "ten": "mā'iz",
+  "tta": "மாஇஸ்",
+  "en": "goat",
+  "tm": "ஆடு"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "غَنَمْ",
+  "ten": "ghanam",
+  "tta": "கனம்",
+  "en": "sheep",
+  "tm": "செம்மறி ஆடு"
+ },
+ {
+  "k": "n",
+  "g": "Food & drink",
+  "ar": "بُوشْ",
+  "ten": "boosh",
+  "tta": "பூஷ்",
+  "en": "camel (UAE)",
+  "tm": "ஒட்டகம்",
+  "lesson": {
+   "ar": "إِبِلْ",
+   "ten": "ibil"
+  },
+  "more": [
+   {
+    "ar": "حَاشِي",
+    "ten": "hāshi (young camel)"
+   }
+  ],
+  "m": [
+   "إِبِلْ",
+   "حَاشِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "كَنْدُورَة",
+  "ten": "kandoora",
+  "tta": "கந்தூரா",
+  "en": "kandoora (men's long robe, UAE)",
+  "tm": "கந்தூரா (நீண்ட அங்கி)",
+  "lesson": {
+   "ar": "ثَوْبْ",
+   "ten": "thoub"
+  },
+  "m": [
+   "ثَوْبْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "قَمِيصْ",
+  "ten": "gamees",
+  "tta": "கமீஸ்",
+  "en": "shirt (ق = g)",
+  "tm": "சட்டை",
+  "trick": "gamees = \"kameez\" (salwar kameez)."
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "بَنْطَلُونْ",
+  "ten": "banṭaloon",
+  "tta": "பன்தலூன்",
+  "en": "trousers",
+  "tm": "கால்சட்டை",
+  "trick": "banṭaloon = \"pantaloon\" / pant."
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "بْلُوزَة",
+  "ten": "blooza",
+  "tta": "ப்லூஸா",
+  "en": "blouse",
+  "tm": "ரவிக்கை"
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "فُسْتَانْ",
+  "ten": "fustān",
+  "tta": "ஃபுஸ்தான்",
+  "en": "dress",
+  "tm": "உடை (கவுன்)"
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "جِينْزْ",
+  "ten": "jeenz",
+  "tta": "ஜீன்ஸ்",
+  "en": "jeans",
+  "tm": "ஜீன்ஸ்"
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "حِجَابْ",
+  "ten": "hijāb",
+  "tta": "ஹிஜாப்",
+  "en": "hijab",
+  "tm": "ஹிஜாப்",
+  "more": [
+   {
+    "ar": "خِمَارْ",
+    "ten": "khimār (khimar)"
+   }
+  ],
+  "m": [
+   "خِمَارْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "مِنْدِيلْ",
+  "ten": "mindeel",
+  "tta": "மிந்தீல்",
+  "en": "kerchief",
+  "tm": "கைக்குட்டை"
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "مِنْشَفَة",
+  "ten": "minshafa",
+  "tta": "மின்ஷஃபா",
+  "en": "towel",
+  "tm": "துண்டு"
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "مَلْبُوسَاتْ",
+  "ten": "malboosāt",
+  "tta": "மல்பூஸாத்",
+  "en": "clothes",
+  "tm": "உடைகள்",
+  "trick": "libās = Hindi \"libaas\" (clothes)."
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "لِبْسْ",
+  "ten": "libs",
+  "tta": "லிப்ஸ்",
+  "en": "clothes / outfit (لِبْسَكْ = your clothes)",
+  "tm": "உடை",
+  "trick": "libs = \"libaas\".",
+  "m": [
+   "لِبْسَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "عَنْقَاشْ",
+  "ten": "'angāsh",
+  "tta": "அன்காஷ்",
+  "en": "a mismatched outfit (Gulf)",
+  "tm": "பொருந்தாத உடை"
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "شَنْطَة",
+  "ten": "shanṭa",
+  "tta": "ஷன்தா",
+  "en": "bag (Gulf)",
+  "tm": "பை",
+  "lesson": {
+   "ar": "حَقِيبَة",
+   "ten": "hageeba"
+  },
+  "m": [
+   "حَقِيبَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "قُطُنْ",
+  "ten": "guṭun",
+  "tta": "குதுன்",
+  "en": "cotton (ق = g)",
+  "tm": "பருத்தி",
+  "trick": "guṭun = \"cotton\". Same word!"
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "خِيَاطَة",
+  "ten": "khiyāṭa",
+  "tta": "கியாதா",
+  "en": "tailoring",
+  "tm": "தையல்"
+ },
+ {
+  "k": "n",
+  "g": "Clothes",
+  "ar": "طِرَازْ",
+  "ten": "ṭirāz",
+  "tta": "திராஸ்",
+  "en": "style",
+  "tm": "பாணி"
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "بَيْتْ",
+  "ten": "bait",
+  "tta": "பைத்",
+  "en": "house / home",
+  "tm": "வீடு",
+  "trick": "bait: \"Baitul\" (house of) in mosque names.",
+  "m": [
+   "الْبَيْتْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "شُقَّة",
+  "ten": "shugga",
+  "tta": "ஷுக்கா",
+  "en": "flat / apartment (ق = g)",
+  "tm": "அடுக்குமாடி வீடு",
+  "m": [
+   "شُقِّتِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "غُرْفَة",
+  "ten": "ghurfa",
+  "tta": "குர்ஃபா",
+  "en": "room",
+  "tm": "அறை",
+  "m": [
+   "الْغُرْفَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَطْبَخْ",
+  "ten": "maṭbakh",
+  "tta": "மத்பக்",
+  "en": "kitchen",
+  "tm": "சமையலறை",
+  "m": [
+   "الْمَطْبَخْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "حَمَّامْ",
+  "ten": "hammām",
+  "tta": "ஹம்மாம்",
+  "en": "bathroom",
+  "tm": "குளியலறை",
+  "trick": "hammām = \"hamam\" (Hindi bath).",
+  "m": [
+   "الْحَمَّامْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "بَابْ",
+  "ten": "bāb",
+  "tta": "பாப்",
+  "en": "door",
+  "tm": "கதவு",
+  "trick": "bāb: \"Bab al Shams\" gate.",
+  "m": [
+   "الْبَابْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "شُبَّاكْ",
+  "ten": "shubbāk",
+  "tta": "ஷுப்பாக்",
+  "en": "window / counter",
+  "tm": "ஜன்னல் / கவுன்டர்",
+  "m": [
+   "الشُّبَّاكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَكَانْ",
+  "ten": "makān",
+  "tta": "மகான்",
+  "en": "place",
+  "tm": "இடம்",
+  "trick": "makān = Hindi \"makaan\" (house, place).",
+  "m": [
+   "الْمَكَانْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "بَلَدْ",
+  "ten": "balad",
+  "tta": "பலத்",
+  "en": "country / home town",
+  "tm": "நாடு / ஊர்",
+  "m": [
+   "الْبَلَدْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَنْطِقَة",
+  "ten": "manṭiga",
+  "tta": "மன்திகா",
+  "en": "area (ق = g)",
+  "tm": "பகுதி"
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "شَرِكَة",
+  "ten": "sharika",
+  "tta": "ஷரிகா",
+  "en": "company",
+  "tm": "நிறுவனம்",
+  "trick": "sharika: partners (shareek) make a company.",
+  "m": [
+   "الشَّرِكَة",
+   "شَرِكَةِ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَكْتَبْ",
+  "ten": "maktab",
+  "tta": "மக்தப்",
+  "en": "office",
+  "tm": "அலுவலகம்",
+  "trick": "maktab = Urdu \"maktab\" (school, desk).",
+  "m": [
+   "الْمَكْتَبْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَحَلّْ",
+  "ten": "mahall",
+  "tta": "மஹல்",
+  "en": "shop",
+  "tm": "கடை",
+  "trick": "mahal: a shop as big as a \"mahal\".",
+  "m": [
+   "الْمَحَلّْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "سُوقْ",
+  "ten": "soog",
+  "tta": "ஸூக்",
+  "en": "market (ق = g)",
+  "tm": "சந்தை",
+  "trick": "souk, like Deira's Gold Souk.",
+  "m": [
+   "السُّوقْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَطْعَمْ",
+  "ten": "maṭ'am",
+  "tta": "மத்அம்",
+  "en": "restaurant",
+  "tm": "உணவகம்"
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مُسْتَشْفَى",
+  "ten": "mustashfa",
+  "tta": "முஸ்தஷ்ஃபா",
+  "en": "hospital",
+  "tm": "மருத்துவமனை",
+  "trick": "shifā = Urdu \"shifa\" (healing).",
+  "m": [
+   "الْمُسْتَشْفَى"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "صَيْدَلِيَّة",
+  "ten": "ṣaidaliyya",
+  "tta": "ஸைதலிய்யா",
+  "en": "pharmacy",
+  "tm": "மருந்தகம்",
+  "m": [
+   "الصَّيْدَلِيَّة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَسْجِدْ",
+  "ten": "masjid",
+  "tta": "மஸ்ஜித்",
+  "en": "mosque",
+  "tm": "பள்ளிவாசல்",
+  "trick": "masjid, same word at home.",
+  "m": [
+   "الْمَسْجِدْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَطَارْ",
+  "ten": "maṭār",
+  "tta": "மதார்",
+  "en": "airport",
+  "tm": "விமான நிலையம்",
+  "trick": "ṭayyār (pilot) and maṭār (airport) share ṭ-y-r (fly).",
+  "m": [
+   "الْمَطَارْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَحَطَّة",
+  "ten": "mahaṭṭa",
+  "tta": "மஹத்தா",
+  "en": "station",
+  "tm": "நிலையம்",
+  "more": [
+   {
+    "ar": "مَحَطَّةِ الْقِطَارْ",
+    "ten": "mahaṭṭat al-giṭār (train station)"
+   }
+  ],
+  "m": [
+   "الْمَحَطَّة",
+   "مَحَطَّةِ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "حَدِيقَة",
+  "ten": "hadeega",
+  "tta": "ஹதீகா",
+  "en": "garden / park (ق = g)",
+  "tm": "பூங்கா",
+  "m": [
+   "الْحَدِيقَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "جَامْعَة",
+  "ten": "jām'a",
+  "tta": "ஜாம்ஆ",
+  "en": "university",
+  "tm": "பல்கலைக்கழகம்",
+  "lesson": {
+   "ar": "جَامِعَة",
+   "ten": "jāmi'a"
+  },
+  "trick": "jāmi'a, as in \"Jamia Millia\".",
+  "m": [
+   "جَامْعَةْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَعْهَدْ",
+  "ten": "ma'had",
+  "tta": "மஅஹத்",
+  "en": "institute",
+  "tm": "கல்வி நிலையம்"
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "صَفّْ",
+  "ten": "ṣaff",
+  "tta": "ஸஃப்",
+  "en": "class / standard (at school)",
+  "tm": "வகுப்பு",
+  "trick": "ṣaff = row: the class sits in rows.",
+  "m": [
+   "الصَّفّْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَدْخَلْ",
+  "ten": "madkhal",
+  "tta": "மத்கல்",
+  "en": "entrance",
+  "tm": "நுழைவாயில்",
+  "trick": "dākhil = inside: madkhal is where you go in.",
+  "m": [
+   "الْمَدْخَلْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مَخْرَجْ",
+  "ten": "makhraj",
+  "tta": "மக்ரஜ்",
+  "en": "exit",
+  "tm": "வெளியேறும் வழி",
+  "trick": "khārij = outside: makhraj is where you go out.",
+  "m": [
+   "الْمَخْرَجْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "جِسْرْ",
+  "ten": "jisr",
+  "tta": "ஜிஸ்ர்",
+  "en": "bridge",
+  "tm": "பாலம்",
+  "more": [
+   {
+    "ar": "الْكُوبْرِي",
+    "ten": "al-koobri (spoken)"
+   }
+  ],
+  "m": [
+   "الْجِسْرْ",
+   "الْكُوبْرِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "إِشَارَة",
+  "ten": "ishāra",
+  "tta": "இஷாரா",
+  "en": "traffic signal",
+  "tm": "சிக்னல்",
+  "trick": "ishāra = Hindi \"ishara\" (a sign). Same word!",
+  "m": [
+   "الْإِشَارَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "الْخَلِيجْ",
+  "ten": "al-khaleej",
+  "tta": "அல்-கலீஜ்",
+  "en": "the Gulf",
+  "tm": "வளைகுடா"
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "الْمَمْلَكَة",
+  "ten": "al-mamlaka",
+  "tta": "அல்-மம்லகா",
+  "en": "the Kingdom (Saudi Arabia)",
+  "tm": "ராஜ்யம் (சவுதி)",
+  "trick": "mulk = Hindi \"mulk\" (country)."
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "سَيَّارَة",
+  "ten": "sayyāra",
+  "tta": "ஸய்யாரா",
+  "en": "car",
+  "tm": "கார்",
+  "more": [
+   {
+    "ar": "سَيَّارْتِي",
+    "ten": "sayyārti (my car)"
+   }
+  ],
+  "m": [
+   "السَّيَّارَة",
+   "سَيَّارْتِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "قِطَارْ",
+  "ten": "giṭār",
+  "tta": "கிதார்",
+  "en": "train (ق = g)",
+  "tm": "ரயில்",
+  "trick": "giṭār: a train is a long \"qataar\" (Hindi: queue).",
+  "m": [
+   "الْقِطَارْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "طَيَرَانْ",
+  "ten": "ṭayarān",
+  "tta": "தயரான்",
+  "en": "flight / flying",
+  "tm": "விமானப் பயணம்",
+  "m": [
+   "الطَّيَرَانْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "تِلِفُونْ",
+  "ten": "tilifoon",
+  "tta": "திலிஃபோன்",
+  "en": "phone (UAE)",
+  "tm": "போன்",
+  "lesson": {
+   "ar": "جَوَّالْ",
+   "ten": "jawwāl (mobile)"
+  },
+  "m": [
+   "جَوَّالْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "قَلَمْ",
+  "ten": "galam",
+  "tta": "கலம்",
+  "en": "pen (ق = g)",
+  "tm": "பேனா",
+  "trick": "galam = Hindi \"kalam\" (pen). Same word!",
+  "m": [
+   "قَلَمَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "رَقَمْ",
+  "ten": "ragam",
+  "tta": "ரகம்",
+  "en": "number (رَقْمَكْ = your number)",
+  "tm": "எண்",
+  "trick": "ragam = Hindi \"raqam\" (a figure, an amount).",
+  "m": [
+   "رَقْمَكْ",
+   "رَقْمِچْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "طَاوْلَة",
+  "ten": "ṭāwla",
+  "tta": "தாவ்லா",
+  "en": "table",
+  "tm": "மேசை",
+  "trick": "ṭāwla = \"table\".",
+  "m": [
+   "الطَّاوْلَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "ثَلَّاجَة",
+  "ten": "thallāja",
+  "tta": "தல்லாஜா",
+  "en": "fridge",
+  "tm": "குளிர்சாதனப் பெட்டி",
+  "trick": "thalj = ice.",
+  "m": [
+   "الثَّلَّاجَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "مِلَفّْ",
+  "ten": "milaff",
+  "tta": "மிலஃப்",
+  "en": "file",
+  "tm": "கோப்பு",
+  "more": [
+   {
+    "ar": "مِلَفَّاتْ",
+    "ten": "milaffāt (files)"
+   }
+  ],
+  "m": [
+   "الْمِلَفَّاتْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "صُورَة",
+  "ten": "ṣoora",
+  "tta": "ஸூரா",
+  "en": "picture / photo",
+  "tm": "படம்",
+  "trick": "ṣoorat = Hindi \"soorat\" (face, look).",
+  "m": [
+   "الصُّورَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "فِيلِمْ",
+  "ten": "filim",
+  "tta": "ஃபிலிம்",
+  "en": "film",
+  "tm": "திரைப்படம்"
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "فَاتُورَة",
+  "ten": "fātoora",
+  "tta": "ஃபாதூரா",
+  "en": "bill / invoice",
+  "tm": "பில்",
+  "m": [
+   "الْفَاتُورَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "خُرْدَة",
+  "ten": "khurda",
+  "tta": "குர்தா",
+  "en": "small change (UAE)",
+  "tm": "சில்லறை",
+  "lesson": {
+   "ar": "صَرْفْ",
+   "ten": "ṣarf"
+  },
+  "trick": "khurda = Hindi \"khulla / khurda\" (loose change). Same word!",
+  "m": [
+   "صَرْفْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "مَبْلَغْ",
+  "ten": "mablagh",
+  "tta": "மப்லக்",
+  "en": "amount (of money)",
+  "tm": "தொகை",
+  "m": [
+   "الْمَبْلَغْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "سِعْرْ",
+  "ten": "si'r",
+  "tta": "ஸிஃர்",
+  "en": "price",
+  "tm": "விலை"
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "خَصْمْ",
+  "ten": "khaṣm",
+  "tta": "கஸ்ம்",
+  "en": "discount",
+  "tm": "தள்ளுபடி"
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "رِزْمَة",
+  "ten": "rizma",
+  "tta": "ரிஸ்மா",
+  "en": "packet / bundle",
+  "tm": "கட்டு"
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "كُرَة",
+  "ten": "kura",
+  "tta": "குரா",
+  "en": "ball (كُرَةْ الْقَدَمْ = football)",
+  "tm": "பந்து",
+  "m": [
+   "كُرَةْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "تَأْشِيرَة",
+  "ten": "ta'sheera",
+  "tta": "தஃஷீரா",
+  "en": "visa",
+  "tm": "விசா"
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "إِنْتَرْنِتْ",
+  "ten": "intarnit",
+  "tta": "இன்தர்னித்",
+  "en": "internet",
+  "tm": "இணையம்"
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "يُومْ",
+  "ten": "yoom",
+  "tta": "யூம்",
+  "en": "day",
+  "tm": "நாள்",
+  "lesson": {
+   "ar": "يَوْمْ",
+   "ten": "yawm"
+  },
+  "more": [
+   {
+    "ar": "الْيُومْ",
+    "ten": "al-yoom (today)"
+   }
+  ],
+  "m": [
+   "الْيُومْ",
+   "الْيَوْمْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "الْبَارْحَة",
+  "ten": "al-bārha",
+  "tta": "அல்-பார்ஹா",
+  "en": "yesterday (Gulf)",
+  "tm": "நேற்று",
+  "lesson": {
+   "ar": "أَمْسْ",
+   "ten": "ams"
+  },
+  "m": [
+   "أَمْسْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "بَاچِرْ",
+  "ten": "bāchir",
+  "tta": "பாசிர்",
+  "en": "tomorrow (UAE)",
+  "tm": "நாளை",
+  "lesson": {
+   "ar": "بُكْرَة",
+   "ten": "bukra"
+  },
+  "m": [
+   "بُكْرَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "صَبَاحْ",
+  "ten": "ṣabāh",
+  "tta": "ஸபாஹ்",
+  "en": "morning",
+  "tm": "காலை",
+  "more": [
+   {
+    "ar": "صَبَاحَ الْخَيْرْ",
+    "ten": "ṣabāh al-khair (good morning)"
+   }
+  ],
+  "m": [
+   "الصَّبَاحْ",
+   "صَبَاحَ",
+   "صَبَاحِ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "مَسَاءْ",
+  "ten": "masā'",
+  "tta": "மஸா",
+  "en": "evening",
+  "tm": "மாலை",
+  "more": [
+   {
+    "ar": "مَسَاءَ الْخَيْرْ",
+    "ten": "masā' al-khair (good evening)"
+   }
+  ],
+  "m": [
+   "الْمَسَاءْ",
+   "مَسَاءَ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "فَجْرْ",
+  "ten": "fajr",
+  "tta": "ஃபஜ்ர்",
+  "en": "dawn",
+  "tm": "விடியல்",
+  "trick": "Fajr, the dawn prayer.",
+  "m": [
+   "الْفَجْرْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "ظُهُرْ",
+  "ten": "dhuhur",
+  "tta": "துஹுர்",
+  "en": "noon",
+  "tm": "மதியம்",
+  "trick": "Dhuhr, the noon prayer.",
+  "m": [
+   "الظُّهُرْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "لَيْلْ",
+  "ten": "lail",
+  "tta": "லைல்",
+  "en": "night",
+  "tm": "இரவு",
+  "more": [
+   {
+    "ar": "لَيْلَة",
+    "ten": "laila (a night)"
+   }
+  ],
+  "trick": "\"Laila\": a girl of the night.",
+  "m": [
+   "اللَّيْلْ",
+   "لَيْلَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "نَهَارْ",
+  "ten": "nahār",
+  "tta": "நஹார்",
+  "en": "daytime",
+  "tm": "பகல்"
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "أُسْبُوعْ",
+  "ten": "usboo'",
+  "tta": "உஸ்பூஃ",
+  "en": "week",
+  "tm": "வாரம்",
+  "m": [
+   "الْأُسْبُوعْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "شَهَرْ",
+  "ten": "shahar",
+  "tta": "ஷஹர்",
+  "en": "month",
+  "tm": "மாதம்",
+  "more": [
+   {
+    "ar": "شَهْرَيْنْ",
+    "ten": "shahrain (two months)"
+   }
+  ],
+  "m": [
+   "الشَّهَرْ",
+   "شَهْرَيْنْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "سَنَة",
+  "ten": "sana",
+  "tta": "ஸனா",
+  "en": "year",
+  "tm": "ஆண்டு",
+  "lesson": {
+   "ar": "عَامْ",
+   "ten": "ʿām"
+  },
+  "more": [
+   {
+    "ar": "سْنِينْ",
+    "ten": "sneen (Gulf; lesson سَنَوَاتْ)"
+   }
+  ],
+  "m": [
+   "السَّنَة",
+   "سَنَوَاتْ",
+   "الْعَامْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "الْأَحَدْ",
+  "ten": "al-ahad",
+  "tta": "அல்-அஹத்",
+  "en": "Sunday (the first day)",
+  "tm": "ஞாயிறு",
+  "trick": "ahad = one (Allahu ahad)."
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "الْإِثْنَيْنْ",
+  "ten": "al-ithnain",
+  "tta": "அல்-இத்னைன்",
+  "en": "Monday (the second day)",
+  "tm": "திங்கள்",
+  "trick": "ithnain = two."
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "الثُّلَاثَاءْ",
+  "ten": "ath-thulāthā'",
+  "tta": "அத்-துலாதா",
+  "en": "Tuesday (the third day)",
+  "tm": "செவ்வாய்",
+  "trick": "thalātha = three."
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "الْأَرْبِعَاءْ",
+  "ten": "al-arbi'ā'",
+  "tta": "அல்-அர்பிஆ",
+  "en": "Wednesday (the fourth day)",
+  "tm": "புதன்",
+  "trick": "arba'a = four."
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "الْخَمِيسْ",
+  "ten": "al-khamees",
+  "tta": "அல்-கமீஸ்",
+  "en": "Thursday (the fifth day)",
+  "tm": "வியாழன்",
+  "trick": "khamsa = five."
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "الْجُمْعَة",
+  "ten": "al-jum'a",
+  "tta": "அல்-ஜும்ஆ",
+  "en": "Friday (the gathering day)",
+  "tm": "வெள்ளி",
+  "trick": "Jumma prayer day."
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "السَّبْتْ",
+  "ten": "as-sabt",
+  "tta": "அஸ்-ஸப்த்",
+  "en": "Saturday",
+  "tm": "சனி",
+  "trick": "sabt: \"sabbath\"."
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "سَاعَة",
+  "ten": "sā'a",
+  "tta": "ஸாஆ",
+  "en": "hour / clock / watch",
+  "tm": "மணி நேரம் / கடிகாரம்",
+  "more": [
+   {
+    "ar": "سَاعَاتْ",
+    "ten": "sā'āt (hours)"
+   }
+  ],
+  "m": [
+   "السَّاعَة",
+   "سَاعَاتْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "دَقِيقَة",
+  "ten": "dageega",
+  "tta": "தகீகா",
+  "en": "minute (ق = g)",
+  "tm": "நிமிடம்"
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "ثَانْيَة",
+  "ten": "thānya",
+  "tta": "தான்யா",
+  "en": "second",
+  "tm": "நொடி"
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "رُبُعْ",
+  "ten": "rubu'",
+  "tta": "ருபுஃ",
+  "en": "quarter",
+  "tm": "கால்"
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "نُصّْ",
+  "ten": "nuṣṣ",
+  "tta": "நுஸ்",
+  "en": "half",
+  "tm": "அரை",
+  "lesson": {
+   "ar": "نِصْفْ",
+   "ten": "niṣf"
+  },
+  "m": [
+   "نِصْفْ",
+   "وَنُصّْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "وَقْتْ",
+  "ten": "wagt",
+  "tta": "வக்த்",
+  "en": "time (ق = g)",
+  "tm": "நேரம்",
+  "trick": "wagt = Hindi \"waqt\" (time). Same word!",
+  "m": [
+   "أَوْقَاتَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "مَرَّة",
+  "ten": "marra",
+  "tta": "மர்ரா",
+  "en": "time / once (أَوَّلْ مَرَّة = first time)",
+  "tm": "முறை",
+  "more": [
+   {
+    "ar": "مَرَّاتْ",
+    "ten": "marrāt (times)"
+   }
+  ],
+  "m": [
+   "مَرَّاتْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "إِجَازَة",
+  "ten": "ijāza",
+  "tta": "இஜாஸா",
+  "en": "holiday / leave",
+  "tm": "விடுமுறை",
+  "trick": "ijāzat = Hindi \"ijaazat\" (permission): permission to go on leave.",
+  "m": [
+   "الْإِجَازَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "الدَّوَامْ",
+  "ten": "ad-dawām",
+  "tta": "அத்-தவாம்",
+  "en": "work shift / office hours",
+  "tm": "பணி நேரம்"
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "مَوْعِدْ",
+  "ten": "maw'id",
+  "tta": "மவ்இத்",
+  "en": "appointment",
+  "tm": "சந்திப்பு நேரம்",
+  "m": [
+   "الْمَوْعِدْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "اِجْتِمَاعْ",
+  "ten": "ijtimā'",
+  "tta": "இஜ்திமாஃ",
+  "en": "meeting",
+  "tm": "கூட்டம்",
+  "trick": "ijtima = a gathering (like the big \"ijtema\").",
+  "m": [
+   "الِاجْتِمَاعْ",
+   "الْاِجْتِمَاعْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "عِيدْ",
+  "ten": "'eed",
+  "tta": "ஈத்",
+  "en": "feast / celebration (عِيدْ مِيلَادْ = birthday)",
+  "tm": "பண்டிகை",
+  "trick": "Eid!"
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "مِيلَادْ",
+  "ten": "meelād",
+  "tta": "மீலாத்",
+  "en": "birth (عِيدْ مِيلَادْ = birthday)",
+  "tm": "பிறப்பு",
+  "trick": "Milad-un-Nabi, the Prophet's birthday."
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "عُمْرْ",
+  "ten": "'umr",
+  "tta": "உம்ர்",
+  "en": "age / life",
+  "tm": "வயது / ஆயுள்",
+  "trick": "umr = Hindi \"umar\" (age). Same word!",
+  "m": [
+   "عُمْرَكْ",
+   "عُمْرِي",
+   "عُمْرِجْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "زَمَانْ",
+  "ten": "zamān",
+  "tta": "ஸமான்",
+  "en": "a long time (مِنْ زَمَانْ = for a long time)",
+  "tm": "நீண்ட காலம்",
+  "trick": "zamāna = Hindi \"zamaana\" (era)."
+ },
+ {
+  "k": "n",
+  "g": "Body & health",
+  "ar": "قَلْبْ",
+  "ten": "galb",
+  "tta": "கல்ப்",
+  "en": "heart (ق = g)",
+  "tm": "இதயம்",
+  "m": [
+   "قَلْبَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Body & health",
+  "ar": "لِسَانْ",
+  "ten": "lisān",
+  "tta": "லிஸான்",
+  "en": "tongue",
+  "tm": "நாக்கு",
+  "m": [
+   "لِسَانَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Body & health",
+  "ar": "شَعَرْ",
+  "ten": "sha'ar",
+  "tta": "ஷஅர்",
+  "en": "hair (شَعْرَكْ = your hair)",
+  "tm": "முடி",
+  "m": [
+   "شَعْرَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Body & health",
+  "ar": "قَدَمْ",
+  "ten": "gadam",
+  "tta": "கதம்",
+  "en": "foot (ق = g)",
+  "tm": "பாதம்",
+  "trick": "gadam = Hindi \"qadam\" (a step). Same word!",
+  "m": [
+   "الْقَدَمْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Body & health",
+  "ar": "صِحَّة",
+  "ten": "ṣihha",
+  "tta": "ஸிஹ்ஹா",
+  "en": "health",
+  "tm": "உடல்நலம்",
+  "trick": "sehat = Hindi \"sehat\" (health). Same word!",
+  "m": [
+   "الصِّحَّة",
+   "صِحَّتَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Body & health",
+  "ar": "عَافْيَة",
+  "ten": "'āfya",
+  "tta": "ஆஃப்யா",
+  "en": "good health / wellbeing",
+  "tm": "நலம்",
+  "m": [
+   "الْعَافْيَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Body & health",
+  "ar": "حُجْرْ صِحِّي",
+  "ten": "hujr ṣihhi",
+  "tta": "ஹுஜ்ர் ஸிஹ்ஹி",
+  "en": "quarantine",
+  "tm": "தனிமைப்படுத்தல்",
+  "m": [
+   "حُجْرِ",
+   "الصِّحِّي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Body & health",
+  "ar": "كُورُونَا",
+  "ten": "koroona",
+  "tta": "கொரோனா",
+  "en": "corona",
+  "tm": "கொரோனா"
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "اِسْمْ",
+  "ten": "ism",
+  "tta": "இஸ்ம்",
+  "en": "name (اسْمَكْ = your name)",
+  "tm": "பெயர்",
+  "m": [
+   "اِسْمِي",
+   "اسْمَكْ",
+   "اسْمِ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "شَيّْ",
+  "ten": "shayy",
+  "tta": "ஷய்",
+  "en": "thing",
+  "tm": "பொருள் / ஏதாவது"
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "مُشْكِلَة",
+  "ten": "mushkila",
+  "tta": "முஷ்கிலா",
+  "en": "problem",
+  "tm": "பிரச்சனை",
+  "trick": "mushkil = Hindi \"mushkil\" (difficult). Same word!"
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "فِكْرَة",
+  "ten": "fikra",
+  "tta": "ஃபிக்ரா",
+  "en": "idea",
+  "tm": "யோசனை",
+  "trick": "fikr = Hindi \"fikar\" (worry, thought)."
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "شُغُلْ",
+  "ten": "shughul",
+  "tta": "ஷுகுல்",
+  "en": "work",
+  "tm": "வேலை",
+  "m": [
+   "الشُّغُلْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "وَظِيفَة",
+  "ten": "waẓeefa",
+  "tta": "வதீஃபா",
+  "en": "job / post",
+  "tm": "வேலை / பதவி",
+  "trick": "wazifa = Urdu \"wazifa\" (stipend)."
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "كَلَامْ",
+  "ten": "kalām",
+  "tta": "கலாம்",
+  "en": "talk / words",
+  "tm": "பேச்சு",
+  "more": [
+   {
+    "ar": "بْهَالرَّمْسَة",
+    "ten": "bhar-ramsa (by this talk, Emirati)"
+   }
+  ],
+  "trick": "kalām: \"Kalam\" (Dr Abdul Kalam) gave great talks.",
+  "m": [
+   "الْكَلَامْ",
+   "بْهَالْكَلَامْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "السَّالْفَة",
+  "ten": "as-sālfa",
+  "tta": "அஸ்-ஸால்ஃபா",
+  "en": "the story / matter (Gulf)",
+  "tm": "விஷயம்"
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "أَخْبَارْ",
+  "ten": "akhbār",
+  "tta": "அக்பார்",
+  "en": "news",
+  "tm": "செய்திகள்",
+  "more": [
+   {
+    "ar": "عُلُومَكْ",
+    "ten": "'uloomak (your news, Gulf)"
+   }
+  ],
+  "trick": "akhbār = Hindi \"akhbaar\" (newspaper). Same word!",
+  "m": [
+   "الْأَخْبَارْ",
+   "أَخْبَارَكْ",
+   "عُلُومَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "فُرْصَة",
+  "ten": "furṣa",
+  "tta": "ஃபுர்ஸா",
+  "en": "chance / occasion (فُرْصَة سَعِيدَة = nice to meet you)",
+  "tm": "வாய்ப்பு",
+  "trick": "fursat = Hindi \"fursat\" (free time)."
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "رِحْلَة",
+  "ten": "rihla",
+  "tta": "ரிஹ்லா",
+  "en": "trip / journey",
+  "tm": "பயணம்"
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "رِيَاضَة",
+  "ten": "riyādha",
+  "tta": "ரியாதா",
+  "en": "sport / exercise",
+  "tm": "விளையாட்டு / உடற்பயிற்சி",
+  "trick": "riyaz = Hindi \"riyaaz\" (practice).",
+  "m": [
+   "الرِّيَاضَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "سِيَاحَة",
+  "ten": "siyāha",
+  "tta": "ஸியாஹா",
+  "en": "tourism / sightseeing",
+  "tm": "சுற்றுலா",
+  "m": [
+   "السِّيَاحَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "زَفَافْ",
+  "ten": "zafāf",
+  "tta": "ஸஃபாஃப்",
+  "en": "wedding",
+  "tm": "திருமணம்",
+  "m": [
+   "زَفَافَهْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "صَلَاة",
+  "ten": "ṣalā",
+  "tta": "ஸலா",
+  "en": "prayer",
+  "tm": "தொழுகை",
+  "trick": "ṣalāh, as at home.",
+  "m": [
+   "الصَّلَاة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "سُرْعَة",
+  "ten": "sur'a",
+  "tta": "ஸுர்ஆ",
+  "en": "speed (بِسُرْعَة = quickly)",
+  "tm": "வேகம்",
+  "m": [
+   "السُّرْعَة",
+   "بِسُرْعَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "زَحْمَة",
+  "ten": "zahma",
+  "tta": "ஸஹ்மா",
+  "en": "crowd / traffic jam",
+  "tm": "நெரிசல்"
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "مَطَرْ",
+  "ten": "maṭar",
+  "tta": "மதர்",
+  "en": "rain",
+  "tm": "மழை",
+  "trick": "maṭar = \"matar\" peas falling like rain."
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "دُخَانْ",
+  "ten": "dukhān",
+  "tta": "துகான்",
+  "en": "smoke (الدُّخَانْ = smoking)",
+  "tm": "புகை",
+  "trick": "dukhān: \"dukaan\" (shop) full of smoke.",
+  "m": [
+   "الدُّخَانْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "عَرَبِي",
+  "ten": "'arabi",
+  "tta": "அரபி",
+  "en": "Arabic (the language)",
+  "tm": "அரபு மொழி",
+  "lesson": {
+   "ar": "الْعَرَبِيَّة",
+   "ten": "al-'arabiyya"
+  },
+  "m": [
+   "الْعَرَبِي",
+   "الْعَرَبِيَّة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "تَامِيلْ",
+  "ten": "tāmeel",
+  "tta": "தாமீல்",
+  "en": "Tamil (the language)",
+  "tm": "தமிழ்",
+  "lesson": {
+   "ar": "التَّامِيلِيَّة",
+   "ten": "at-tāmeeliyya"
+  }
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "خَيْرْ",
+  "ten": "khair",
+  "tta": "கைர்",
+  "en": "goodness / good",
+  "tm": "நன்மை",
+  "trick": "khair = Hindi \"khair\" (well-being), as in \"khairiyat\".",
+  "m": [
+   "الْخَيْرْ",
+   "بِخَيْرْ",
+   "بْخَيْرْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "نُورْ",
+  "ten": "noor",
+  "tta": "நூர்",
+  "en": "light",
+  "tm": "ஒளி",
+  "trick": "Noor, the name: light.",
+  "m": [
+   "النُّورْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "حُبّْ",
+  "ten": "hubb",
+  "tta": "ஹுப்",
+  "en": "love",
+  "tm": "அன்பு",
+  "more": [
+   {
+    "ar": "مَحَبَّة",
+    "ten": "mahabba (affection)"
+   }
+  ],
+  "trick": "mohabbat = Hindi \"mohabbat\" (love).",
+  "m": [
+   "الْحُبّْ",
+   "الْمَحَبَّة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "سَعَادَة",
+  "ten": "sa'āda",
+  "tta": "ஸஆதா",
+  "en": "happiness",
+  "tm": "மகிழ்ச்சி",
+  "m": [
+   "السَّعَادَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "وَرْدْ",
+  "ten": "ward",
+  "tta": "வர்த்",
+  "en": "roses",
+  "tm": "ரோஜாக்கள்",
+  "m": [
+   "الْوَرْدْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "سَلَامْ",
+  "ten": "salām",
+  "tta": "ஸலாம்",
+  "en": "peace",
+  "tm": "அமைதி",
+  "more": [
+   {
+    "ar": "سَلَامَة",
+    "ten": "salāma (safety)"
+   },
+   {
+    "ar": "سَلَامَاتْ",
+    "ten": "salāmāt (welcome back safe)"
+   }
+  ],
+  "trick": "salaam, as at home.",
+  "m": [
+   "السَّلَامُ",
+   "السَّلَامْ",
+   "السَّلَامَة",
+   "السَّلَامَاتْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "حَمْدْ",
+  "ten": "hamd",
+  "tta": "ஹம்த்",
+  "en": "praise (الْحَمْدُ لِلّٰهْ = praise be to God)",
+  "tm": "புகழ்",
+  "trick": "Alhamdulillah.",
+  "m": [
+   "الْحَمْدُ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "عِزّْ",
+  "ten": "'izz",
+  "tta": "இஸ்",
+  "en": "honour / glory",
+  "tm": "மரியாதை",
+  "trick": "izzat = Hindi \"izzat\" (honour). Same word!",
+  "m": [
+   "عِزَّكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "فَضْلْ",
+  "ten": "faḍl",
+  "tta": "ஃபள்ல்",
+  "en": "kindness / favour (مِنْ فَضْلَكْ = please)",
+  "tm": "கருணை",
+  "trick": "fazal = Urdu \"fazal\" (grace).",
+  "m": [
+   "فَضْلَكْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "الْعَفْوْ",
+  "ten": "al-'afw",
+  "tta": "அல்-அஃப்வ்",
+  "en": "you're welcome / pardon",
+  "tm": "பரவாயில்லை",
+  "more": [
+   {
+    "ar": "عَفْوًا",
+    "ten": "'afwan"
+   }
+  ],
+  "m": [
+   "عَفْوًا"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "مَعْذِرَة",
+  "ten": "ma'dhira",
+  "tta": "மஅதிரா",
+  "en": "pardon / my apology (formal)",
+  "tm": "மன்னிப்பு",
+  "trick": "mazrat = Urdu \"maazrat\" (apology).",
+  "m": [
+   "الْمَعْذِرَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "مُشْكِلَة",
+  "ten": "",
+  "tta": "",
+  "en": "",
+  "tm": ""
+ }
+]

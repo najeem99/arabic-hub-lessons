@@ -43,6 +43,7 @@ One page (`docs/index.html`) built from `src/app.html` + the JSON in `data/`. Ph
 | **Search** | Across all days in Arabic (harakat optional), sound, English or Tamil; results jump to the card. | |
 | **Quiz** | Across one or more days; score, streak, review of misses. Hash `#quiz`. | |
 | **Materials** | Course PDFs in **one list by the date shared** (newest first; toggle Newest/Oldest first: `alh-msort2`; each card shows "📅 date"; no separate "Course outline & reference" group, 2026-11-19), in-page reader with prev/next in the same order + training videos on YouTube. Hash `#materials`. Days link to their "Lesson PDF" / "Training video". | Najeem wants them openable in any order. |
+| **🔤 Verbs & nouns** (`#words`) | Every verb and noun from all lesson days, **only those** (no pronouns, numbers, colours or describing words): Verbs / Nouns toggle, search (Arabic without harakat, sound, English, Tamil), order By topic or Newest day first (`alh-wsort`, `alh-wkind`), 🙈 Hide Arabic test. Each word: Gulf form first + "Lesson / formal word", English + Tamil-letter transliteration, English + Tamil meaning, verb forms seen in the lessons / noun plurals, 💡 memory trick, Day chips, example phrase (tap = jump to the card), ▶ teacher's word clip. Side-menu entry, tab and hero chip. | Najeem asked for it (2026-12-01). Data `data/vocab.json`; see section 5 "Verbs & nouns". |
 | **📋 Cheat sheets** (`#sheets`) | **Essentials only**: pronouns, possessive endings, and the tense charts from the live-class PPTs (past, present, future, past continuous, the practice answer keys, a past · present · future table), laid out **like the PPT slides** (verb شَرَبْ, order he/they/she · you · I/we). | Every sheet starts **collapsed**; Open all / Close all; filter by topic; 🙈 Hide Arabic to self-test; link to the source PDF page. |
 | **🚶 On the go** (`#onthego`) | Practical sheets: everyday phrases from the lessons (I'm at work, I'm coming now…), numbers, ordinals, days, time, directions, greetings, plurals. | Numbers belong here, **not** in Cheat sheets. |
 | **✅ Activity tracker** (`#tracker`) | One card per lesson day (newest first) with tick buttons: 🎧 Listened (shows notes played), 📖 Learned, 🗣️ Said out loud, 🔖 Activity (only days with an `activity`), 🎯 Quiz, 🔁 Revised. Each tick stores the date (`alh-track` = `{day: {item: "YYYY-MM-DD"}}`), summary "N of M days fully done", filter All / Still to do / Done (`alh-tkf`), "Day N all done" toast. Side-menu entry under the days, side-menu "This day" list jumps to a day's card, ✅ Tracker chip in the hero. Items list = `TRACK` in `src/app.html`. | Najeem asked for it (2026-12-01); browser-only, per phone. |
@@ -109,6 +110,7 @@ scripts/match.py            # updates data/clips.json and data splits
    - Whisper sometimes hears the teacher's Arabic as English. For phrases `match.py` misses, re-transcribe just that stretch (ffmpeg `-ss/-to`, `initial_prompt` = the phrase, `vad_filter=False`), trust only words with normal durations (a "word" lasting several seconds is the prompt echoing back), check speech with `silencedetect`, and put the hand-checked clip in `data/clips_manual.json` (`{day: {"block.sec.item": {f,s,e,r,w}}}`); `match.py` copies it over its own result. If unsure, leave it out: no clip is better than a wrong one.
    - Note: re-running `match.py` from scratch changes a few old clips on Days 4, 7, 10 (the committed clips.json was made by an earlier version). On 2026-11-19 those old entries were kept as they were; only `"w"` was added where the phrase clip was unchanged.
 5. **WhatsApp text**: `python3 scripts/whatsapp_source.py "path/to/WhatsApp Chat with ….txt"` → `data/whatsapp.json`. **Careful:** it rewrites the whole file and empties days that are not in this export, so back the file up first and merge in only the new day (`indent=0`). Days 15–19 carry their WhatsApp text inline as `"wa"` on each item.
+5b. **Verbs & nouns**: add the day's new verbs and nouns to `data/vocab.json` (section 5); existing words pick up the new day automatically.
 6. **Build, check, push**: `python3 scripts/build.py` (prints phrases / voice notes per day and warns on missing audio, materials or transliteration), commit `data/ docs/` (and README/CLAUDE.md if counts or features changed: README says "Days 3–N are included"), push to `main`, check the Pages run.
 7. **Reply** in 2–3 lines: days added, phrase and voice-note counts, how many phrases got a teacher clip, and anything skipped. Then offer to teach the new day (section 3).
 
@@ -119,6 +121,7 @@ scripts/match.py            # updates data/clips.json and data splits
 - **Course PDFs** come from Najeem's Notion page "Arabic Class" (Najeem Home / Arabic Class) or uploads in the project. Put the PDF in `docs/materials/<kebab-name>.pdf` plus a first-page cover `<same-name>.jpg`, and add an entry to `data/materials.json`: `{file, thumb, day (number or null), date: "YYYY-MM-DD", kind?, title, ar, ta, by, pages}`. **`date` = the day it was shared** and is the sort key: live-class PDFs use the class date; day PDFs use the date of that day's voice notes (`AUD-YYYYMMDD`, latest one); PDFs Najeem shared without a known date use the date they arrived.
 - **Training videos** (YouTube): `data/videos.json` entries `{id, day (or null), kind?, title, yt}`; `id` is the YouTube video id.
 - **Scene pictures** (Gemini): `python3 scripts/pic_prompts.py` writes `data/pic_prompts.json`: one prompt per dialogue phrase (newest day first, `done` = picture exists) with the same STYLE + CAST + "no text" rule in every prompt, plus 2x2 `sheets` prompts (4 phrases per image) to stretch Gemini's daily image limit. Generate each image at gemini.google.com **signed in to Najeem's Google account** (Najeem asked for their own Chrome via Claude in Chrome; signed-out Gemini refuses images, and Claude must not sign in for them), download it, then `python3 scripts/add_pics.py IMG KEY [IMG KEY…]` or `add_pics.py --grid SHEET K1 K2 K3 K4` → 480×480 WebP (~30 KB) in `docs/pics/dNN-b-s-i.webp` + `data/pics.json` (`{day: {"b.s.i": file}}`). Re-run `pic_prompts.py`, then build. Look at each picture before adding it: skip any with text/letters in it or the wrong meaning. When a new day is added, its phrases show up in `pic_prompts.json` as not done.
+- **Verbs & nouns** (`data/vocab.json`): hand-written list `{k: "v"|"n", g: <topic group>, ar, ten, tta, en, tm, lesson?: {ar, ten}, forms?: [{ar, ten, en}] (verbs), more?: [{ar, ten}] (noun plurals / other forms), trick?, m?: [extra Arabic match forms, e.g. قَلْبَكْ for قَلْبْ]}`. `build.py` (`vocab()`) adds `d` (days it appears on, from the phrase Arabic and word-by-word rows, ignoring harakat and الـ), `ex` (first phrase with the word, preferring the headword) and `clip` (teacher's word clip from `clips.json` `"w"`), and **warns when a listed Arabic form is in no lesson** (never invent words; lesson words quoted in word-row notes count). When a new day is added, add its new verbs and nouns here (Gulf form first, Tamil meaning, a trick only when it's a real Tamil/Hindi sound-alike) and check the build shows no vocab warnings.
 - **Cheat sheets / On the go**: `data/cheatsheets.json`, a list of sheets `{id, set: "cheat"|"go", group, title, ar, ta, day?, src: {file, pages, p}?, note?, cols: [{k, label, type: "ar"|"txt"|"ta", t?: <translit key>, under?: <col it folds under on phones>}], rows: [{…}]}`. Gulf form first with the slide's formal word alongside (e.g. إِحْنَا with نَحْنُ). Cheat sheets = grammar essentials copied from the trainers' slides only; everyday/practical tables go in On the go. When a new grammar PPT/PDF arrives, add it to materials **and** a sheet here.
 
 ---
@@ -128,7 +131,7 @@ scripts/match.py            # updates data/clips.json and data splits
 ```
 CLAUDE.md                this file (keep it current)
 README.md                human-facing overview, build and add-a-day steps
-src/app.html             the whole app: CSS + JS; placeholders __DATA__, __MATERIALS__, __SHEETS__, __VIDEOS__, __BUILT__, __BUILT_ISO__
+src/app.html             the whole app: CSS + JS; placeholders __DATA__, __MATERIALS__, __SHEETS__, __VOCAB__, __VIDEOS__, __BUILT__, __BUILT_ISO__
 data/days/dayNN.json     lesson content, one file per day (Days 3–25 now; no 11, no 21 yet)
 data/clips.json          per-phrase teacher clips {day: {items: {"block.sec.item": {f,s,e,r,approx?,w?}}, splits}} (match.py)
 data/clips_manual.json   hand-checked clips that override match.py
@@ -140,6 +143,7 @@ data/whatsapp.json       original WhatsApp text per card (whatsapp_source.py)
 data/materials.json      course PDFs list
 data/videos.json         training videos list
 data/cheatsheets.json    Cheat sheets + On the go tables
+data/vocab.json          Verbs & nouns page: every verb and noun from the lessons (build.py adds days, example, clip)
 docs/index.html          BUILT site served by GitHub Pages (don't hand-edit)
 docs/audio/              compressed voice notes (AUD-*.mp3)
 docs/materials/          PDFs + .jpg covers
@@ -167,7 +171,7 @@ Needs Python 3.10+ and `ffmpeg`/`ffprobe` (build.py reads note durations). Previ
 - Keep player controls big and simple (Najeem listens while driving).
 - Arabic always with harakat and its transliteration next to it.
 - Newest content first (days, materials sort default desc).
-- New views get a hash route (`#tracker`, `#quiz`, `#materials`, `#sheets`, `#onthego`, `#day-N`) and a side-menu entry.
+- New views get a hash route (`#tracker`, `#quiz`, `#materials`, `#sheets`, `#onthego`, `#words`, `#day-N`) and a side-menu entry.
 - Store per-viewer settings in `localStorage` with an `alh-` prefix, wrapped so the page works without it.
 
 ---
@@ -180,6 +184,7 @@ Only when Najeem asks. `python3 scripts/build.py` writes `dist/artifact.html`; p
 
 ## 9. History of Najeem's requests (newest first)
 
+- 2026-12-01: 🔤 Verbs & nouns page (`#words`): only the verbs (83) and nouns (245) from Days 3–25, Gulf form first, Tamil meaning, memory tricks, days, example phrase and teacher word clip; searchable.
 - 2026-12-01: Activity tracker page (`#tracker`): tick, for each lesson day, listened / learned / said out loud / activity / quiz / revised; dates kept in the browser.
 - 2026-11-25: Day 25 (They were · هُمْ كَانُوا / We were · إِحْنَا كِنَّا, 14 phrases, 2 notes, 13 teacher clips + word clips; 5 hand-checked in clips_manual.json); live-class PDF "Question Words in Spoken Arabic" (25 Nov) in Materials, with 1 Cheat sheet (Question words) and 2 On the go sheets (question examples).
 - 2026-11-25: scene pictures for every dialogue phrase (characters acting it out, made with Gemini; tap to hear the teacher; 🖼️ on/off chip). Site wiring + prompts done; pictures still to generate (Gemini needs Najeem's Google sign-in; Claude in Chrome was not connected).
