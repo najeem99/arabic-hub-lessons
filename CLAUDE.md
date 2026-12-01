@@ -25,7 +25,7 @@ One page (`docs/index.html`) built from `src/app.html` + the JSON in `data/`. Ph
 
 | Area | What it does | Notes |
 |---|---|---|
-| **Day tabs / side menu** | One tab per lesson day, **newest day first** (tabs, menu, quiz picker, materials). Hash `#day-N`. In the side menu's "Menu · all days" list the **days come first**; Quiz, Materials, Cheat sheets and On the go sit **below the days** under a "Quiz · Materials · Sheets" divider (2026-11-19). | Najeem mostly studies the latest day. |
+| **Day tabs / side menu** | One tab per lesson day, **newest day first** (tabs, menu, quiz picker, materials). Hash `#day-N`. In the side menu's "Menu · all days" list the **days come first**; Tracker, Quiz, Materials, Cheat sheets and On the go sit **below the days** under a "Tracker · Quiz · Materials · Sheets" divider (2026-11-19; Tracker added 2026-12-01). | Najeem mostly studies the latest day. |
 | **Phrase cards** | Arabic with full harakat, English + Tamil transliteration, English + Tamil meaning, expandable **word-by-word**, colour groups for interchangeable words. | |
 | **Voice notes** | Teacher's notes placed **before** the phrases they explain ("Explains the N phrases below"). | Najeem plays audio first, then scrolls through the words. |
 | **Teacher says it** | Per-phrase button that plays just that moment of the voice note (from `data/clips.json`). Dashed "≈" = approximate clip. | |
@@ -45,6 +45,7 @@ One page (`docs/index.html`) built from `src/app.html` + the JSON in `data/`. Ph
 | **Materials** | Course PDFs in **one list by the date shared** (newest first; toggle Newest/Oldest first: `alh-msort2`; each card shows "📅 date"; no separate "Course outline & reference" group, 2026-11-19), in-page reader with prev/next in the same order + training videos on YouTube. Hash `#materials`. Days link to their "Lesson PDF" / "Training video". | Najeem wants them openable in any order. |
 | **📋 Cheat sheets** (`#sheets`) | **Essentials only**: pronouns, possessive endings, and the tense charts from the live-class PPTs (past, present, future, past continuous, the practice answer keys, a past · present · future table), laid out **like the PPT slides** (verb شَرَبْ, order he/they/she · you · I/we). | Every sheet starts **collapsed**; Open all / Close all; filter by topic; 🙈 Hide Arabic to self-test; link to the source PDF page. |
 | **🚶 On the go** (`#onthego`) | Practical sheets: everyday phrases from the lessons (I'm at work, I'm coming now…), numbers, ordinals, days, time, directions, greetings, plurals. | Numbers belong here, **not** in Cheat sheets. |
+| **✅ Activity tracker** (`#tracker`) | One card per lesson day (newest first) with tick buttons: 🎧 Listened (shows notes played), 📖 Learned, 🗣️ Said out loud, 🔖 Activity (only days with an `activity`), 🎯 Quiz, 🔁 Revised. Each tick stores the date (`alh-track` = `{day: {item: "YYYY-MM-DD"}}`), summary "N of M days fully done", filter All / Still to do / Done (`alh-tkf`), "Day N all done" toast. Side-menu entry under the days, side-menu "This day" list jumps to a day's card, ✅ Tracker chip in the hero. Items list = `TRACK` in `src/app.html`. | Najeem asked for it (2026-12-01); browser-only, per phone. |
 | **Last updated stamp** | Last line of the side menu: "Last updated · 15 Nov 2026, 11:07 PM (UAE time)". `build.py` fills `__BUILT__` / `__BUILT_ISO__` in `src/app.html` with the build time in Asia/Dubai. | Najeem uses it to see whether a deploy went live. Every rebuild changes it, so always rebuild right before committing. |
 | **Favicon** | Chrome tab / home-screen icon: cream ع on a rounded dusk-over-dunes tile (site colours). `docs/favicon.svg` is the source; `docs/favicon.ico` (16/32/48), `favicon-32.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` (square, 180 px) are rendered from it by `node scripts/make_icons.js`. `build.py` adds the `<link rel="icon">` tags + `theme-color` to the page head. | Najeem asked for it (2026-11-19). Change the SVG, then re-run the script. |
 | Other | ☆ "I know this" stars, ✓ listened progress, light/dark theme (`alh-theme`), last day opened (`alh-last`). | localStorage keys all start `alh-`. |
@@ -166,7 +167,7 @@ Needs Python 3.10+ and `ffmpeg`/`ffprobe` (build.py reads note durations). Previ
 - Keep player controls big and simple (Najeem listens while driving).
 - Arabic always with harakat and its transliteration next to it.
 - Newest content first (days, materials sort default desc).
-- New views get a hash route (`#quiz`, `#materials`, `#sheets`, `#onthego`, `#day-N`) and a side-menu entry.
+- New views get a hash route (`#tracker`, `#quiz`, `#materials`, `#sheets`, `#onthego`, `#day-N`) and a side-menu entry.
 - Store per-viewer settings in `localStorage` with an `alh-` prefix, wrapped so the page works without it.
 
 ---
@@ -179,6 +180,7 @@ Only when Najeem asks. `python3 scripts/build.py` writes `dist/artifact.html`; p
 
 ## 9. History of Najeem's requests (newest first)
 
+- 2026-12-01: Activity tracker page (`#tracker`): tick, for each lesson day, listened / learned / said out loud / activity / quiz / revised; dates kept in the browser.
 - 2026-11-25: Day 25 (They were · هُمْ كَانُوا / We were · إِحْنَا كِنَّا, 14 phrases, 2 notes, 13 teacher clips + word clips; 5 hand-checked in clips_manual.json); live-class PDF "Question Words in Spoken Arabic" (25 Nov) in Materials, with 1 Cheat sheet (Question words) and 2 On the go sheets (question examples).
 - 2026-11-25: scene pictures for every dialogue phrase (characters acting it out, made with Gemini; tap to hear the teacher; 🖼️ on/off chip). Site wiring + prompts done; pictures still to generate (Gemini needs Najeem's Google sign-in; Claude in Chrome was not connected).
 - 2026-11-24: Day 24 (She was · هِيَّ كَانَتْ, 13 phrases, 2 notes, teacher clips + word clips); live-class PDF "Polite Requests in Spoken Arabic" (23 Nov) in Materials, with 1 Cheat sheet (Polite request words) and 2 On the go sheets (polite request examples; sorry · one minute · wait).

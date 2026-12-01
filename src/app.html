@@ -548,6 +548,30 @@ body.audio-only #day:not(.quizview) .pdf-link{display:none}
 .lesson-links{display:flex;gap:10px;flex-wrap:wrap}
 .mat .btns button{flex:1 1 auto;justify-content:center}
 .mat .btns .pri{background:var(--dc);border-color:var(--dc);color:#fff}
+/* ---------- Activity tracker (#tracker): tick what you did for each lesson day ---------- */
+.tk-sum{display:flex;flex-direction:column;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow)}
+.tk-sum .big{font-family:var(--f-display);font-weight:800;font-size:20px}
+.tk-sum .bar{height:8px;border-radius:99px;background:var(--chip);overflow:hidden}.tk-sum .bar i{display:block;height:100%;background:var(--green);border-radius:99px}
+.tk-sum small{color:var(--muted)}
+.tk-list{display:flex;flex-direction:column;gap:12px}
+.tk-day{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--dc);border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:110px}
+.tk-day.done{background:color-mix(in srgb,var(--green-bg) 70%,var(--surface))}
+.tk-head{display:flex;align-items:center;gap:10px;min-width:0}
+.tk-head .ic{width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc);display:grid;place-items:center}.tk-head .ic svg{width:19px;height:19px}
+.tk-head .t{display:flex;flex-direction:column;min-width:0;flex:1}
+.tk-head b{font-family:var(--f-display);font-size:16px}
+.tk-head small{color:var(--muted);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tk-cnt{flex:0 0 auto;font:700 13px var(--f-ui);border-radius:999px;padding:3px 10px;background:var(--chip);color:var(--muted)}
+.tk-day.done .tk-cnt{background:var(--green);color:var(--surface)}
+#day.trackview .chip[aria-pressed="true"]{color:var(--surface)}
+.tk-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tk-it{font:600 13.5px var(--f-ui);color:var(--fg);text-align:left;display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 10px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface-2);cursor:pointer}
+.tk-it .bx{flex:0 0 22px;height:22px;border-radius:7px;border:2px solid var(--line);display:grid;place-items:center;font-size:14px;color:var(--surface);background:var(--surface)}
+.tk-it span.l{display:flex;flex-direction:column;min-width:0}
+.tk-it small{font-weight:400;color:var(--muted);font-size:11.5px}
+.tk-it[aria-pressed="true"]{border-color:var(--green);background:var(--green-bg)}
+.tk-it[aria-pressed="true"] .bx{background:var(--green);border-color:var(--green)}
+.tk-links{display:flex;gap:8px;flex-wrap:wrap}
 /* ---------- Cheat sheets (the chart pages of the PDFs, as tables) ---------- */
 #day.sheetview{max-width:980px}
 .sh-filter{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -880,7 +904,7 @@ const totalCards = DAYS.reduce((n,d) => n + d.cards, 0), totalAud = DAYS.reduce(
 function renderStats(){
   const h = DAYS.reduce((n,d) => n + heardIn(d), 0), k = DAYS.reduce((n,d) => n + knownIn(d), 0);
   $("#stats").innerHTML = `<span class="stat">${DAYS.length} days</span><span class="stat">${totalCards} phrases</span>
-    <span class="stat">🎧 ${h}/${totalAud} voice notes heard</span><span class="stat">⭐ ${k} phrases known</span>${MATS.length ? `<button class="stat" type="button" data-mats="1" style="color:inherit;font-family:inherit;cursor:pointer">📄 ${MATS.length} PDFs · ▶ ${VIDS.length} videos</button>` : ""}${SHEET_SETS.map(k => `<button class="stat" type="button" data-sheets="${k}" style="color:inherit;font-family:inherit;cursor:pointer">${SETS[k].emoji} ${SETS[k].title}</button>`).join("")}`;
+    <span class="stat">🎧 ${h}/${totalAud} voice notes heard</span><span class="stat">⭐ ${k} phrases known</span><button class="stat" type="button" data-tracker="1" style="color:inherit;font-family:inherit;cursor:pointer">✅ Tracker</button>${MATS.length ? `<button class="stat" type="button" data-mats="1" style="color:inherit;font-family:inherit;cursor:pointer">📄 ${MATS.length} PDFs · ▶ ${VIDS.length} videos</button>` : ""}${SHEET_SETS.map(k => `<button class="stat" type="button" data-sheets="${k}" style="color:inherit;font-family:inherit;cursor:pointer">${SETS[k].emoji} ${SETS[k].title}</button>`).join("")}`;
 }
 (function letters(){
   if (reduce) return;
@@ -998,7 +1022,7 @@ function renderMeter(d){
 
 function go(day, push){
   const d = DAYS.find(x => x.day === day) || DAYS[0];
-  stopAll(); mode = "day"; $("#day").classList.remove("quizview", "matview", "sheetview");
+  stopAll(); mode = "day"; $("#day").classList.remove("quizview", "matview", "sheetview", "trackview");
   cur = d; renderTabs(d.day); renderDay(d); renderDrawer();
   if (push) { history.replaceState(null, "", `#day-${d.day}`); }
   if (push) window.scrollTo({top: $(".daybar").offsetTop, behavior: reduce ? "auto" : "smooth"});
@@ -1007,6 +1031,7 @@ function go(day, push){
 const fromHash = () => { const m = location.hash.match(/^#day-(\d+)$/); return m ? +m[1] : null; };
 addEventListener("hashchange", () => { if (location.hash === "#quiz") { if (mode !== "quiz") openQuizSetup(false); return; }
   if (location.hash === "#materials") { if (mode !== "materials") openMaterials(false); return; }
+  if (location.hash === "#tracker") { if (mode !== "tracker") openTracker(false); return; }
   const hs = SHEET_SETS.find(k => SETS[k].hash === location.hash); if (hs) { if (mode !== "sheets" || shSet !== hs) openSheets(false, null, hs); return; }
   const n = fromHash(); if (n && (mode !== "day" || !cur || n !== cur.day)) go(n, false); });
 
@@ -1334,7 +1359,7 @@ let qsel = null, qcount = 10, qtype = "mix", Q = null;
 
 function enterQuizMode(){
   stopAll(); mode = "quiz"; renderTabs(cur ? cur.day : null); renderDrawer();
-  const root = $("#day"); root.classList.remove("matview", "sheetview"); root.classList.add("quizview"); root.style.setProperty("--dc", "var(--coral)");
+  const root = $("#day"); root.classList.remove("matview", "sheetview", "trackview"); root.classList.add("quizview"); root.style.setProperty("--dc", "var(--coral)");
   if (location.hash !== "#quiz") history.replaceState(null, "", "#quiz");
 }
 /* ---------- Materials: the course PDFs (same files as in Notion) ---------- */
@@ -1361,7 +1386,7 @@ function matCard(m){ const d = DAYS.find(x => x.day === m.day); const dc = d ? d
 const kb = n => n >= 1048576 ? (n/1048576).toFixed(1) + " MB" : Math.round(n/1024) + " KB";
 function openMaterials(scroll){
   stopAll(); mode = "materials"; renderTabs(cur ? cur.day : null);
-  const root = $("#day"); root.classList.remove("sheetview"); root.classList.add("quizview", "matview"); root.style.setProperty("--dc", "var(--teal)");
+  const root = $("#day"); root.classList.remove("sheetview", "trackview"); root.classList.add("quizview", "matview"); root.style.setProperty("--dc", "var(--teal)");
   if (location.hash !== "#materials") history.replaceState(null, "", "#materials");
   root.innerHTML = `
     <div class="qhero"><span class="eyebrow" style="color:var(--teal);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700">Materials · <span lang="ar" style="font-family:var(--f-ar)">الْمَوَادّْ</span></span>
@@ -1431,7 +1456,7 @@ function openSheets(scroll, id, set){
   if (!groups.includes(shGroups[shSet])) shGroups[shSet] = "All";
   if (id) { const s = SHEETS.find(x => x.id === id); if (s && shGroups[shSet] !== "All" && s.group !== shGroups[shSet]) shGroups[shSet] = "All"; shOpen.add(id); }
   stopAll(); mode = "sheets"; renderTabs(cur ? cur.day : null);
-  const root = $("#day"); root.classList.remove("matview"); root.classList.add("quizview", "sheetview"); root.style.setProperty("--dc", S.color);
+  const root = $("#day"); root.classList.remove("matview", "trackview"); root.classList.add("quizview", "sheetview"); root.style.setProperty("--dc", S.color);
   if (location.hash !== S.hash) history.replaceState(null, "", S.hash);
   const g = shGroups[shSet];
   root.innerHTML = `
@@ -1466,6 +1491,71 @@ document.addEventListener("click", e => {
   if (t.closest("#shTest")) { const on = document.body.classList.toggle("sheet-test"); t.closest("#shTest").setAttribute("aria-pressed", on);
     document.querySelectorAll("table.sheet td.show").forEach(x => x.classList.remove("show")); if (on) toast("Say it out loud, then tap to check"); return; }
   const cell = t.closest("table.sheet td.c-ar"); if (cell && document.body.classList.contains("sheet-test")) cell.classList.toggle("show");
+});
+
+/* ---------- Activity tracker (#tracker): for each lesson day, tick what you did (2026-12-01).
+   Saved in this browser only: alh-track = {day: {item: "YYYY-MM-DD" (date ticked)}}. ---------- */
+const TRACK = [
+  {k: "listen", e: "🎧", t: "Listened", s: "teacher's voice notes"},
+  {k: "learn", e: "📖", t: "Learned", s: "read the phrases"},
+  {k: "speak", e: "🗣️", t: "Said out loud", s: "practised speaking"},
+  {k: "act", e: "🔖", t: "Activity", s: "Tamil sentences", need: d => !!d.activity},
+  {k: "quiz", e: "🎯", t: "Quiz", s: "quizzed this day"},
+  {k: "rev", e: "🔁", t: "Revised", s: "went over it again"}];
+let track = store.get("alh-track"), tkFilter = "all";
+try { tkFilter = localStorage.getItem("alh-tkf") || "all"; } catch {}
+const tkItems = d => TRACK.filter(x => !x.need || x.need(d));
+const tkDone = d => tkItems(d).filter(x => track[d.day]?.[x.k]).length;
+const tkFull = d => tkDone(d) === tkItems(d).length;
+const todayISO = () => { const t = new Date(); return `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`; };
+function tkDayCard(d){
+  const n = tkDone(d), all = tkItems(d).length, full = n === all, t = track[d.day] || {};
+  const hidden = (tkFilter === "todo" && full) || (tkFilter === "done" && !full);
+  return `<article class="tk-day${full ? " done" : ""}" id="tk-${d.day}" style="--dc:${dayColor(d)}" ${hidden ? "hidden" : ""}>
+    <div class="tk-head"><span class="ic">${icon(d.icon)}</span><span class="t"><b>Day ${d.day}</b><small>${esc(d.title)}</small></span><span class="tk-cnt">${full ? "✓ Done" : `${n}/${all}`}</span></div>
+    <div class="tk-items">${tkItems(d).map(x => { const on = !!t[x.k];
+      const sub = on ? `✓ ${fmtDate(t[x.k])}` : x.k === "listen" && d.audios.length ? `${heardIn(d)}/${d.audios.length} notes played` : x.s;
+      return `<button class="tk-it" type="button" data-tk="${d.day}" data-tki="${x.k}" aria-pressed="${on}"><span class="bx" aria-hidden="true">${on ? "✓" : ""}</span><span class="l">${x.e} ${x.t}<small>${esc(sub)}</small></span></button>`; }).join("")}</div>
+    <div class="tk-links"><button class="tbtn" type="button" data-go="${d.day}">Open Day ${d.day} →</button></div>
+  </article>`;
+}
+function tkSummary(){
+  const full = DAYS.filter(tkFull).length, ticks = DAYS.reduce((n, d) => n + tkDone(d), 0), max = DAYS.reduce((n, d) => n + tkItems(d).length, 0);
+  const dates = DAYS.flatMap(d => Object.values(track[d.day] || {})).sort(), last = dates[dates.length - 1];
+  const today = dates.filter(x => x === todayISO()).length;
+  return `<span class="big">${full} of ${DAYS.length} days fully done</span>
+    <span class="bar"><i style="width:${max ? ticks / max * 100 : 0}%"></i></span>
+    <small>${ticks} of ${max} ticks${today ? ` · ${today} today 🎉` : ""}${last ? ` · last ticked ${fmtDate(last)}` : ""}</small>`;
+}
+function openTracker(scroll){
+  stopAll(); mode = "tracker"; renderTabs(cur ? cur.day : null);
+  const root = $("#day"); root.classList.remove("matview", "sheetview"); root.classList.add("quizview", "trackview"); root.style.setProperty("--dc", "var(--green)");
+  if (location.hash !== "#tracker") history.replaceState(null, "", "#tracker");
+  root.innerHTML = `
+    <div class="qhero"><span class="eyebrow" style="color:var(--green);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700">Tracker · <span lang="ar" style="font-family:var(--f-ar)">مُتَابَعَةْ</span></span>
+      <h2>✅ Activity tracker</h2><p>Tick what you did for each lesson day. Tap again to untick. The date you ticked it is kept.</p>
+      <span class="ta" lang="ta" style="font-family:var(--f-ta);color:var(--muted);font-size:13px">ஒவ்வொரு நாளும் என்ன செய்தீர்கள் என்று குறிக்கவும்</span></div>
+    <div class="tk-sum" id="tkSum">${tkSummary()}</div>
+    <div class="sh-filter" role="group" aria-label="Show days">${[["all","All days"],["todo","Still to do"],["done","Done"]].map(([k,l]) => `<button class="chip" type="button" data-tkf="${k}" aria-pressed="${tkFilter===k}" style="--dc:var(--green)">${l}</button>`).join("")}</div>
+    <div class="tk-list">${DAYS_NEWEST().map(tkDayCard).join("")}</div>
+    <p class="mat-note">Saved in this browser on this phone only. 🎧 shows how many voice notes you have played for that day.</p>`;
+  renderDrawer();
+  if (scroll) window.scrollTo({top: $(".daybar").offsetTop, behavior: reduce ? "auto" : "smooth"});
+}
+document.addEventListener("click", e => {
+  if (e.target.closest("[data-tracker]")) { e.preventDefault(); drawerOpen(false); openTracker(true); return; }
+  if (mode !== "tracker") return;
+  const f = e.target.closest("[data-tkf]");
+  if (f) { tkFilter = f.dataset.tkf; try { localStorage.setItem("alh-tkf", tkFilter); } catch {} openTracker(false); return; }
+  const b = e.target.closest("[data-tk]"); if (!b) return;
+  const day = +b.dataset.tk, k = b.dataset.tki, d = DAYS.find(x => x.day === day); if (!d) return;
+  const t = track[day] ||= {};
+  if (t[k]) delete t[k]; else t[k] = todayISO();
+  if (!Object.keys(t).length) delete track[day];
+  store.set("alh-track", track);
+  const was = $(`#tk-${day}`); was.outerHTML = tkDayCard(d); $("#tkSum").innerHTML = tkSummary();
+  if (t[k] && tkFull(d)) toast(`<span class="ar">مَبْرُوكْ!</span> Day ${day} all done 🎉`);
+  renderDrawer();
 });
 
 let dlApi = null;
@@ -1703,12 +1793,13 @@ function drawerOpen(on){
 }
 const drFold = new Set();  // Cheat sheets / On the go lists in the menu: closed until opened
 function renderDrawer(){
-  const quiz = mode === "quiz", mats = mode === "materials", shs = mode === "sheets";
-  $("#mcur").innerHTML = quiz ? `<b>Quiz</b><small>Pick days · score</small>` : mats ? `<b>Materials</b><small>PDFs & videos</small>` : shs ? `<b>${SETS[shSet].title}</b><small>${SETS[shSet].sub}</small>` : `<b>Day ${cur.day}</b><small>${esc(cur.title)}</small>`;
+  const quiz = mode === "quiz", mats = mode === "materials", shs = mode === "sheets", trk = mode === "tracker";
+  $("#mcur").innerHTML = trk ? `<b>Tracker</b><small>What you did each day</small>` : quiz ? `<b>Quiz</b><small>Pick days · score</small>` : mats ? `<b>Materials</b><small>PDFs & videos</small>` : shs ? `<b>${SETS[shSet].title}</b><small>${SETS[shSet].sub}</small>` : `<b>Day ${cur.day}</b><small>${esc(cur.title)}</small>`;
   $("#drQuizMode").setAttribute("aria-pressed", document.body.classList.contains("quiz"));
   $("#drOpen").setAttribute("aria-pressed", $("#openBtn")?.getAttribute("aria-pressed") === "true");
-  $("#drSecTitle").textContent = quiz ? "Quiz" : mats ? "Materials" : shs ? SETS[shSet].title : `Day ${cur.day} · sections`;
-  $("#drSections").innerHTML = quiz ? `<button class="dr-link sec" type="button" data-drq="1"><span class="n">🎯</span><span class="t"><b>Quiz setup</b><small>Choose days and start</small></span></button>`
+  $("#drSecTitle").textContent = trk ? "Tracker" : quiz ? "Quiz" : mats ? "Materials" : shs ? SETS[shSet].title : `Day ${cur.day} · sections`;
+  $("#drSections").innerHTML = trk ? DAYS_NEWEST().map(d => `<button class="dr-link sec" type="button" data-drtk="${d.day}" style="--dc:${dayColor(d)}"><span class="n">${tkFull(d) ? "✓" : d.day}</span><span class="t"><b>Day ${d.day}</b><small>${tkDone(d)}/${tkItems(d).length} ticked</small></span></button>`).join("")
+    : quiz ? `<button class="dr-link sec" type="button" data-drq="1"><span class="n">🎯</span><span class="t"><b>Quiz setup</b><small>Choose days and start</small></span></button>`
     : shs ? setSheets(shSet).map((s, i) => `<button class="dr-link sec" type="button" data-sheet="${esc(s.id)}" style="--dc:${shColor(s)}"><span class="n">${i+1}</span><span class="t"><b>${esc(s.title)}</b><small>${esc(s.group)} · ${s.rows.length} rows</small></span>${s.ar ? `<span class="ar" lang="ar">${esc(s.ar.split(" ")[0])}</span>` : ""}</button>`).join("")
     : mats ? matList().map(m => `<a class="dr-link sec" href="materials/${esc(m.file)}" data-read="${esc(m.file)}" style="text-decoration:none"><span class="n">📄</span><span class="t"><b>${esc(m.title)}</b><small>${m.date ? fmtDate(m.date) + " · " : ""}${esc(matLab(m))} · ${m.pages} ${m.pages > 1 ? "pages" : "page"}</small></span></a>`).join("")
     : cur.sections.map((s, si) => `<button class="dr-link sec" type="button" data-drs="${si}" style="--dc:${dayColor(cur)}"><span class="n">${si+1}</span>
@@ -1716,7 +1807,8 @@ function renderDrawer(){
       + `<button class="dr-link sec" type="button" data-drq="day"><span class="n">🎯</span><span class="t"><b>Quiz this day</b><small>10 random questions</small></span></button>`;
   $("#drDays").innerHTML = DAYS_NEWEST().map(d => `<button class="dr-link" type="button" data-drd="${d.day}" aria-current="${mode === "day" && cur.day === d.day}" style="--dc:${dayColor(d)}">${icon(d.icon)}
       <span class="t"><b>Day ${d.day}</b><small>${esc(d.title)}</small></span><span class="pc">🎧${heardIn(d)}/${d.audios.length}</span></button>`).join("") +
-    `<p class="dr-more">Quiz · Materials · Sheets</p>` +
+    `<p class="dr-more">Tracker · Quiz · Materials · Sheets</p>` +
+    `<button class="dr-link" type="button" data-tracker="1" aria-current="${trk}" style="--dc:var(--green)">${icon("calendar")}<span class="t"><b>Activity tracker</b><small>${DAYS.filter(tkFull).length}/${DAYS.length} days done</small></span></button>` +
     `<button class="dr-link" type="button" data-drq="1" aria-current="${quiz}" style="--dc:var(--coral)">${icon("target")}<span class="t"><b>Quiz</b><small>Pick one or more days</small></span></button>` +
     (MATS.length ? `<button class="dr-link" type="button" data-drm="1" aria-current="${mats}" style="--dc:var(--teal)">${icon("file")}<span class="t"><b>Materials</b><small>${MATS.length} PDFs · ${VIDS.length} videos</small></span></button>` : "") +
     SHEET_SETS.map(k => `<div class="dr-fold${drFold.has(k) ? " open" : ""}"><div class="dr-frow"><button class="dr-link" type="button" data-sheets="${k}" aria-current="${shs && shSet === k}" style="--dc:${SETS[k].color}">${icon(SETS[k].icon)}<span class="t"><b>${SETS[k].title}</b><small>${SETS[k].sub} · ${setSheets(k).length} sheets</small></span></button>
@@ -1757,6 +1849,8 @@ drawer.addEventListener("click", e => {
   const hd = e.target.closest("[data-drsec]");
   if (hd) { const sec = hd.closest(".dr-sec"), on = sec.classList.toggle("folded"); hd.setAttribute("aria-expanded", !on);
     try { const f = JSON.parse(localStorage.getItem("alh-drfold") || "{}"); f[hd.dataset.drsec] = on; localStorage.setItem("alh-drfold", JSON.stringify(f)); } catch {} return; }
+  const tk = e.target.closest("[data-drtk]");
+  if (tk) { drawerOpen(false); $(`#tk-${tk.dataset.drtk}`)?.scrollIntoView({behavior: reduce ? "auto" : "smooth"}); return; }
   const sh = e.target.closest("[data-sheet], [data-sheets]");
   if (sh) { drawerOpen(false); return; }  // the document click handler opens the sheet
   if (m) { drawerOpen(false); openMaterials(true); }
@@ -1929,5 +2023,6 @@ if (!startDay) { try { startDay = +localStorage.getItem("alh-last") || null; } c
 go(DAYS.some(d => d.day === startDay) ? startDay : DAYS[DAYS.length-1].day, false);
 if (location.hash === "#quiz") openQuizSetup(false);
 if (location.hash === "#materials") openMaterials(false);
+if (location.hash === "#tracker") openTracker(false);
 { const hs = SHEET_SETS.find(k => SETS[k].hash === location.hash); if (hs) openSheets(false, null, hs); }
 </script>

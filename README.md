@@ -15,6 +15,7 @@ Every lesson day becomes a tab with:
 - a **Materials** view: the course PDFs (read in the page, listed by the date they were shared, newest first) and the training videos on YouTube, plus a "Lesson PDF" / "Training video" link on matching days
 - **Scene pictures**: a cartoon above each dialogue phrase, the same characters acting the line out (made with Google Gemini). Tap it to hear the teacher; turn them off with "🖼️ Pictures" in the menu. Prompts: `scripts/pic_prompts.py`; add images: `scripts/add_pics.py`.
 - **Cheat sheets** (essentials: pronouns, possessive endings, and the tense charts from the live-class PPTs: past, present, future, past continuous, with their practice keys and a past · present · future table) and **On the go** (everyday phrases, numbers, days and time, directions, greetings, plurals): tables with Arabic + harakat, transliteration, English and Tamil, Gulf word first. Every sheet starts collapsed; tap to open, or Open all. Filter by topic, jump to the source PDF page, or hide the Arabic to test yourself. The side menu sections and the sheet lists fold too.
+- **Activity tracker** (`#tracker`): for each lesson day, tick what you did (🎧 listened, 📖 learned, 🗣️ said out loud, 🔖 activity, 🎯 quiz, 🔁 revised). The date of each tick is kept; filter All / Still to do / Done. Saved in the browser (`alh-track`).
 - star ☆ "I know this", listened ✓ progress, light / dark theme, phone side menu
 
 Days 3–25 are included (Day 2 had no text; Day 11 was a revision class; Day 21 has not been shared yet).
