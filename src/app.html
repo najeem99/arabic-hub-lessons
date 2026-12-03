@@ -288,6 +288,18 @@ body.quiz .meaning.show{filter:none}
 .fs-rep[aria-pressed="true"]{background:var(--sun);border-color:var(--sun);color:var(--sky-top)!important}
 .fs-day{min-height:62px;padding:10px 14px;justify-content:center}
 .fs-day b{font-size:16px}
+/* "Now explaining": the WhatsApp text of the phrase the teacher is on (data/cues.json), full-screen player only */
+.fs-text{width:100%;max-width:520px;background:#fffdf7;color:#1b2422;border-radius:22px;padding:14px 18px 16px;text-align:center;
+  box-shadow:0 18px 40px -22px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:4px;transition:opacity .25s}
+.fs-text[hidden]{display:none}
+.fs-text>small{font:800 11px var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:#7a6a55}
+.fs-text .wa{font:700 clamp(30px,9vw,44px)/1.35 var(--f-ar);direction:rtl}
+.fs-text .hk{font:500 clamp(18px,5vw,22px)/1.5 var(--f-ar);direction:rtl;color:#3b4b48}
+.fs-text .tr{font:700 16px/1.3 var(--f-ui);color:#b4532a}
+.fs-text .mn{font-size:14px;color:#4f5f5c}
+.fs-text.soon{opacity:.6}
+.fs-text{--red:#c42a31;--red-bg:#fde9e9;--blue:#1d5fc4;--blue-bg:#e6effc;--green:#1f7a3a;--green-bg:#e3f4e7;--muted:#566b68}
+.fsp.has-text .fs-art{display:none}
 .fs-nav:active,.fs-rep:active,.fs-day:active{transform:scale(.95)}
 @media (max-height:700px){.fs-art{display:none}}
 
@@ -878,6 +890,7 @@ table.sheet .usub{display:none}
   <div class="fs-top"><button class="fs-ic" id="fsClose" type="button" aria-label="Close full-screen player">⌄</button><small>Now playing</small>
     <button class="fs-go" id="fsGo" type="button">Show in lesson</button></div>
   <div class="fs-art" aria-hidden="true"><div class="disc"><div><small id="fsDayLbl">Day</small><span id="fsDay"></span></div></div></div>
+  <div class="fs-text" id="fsText" hidden aria-live="polite"><small id="fsTextLbl">Teacher is explaining</small><div class="wa" lang="ar"></div><div class="hk" lang="ar"></div><div class="tr"></div><div class="mn"></div></div>
   <div class="fs-info"><span class="fs-pos" id="fsPos">Day · Audio</span><b id="fsTitle">Voice note</b><span id="fsSub"></span></div>
   <div class="fs-track"><input type="range" id="fsSeek" min="0" max="1" step="0.1" value="0" aria-label="Seek"><div class="t"><span id="fsCur">0:00</span><span id="fsDur">0:00</span></div></div>
   <div class="fs-big">
@@ -1302,7 +1315,7 @@ function fsSync(){
   $("#fsPos").textContent = `Day ${cur.day} · Audio ${LL.indexOf(box) + 1} of ${LL.length}`;
   $("#fsTitle").textContent = cur.title;
   $("#fsSub").textContent = box.querySelector(".a-sub").textContent.replace(/ · \d+:\d+$/, "");
-  repSync();
+  repSync(); fsText(box.dataset.file, a.currentTime);
   const sk = $("#fsSeek"); sk.max = d; if (!sk.matches(":active")) sk.value = a.currentTime;
   $("#fsCur").textContent = mmss(a.currentTime); $("#fsDur").textContent = mmss(d);
   $("#fsPlay").setAttribute("aria-label", a.paused ? "Play" : "Pause");
@@ -1313,6 +1326,23 @@ function fsSync(){
   $("#fsPrevDay b").textContent = pd ? `Day ${pd.day} · ${pd.title}` : "—";
   $("#fsNextDay b").textContent = nd ? `Day ${nd.day} · ${nd.title}` : "—";
   $("#fsSpeed").innerHTML = [...box.querySelectorAll(".speed button")].map(b => `<button type="button" data-fr="${b.dataset.rate}" aria-pressed="${b.getAttribute("aria-pressed")}">${b.textContent}</button>`).join("");
+}
+/* the phrase the teacher is talking about now: last cue at or before the playhead (first one dimmed as "coming up") */
+let fsCueKey = "";
+function fsText(file, t){
+  const L = cur && cur.cues && cur.cues[file], box = $("#fsText");
+  let i = -1;
+  if (L) for (let k = 0; k < L.length && L[k][0] <= t + 0.05; k++) i = k;
+  const key = L ? file + "|" + i : "";
+  if (key === fsCueKey) return; fsCueKey = key;
+  fsp.classList.toggle("has-text", !!L); box.hidden = !L; if (!L) return;
+  const c = L[Math.max(i, 0)][1];
+  box.classList.toggle("soon", i < 0);
+  $("#fsTextLbl").textContent = i < 0 ? "Coming up" : "Teacher is explaining";
+  box.querySelector(".wa").textContent = c.wa || plain(c.ar);
+  box.querySelector(".hk").innerHTML = c.wa ? fmt(c.ar) : "";
+  box.querySelector(".tr").innerHTML = fmt(c.ten);
+  box.querySelector(".mn").textContent = c.en;
 }
 /* previous / next voice note and day; a new day is announced ("Day 15. Topic") before its first note plays */
 const audioDays = () => DAYS.filter(d => d.audios.length);

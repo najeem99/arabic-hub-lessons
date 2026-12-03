@@ -31,6 +31,7 @@ def dur(f):
 
 
 WA = json.load(open(os.path.join(DATA, "whatsapp.json"), encoding="utf-8")) if os.path.exists(os.path.join(DATA, "whatsapp.json")) else {}
+CUES = json.load(open(os.path.join(DATA, "cues.json"), encoding="utf-8")) if os.path.exists(os.path.join(DATA, "cues.json")) else {}
 CLIPS = json.load(open(os.path.join(DATA, "clips.json"), encoding="utf-8")) if os.path.exists(os.path.join(DATA, "clips.json")) else {}
 # Scene pictures (characters acting out a phrase): {day: {"block.sec.item": "dNN-b-s-i.webp"}}, files in docs/pics/
 PICS = json.load(open(os.path.join(DATA, "pics.json"), encoding="utf-8")) if os.path.exists(os.path.join(DATA, "pics.json")) else {}
@@ -48,11 +49,12 @@ def prepare(path):
     W = WA.get(str(d["day"]), {})
     P = PICS.get(str(d["day"]), {})
     total_audio = sum(len(b.get("intro", [])) + len(b.get("audio", [])) for b in d["blocks"])
-    n, sections, used = 0, [], []
+    n, sections, used, bykey = 0, [], [], {}
     for bi, b in enumerate(d["blocks"]):
         secs = [dict(s, items=[dict(it) for it in s["items"]]) for s in b["sections"]]
         for si, s in enumerate(secs):  # teacher's own pronunciation, cut from his voice note
             for ii, it in enumerate(s["items"]):
+                bykey[f"{bi}.{si}.{ii}"] = it
                 wa = W.get(f"{bi}.{si}.{ii}")
                 if wa:  # the teacher's original WhatsApp text, as typed
                     it["wa"] = wa
@@ -110,6 +112,18 @@ def prepare(path):
     if page.get("icon") not in ICONS:
         page["icon"] = "book"
     page["sections"] = sections
+    # full-screen player text: which phrase the teacher is on at each second of a note (data/cues.json)
+    cues = {}
+    for f, L in CUES.get(str(d["day"]), {}).get("cues", {}).items():
+        for t, k in L:
+            it = bykey.get(k)
+            assert it, f"Day {d['day']}: cue {k} in {f} is not a phrase"
+            c = {"ar": it["ar"], "ten": it.get("ten", ""), "en": it["en"]}
+            if it.get("wa"):
+                c["wa"] = it["wa"]["ar"]
+            cues.setdefault(f, []).append([t, c])
+    if cues:
+        page["cues"] = cues
     return page, used
 
 

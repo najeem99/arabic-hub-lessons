@@ -36,6 +36,7 @@ One page (`docs/index.html`) built from `src/app.html` + the JSON in `data/`. Ph
 | **Audio only** | Toggle (like the theme toggle) hiding lesson text, keeping voice notes; plays notes back to back with a chime. | `alh-audio-only` |
 | **Mini player** | Bottom bar shown **whenever a note is playing or paused part-way**. Its round button **only toggles play/pause**; tapping the title area (with ^ chevron) opens the full-screen player. | Don't change this split again. |
 | **Full-screen player** | Built for **driving**: big controls, play/pause, ±5 s skip, previous/next note, previous/next day, speed, Repeat (➡️ off, 🔂 audio, 📅 day; `alh-repeat`), shows and speaks "Day N · Audio x of y" and the day + topic when a new day starts. | Keep controls large and simple. |
+| **Lesson text in the big player** | Full-screen player only: a white card in the centre shows the phrase the teacher is talking about **right now**: the WhatsApp text as he typed it (big), the harakat form, transliteration and English. It changes as the note plays ("Coming up" + first phrase, dimmed, before he starts). The day disc hides while the card shows. Days without cues show the old disc. | Najeem asked for it (2026-12-03), so they can glance at the spelling while listening. Timings: `data/cues.json`, checked **day by day** (section 4 step 4b). |
 | **Volume boost** | WhatsApp notes are quiet (~-30 dB), so notes and teacher clips play through Web Audio: gain **Normal / 2× / 3× / 4×** (default 3×, `alh-boost`) → compressor/limiter so it never clips. Set in the full-screen player (🔊 Volume row) or the side-menu chip "🔊 Boost". The spoken "Day N · topic" announcement is softer (`ANN_VOL` = 0.45). | A note is only routed through Web Audio once Boost is above Normal. If audio stops when the phone locks, Normal is the fallback. |
 | **Screen stays on** | Wake Lock while audio plays (muted looping video fallback for iPhone), released 12 s after stopping. | |
 | **Headphone / car buttons** | Media Session: next/prev track changes note (crosses days), play/pause, ±5 s seek, lock-screen title. | |
@@ -109,6 +110,7 @@ scripts/match.py            # updates data/clips.json and data splits
    - **Hugging Face blocked?** (it often is from the cloud container). Get the same CTranslate2 Whisper *small* int8 model from npm, which is reachable: download the 4 tarballs `@skillninja/shortmovie-telop-model-p0`…`p3` (`curl` the `dist.tarball` URLs from registry.npmjs.org; don't `npm install`), untar into a scratch folder, `cat model.bin.part0..3 > small/model.bin`, copy the json files from p0, check `sha256sum` against `model.sha256`, then run `WHISPER_MODEL=/path/to/small python3 scripts/transcribe.py`. Worked 2026-11-19.
    - Whisper sometimes hears the teacher's Arabic as English. For phrases `match.py` misses, re-transcribe just that stretch (ffmpeg `-ss/-to`, `initial_prompt` = the phrase, `vad_filter=False`), trust only words with normal durations (a "word" lasting several seconds is the prompt echoing back), check speech with `silencedetect`, and put the hand-checked clip in `data/clips_manual.json` (`{day: {"block.sec.item": {f,s,e,r,w}}}`); `match.py` copies it over its own result. If unsure, leave it out: no clip is better than a wrong one.
    - Note: re-running `match.py` from scratch changes a few old clips on Days 4, 7, 10 (the committed clips.json was made by an earlier version). On 2026-11-19 those old entries were kept as they were; only `"w"` was added where the phrase clip was unchanged.
+4b. **Player text cues** (big-player "Teacher is explaining" card): `python3 scripts/cues.py N` lists the proposed cue for each phrase (from its clip; exact clips start 1 s early) with the transcript heard there, and drops phrases with no clip or out-of-order clips. Check each one, especially "≈" ones and stretches Whisper skipped: re-transcribe the stretch (ffmpeg `-ss/-to` to 16 kHz f32le → numpy, `initial_prompt` = the phrases, `vad_filter=False`; faster-whisper's own decoder fails with the installed `av`) and put corrections in `data/cues.json` under the day's `"fix": {note: [[t, "b.s.i"], …]}` (`null` key removes a cue at t). Then `python3 scripts/cues.py N --write` (keeps the fixes). A cue shows from t until the next one.
 5. **WhatsApp text**: `python3 scripts/whatsapp_source.py "path/to/WhatsApp Chat with ….txt"` → `data/whatsapp.json`. **Careful:** it rewrites the whole file and empties days that are not in this export, so back the file up first and merge in only the new day (`indent=0`). Days 15–19 carry their WhatsApp text inline as `"wa"` on each item.
 5b. **Verbs & nouns**: add the day's new verbs and nouns to `data/vocab.json` (section 5); existing words pick up the new day automatically.
 6. **Build, check, push**: `python3 scripts/build.py` (prints phrases / voice notes per day and warns on missing audio, materials or transliteration), commit `data/ docs/` (and README/CLAUDE.md if counts or features changed: README says "Days 3–N are included"), push to `main`, check the Pages run.
@@ -139,6 +141,7 @@ data/transcripts/        whisper word timestamps per note (transcribe.py)
 data/pics.json           scene pictures per phrase {day: {"b.s.i": "dNN-b-s-i.webp"}} (add_pics.py)
 data/pic_prompts.json    Gemini prompts per dialogue phrase + 2x2 sheets (pic_prompts.py)
 docs/pics/               scene pictures, 480 px WebP
+data/cues.json           big-player text timings {day: {cues: {note: [[t, "b.s.i"]]}, fix?}} (scripts/cues.py + hand fixes)
 data/whatsapp.json       original WhatsApp text per card (whatsapp_source.py)
 data/materials.json      course PDFs list
 data/videos.json         training videos list
@@ -156,6 +159,7 @@ scripts/transcribe.py    faster-whisper transcription with word timestamps
 scripts/match.py         finds each phrase inside the notes -> data/clips.json
 scripts/pic_prompts.py   writes the Gemini prompts -> data/pic_prompts.json
 scripts/add_pics.py      Gemini image(s) -> docs/pics/*.webp + data/pics.json
+scripts/cues.py          proposes/saves the big-player text cues for one day -> data/cues.json
 scripts/whatsapp_source.py  links cards to the WhatsApp export -> data/whatsapp.json
 ```
 
@@ -184,6 +188,7 @@ Only when Najeem asks. `python3 scripts/build.py` writes `dist/artifact.html`; p
 
 ## 9. History of Najeem's requests (newest first)
 
+- 2026-12-03: big player shows the WhatsApp text (+ harakat, transliteration, meaning) of the phrase the teacher is explaining, synced to the note. Najeem asked for it to be done day by day; cues are checked and pushed one day at a time (days done = the days in `data/cues.json`).
 - 2026-12-01: Days 26 (Questions 3 · How many? / How far? · كَمْ, 17 phrases, 2 notes) and 27 (Questions 3 · Where? / How? · وِينْ / كَيْفْ, 21 phrases, 2 notes), with teacher clips + word clips (37 of 38; 10 hand-checked) and 16 new words on Verbs & nouns. Day 26's second note (WA0028) was sent after the activity, so it sits in the same block. The export's two PDFs were already in Materials.
 - 2026-12-01: 🔤 Verbs & nouns page (`#words`): only the verbs (83) and nouns (245) from Days 3–25, Gulf form first, Tamil meaning, memory tricks, days, example phrase and teacher word clip; searchable.
 - 2026-12-01: Activity tracker page (`#tracker`): tick, for each lesson day, listened / learned / said out loud / activity / quiz / revised; dates kept in the browser.
