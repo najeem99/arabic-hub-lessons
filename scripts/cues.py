@@ -74,9 +74,11 @@ def main():
         moved = {k for L in fix.values() for _, k in L if k}
         for f in new:  # a fixed phrase leaves wherever the clips put it
             new[f] = [c for c in new[f] if c[1] not in moved]
-        for f, L in fix.items():  # hand fixes win: [t, key] (key null = remove the cue at t)
+        for f, L in fix.items():  # hand fixes win: [t, key] (key null = remove the cue at t; t null = drop the phrase)
             new.setdefault(f, [])
             for t, k in L:
+                if t is None:  # [null, key]: the teacher doesn't really go through this phrase
+                    continue
                 new[f] = [c for c in new[f] if abs(c[0] - t) > 0.01] + ([[t, k]] if k else [])
             new[f].sort()
         new = {f: L for f, L in new.items() if L}
