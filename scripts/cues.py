@@ -70,11 +70,16 @@ def main():
         cues = load("cues.json")
         old = cues.get(str(day), {})
         new = {f: [[t, k] for t, k, _ in L] for f, L in per.items()}
-        for f, L in old.get("fix", {}).items():  # hand fixes win: [t, key] (key null = remove that cue)
+        fix = old.get("fix", {})
+        moved = {k for L in fix.values() for _, k in L if k}
+        for f in new:  # a fixed phrase leaves wherever the clips put it
+            new[f] = [c for c in new[f] if c[1] not in moved]
+        for f, L in fix.items():  # hand fixes win: [t, key] (key null = remove the cue at t)
             new.setdefault(f, [])
             for t, k in L:
-                new[f] = [c for c in new[f] if c[1] != k and abs(c[0] - t) > 0.01] + ([[t, k]] if k else [])
+                new[f] = [c for c in new[f] if abs(c[0] - t) > 0.01] + ([[t, k]] if k else [])
             new[f].sort()
+        new = {f: L for f, L in new.items() if L}
         cues[str(day)] = {"cues": new, **({"fix": old["fix"]} if old.get("fix") else {})}
         json.dump(dict(sorted(cues.items(), key=lambda x: int(x[0]))), open(os.path.join(DATA, "cues.json"), "w", encoding="utf-8"),
                   ensure_ascii=False, indent=1)
