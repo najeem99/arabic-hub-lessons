@@ -19,7 +19,7 @@ Every lesson day becomes a tab with:
 - **Activity tracker** (`#tracker`): for each lesson day, tick what you did (🎧 listened, 📖 learned, 🗣️ said out loud, 🔖 activity, 🎯 quiz, 🔁 revised). The date of each tick is kept; filter All / Still to do / Done. Saved in the browser (`alh-track`).
 - star ☆ "I know this", listened ✓ progress, light / dark theme, phone side menu
 
-Days 3–27 are included (Day 2 had no text; Day 11 was a revision class; Day 21 has not been shared yet).
+Days 3–28 are included (Day 2 had no text; Day 11 was a revision class; Day 21 has not been shared yet).
 
 The end of the side menu shows **Last updated · <date, time> (UAE time)**: the moment `scripts/build.py` ran, in Asia/Dubai time. If the live page shows the new stamp, the deploy went through.
 
