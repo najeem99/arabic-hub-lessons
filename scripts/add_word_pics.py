@@ -6,7 +6,7 @@
 ARABIC is the word's headword exactly as in data/vocab.json ("ar"). IMAGE is one panel (a 2x2 Gemini sheet cut
 into its 4 panels first, e.g. by the browser helper described in CLAUDE.md section 5). Then run build.py.
 """
-import json, os, re, sys
+import json, os, re, sys, unicodedata
 from PIL import Image, ImageChops
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -37,7 +37,7 @@ def main(a):
         if ar not in V:
             sys.exit(f"not a headword in vocab.json: {ar}")
         e = V[ar]
-        slug = f"{e['k']}-" + re.sub(r"[^a-z0-9]+", "-", e["ten"].lower()).strip("-")
+        slug = f"{e['k']}-" + re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", e["ten"].lower()).encode("ascii", "ignore").decode()).strip("-")
         if any(f == slug + ".webp" and k != ar for k, f in db.items()):
             slug += "-2"
         im = square(trim(Image.open(path).convert("RGB"))).resize((SIZE, SIZE), Image.LANCZOS)
