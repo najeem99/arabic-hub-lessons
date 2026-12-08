@@ -616,6 +616,9 @@ body.audio-only #day:not(.quizview) .pdf-link{display:none}
 .wcard .w-ex{all:unset;cursor:pointer;font-size:12.5px;color:var(--muted);display:block;line-height:1.5}
 .wcard .w-ex:hover{color:var(--fg)}
 .wcard .say.wsay{flex:0 0 auto}
+.wcard .w-pic{all:unset;display:block;align-self:center;width:100%;max-width:240px;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--surface-2);cursor:pointer;margin-bottom:2px}
+.wcard .w-pic img{width:100%;height:100%;object-fit:cover;display:block}
+body.no-pics .wcard .w-pic{display:none}
 body.word-test .wcard .wv-ar{filter:blur(8px);cursor:pointer;user-select:none;transition:filter .15s}
 body.word-test .wcard.show .wv-ar{filter:none}
 .w-empty{color:var(--muted);text-align:center;padding:20px}
@@ -1629,7 +1632,7 @@ document.addEventListener("click", e => {
 });
 
 /* ---------- Verbs & nouns: every verb and noun in the lessons (data/vocab.json; build.py adds days, first phrase, word clip) ---------- */
-const WK = {v: {title: "Verbs", ar: "أَفْعَالْ", ta: "வினைச்சொற்கள்"}, n: {title: "Nouns", ar: "أَسْمَاءْ", ta: "பெயர்ச்சொற்கள்"}};
+const WK = {v: {title: "Verbs", ar: "أَفْعَالْ", ta: "வினைச்சொற்கள்"}, n: {title: "Nouns", ar: "أَسْمَاءْ", ta: "பெயர்ச்சொற்கள்"}, a: {title: "Describing words", ar: "صِفَاتْ", ta: "பெயரடைகள்"}};
 const WHUES = ["var(--coral)", "var(--teal)", "var(--indigo)", "var(--sand)", "var(--green)"];
 let wKind = "v", wSort = "topic", wQ = "";
 try { wKind = localStorage.getItem("alh-wkind") || "v"; wSort = localStorage.getItem("alh-wsort") || "topic"; } catch {}
@@ -1639,6 +1642,7 @@ const wHay = () => VOCAB.forEach(e => { if (!e.hay) e.hay = sNorm([e.ar, e.ten, 
 function wCard(e){
   const days = e.d || [];
   return `<article class="wcard" style="--dc:${wHue(e)}">
+    ${e.pic ? `<button class="w-pic" type="button" aria-label="Picture: ${esc(e.en)}${e.clip ? ", tap to hear the teacher" : ""}"><img src="pics/words/${esc(e.pic)}" alt="${esc(e.en)}" loading="lazy" decoding="async" width="400" height="400"></button>` : ""}
     <div class="w-top"><span class="wv-ar" lang="ar">${esc(e.ar)}</span>${e.clip ? `<button class="say wsay" type="button" data-f="${esc(e.clip[0])}" data-s="${e.clip[1]}" data-e="${e.clip[2]}" aria-label="Hear the teacher say ${esc(e.ten)}" title="The teacher saying this word"><span class="dot">${icon("play")}</span></button>` : ""}</div>
     <div class="w-snd"><b>${esc(e.ten)}</b>${e.tta ? `<span class="ta" lang="ta">${esc(e.tta)}</span>` : ""}</div>
     <div class="wv-en">${esc(e.en)}</div>${e.tm ? `<div class="w-tm" lang="ta">${esc(e.tm)}</div>` : ""}
@@ -1653,7 +1657,7 @@ function wCard(e){
 function wListHtml(){
   wHay(); const q = sNorm(wQ), terms = q ? q.split(" ") : [];
   const list = VOCAB.filter(e => e.k === wKind && terms.every(t => e.hay.includes(t)));
-  if (!list.length) return `<p class="w-empty">No ${WK[wKind].title.toLowerCase()} match “${esc(wQ)}”.${wKind === "v" ? " Try Nouns." : " Try Verbs."}</p>`;
+  if (!list.length) return `<p class="w-empty">No ${WK[wKind].title.toLowerCase()} match “${esc(wQ)}”. Try ${Object.keys(WK).filter(k => k !== wKind).map(k => WK[k].title).join(" or ")}.</p>`;
   let groups;
   if (wSort === "day") {
     const first = e => e.ex ? e.ex.day : 0;
@@ -1667,17 +1671,17 @@ function openWords(scroll){
   stopAll(); mode = "words"; renderTabs(cur ? cur.day : null);
   const root = $("#day"); root.classList.remove("matview", "sheetview", "trackview"); root.classList.add("quizview", "wordview"); root.style.setProperty("--dc", "var(--indigo)");
   if (location.hash !== "#words") history.replaceState(null, "", "#words");
-  const nv = VOCAB.filter(e => e.k === "v").length, nn = VOCAB.length - nv;
+  const cnt = k => VOCAB.filter(e => e.k === k).length;
   root.innerHTML = `
     <div class="qhero"><span class="eyebrow" style="color:var(--indigo);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700">Verbs & nouns · <span lang="ar" style="font-family:var(--f-ar)">أَفْعَالْ وَأَسْمَاءْ</span></span>
-      <h2>🔤 Verbs & nouns</h2><p>Every verb and noun from your lessons, Gulf word first (the lesson's formal word under it). Tap ▶ to hear the teacher say it, a Day to open that lesson, or the example to jump to the phrase.</p>
+      <h2>🔤 Verbs & nouns</h2><p>Every verb, noun and describing word from your lessons, Gulf word first (the lesson's formal word under it), with a picture made in Gemini. Tap ▶ or the picture to hear the teacher say it, a Day to open that lesson, or the example to jump to the phrase.</p>
       <span class="ta" lang="ta" style="font-family:var(--f-ta);color:var(--muted);font-size:13px">பாடங்களில் வந்த எல்லா வினைச்சொற்களும் பெயர்ச்சொற்களும்</span></div>
-    <div class="w-kind" role="group" aria-label="Verbs or nouns">${["v", "n"].map(k => `<button class="chip" type="button" data-wkind="${k}" aria-pressed="${wKind === k}" style="--dc:var(--indigo)">${WK[k].title} <small>${k === "v" ? nv : nn}</small> <span lang="ar" style="font-family:var(--f-ar)">${WK[k].ar}</span></button>`).join("")}</div>
+    <div class="w-kind" role="group" aria-label="Verbs, nouns or describing words">${Object.keys(WK).map(k => `<button class="chip" type="button" data-wkind="${k}" aria-pressed="${wKind === k}" style="--dc:var(--indigo)">${WK[k].title} <small>${cnt(k)}</small> <span lang="ar" style="font-family:var(--f-ar)">${WK[k].ar}</span></button>`).join("")}</div>
     <label class="w-search"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="wInput" type="search" autocomplete="off" spellcheck="false" placeholder="Search Arabic, sound, English or Tamil" aria-label="Search verbs and nouns" value="${esc(wQ)}"></label>
     <div class="w-tools"><small>Order:</small>${[["topic", "By topic"], ["day", "Newest day first"]].map(([k, l]) => `<button class="chip" type="button" data-wsort="${k}" aria-pressed="${wSort === k}" style="--dc:var(--indigo)">${l}</button>`).join("")}
       <button class="tbtn" id="wTest" type="button" aria-pressed="${document.body.classList.contains("word-test")}">🙈 Hide Arabic · test me</button></div>
     <div id="wList">${wListHtml()}</div>
-    <p class="mat-note">Only words from your lessons. Pronouns, numbers, colours and describing words are left out (numbers are in <a href="#onthego">On the go</a>, pronouns in <a href="#sheets">Cheat sheets</a>).</p>`;
+    <p class="mat-note">Only words from your lessons. Pronouns, numbers and colours are left out (numbers are in <a href="#onthego">On the go</a>, pronouns in <a href="#sheets">Cheat sheets</a>).</p>`;
   renderDrawer();
   if (scroll) window.scrollTo({top: $(".daybar").offsetTop, behavior: reduce ? "auto" : "smooth"});
 }
@@ -1702,6 +1706,7 @@ document.addEventListener("click", e => {
   const dy = t.closest(".w-day"); if (dy) { go(+dy.dataset.go, true); return; }
   if (t.closest("#wTest")) { const on = document.body.classList.toggle("word-test"); t.closest("#wTest").setAttribute("aria-pressed", on);
     document.querySelectorAll(".wcard.show").forEach(c => c.classList.remove("show")); if (on) toast("Say it out loud, then tap to check"); return; }
+  const wp = t.closest(".wcard .w-pic"); if (wp) { wp.closest(".wcard").querySelector(".wsay")?.click(); return; }
   const wa = t.closest(".wcard .wv-ar"); if (wa && document.body.classList.contains("word-test")) wa.closest(".wcard").classList.toggle("show");
 });
 
@@ -1958,7 +1963,7 @@ function renderDrawer(){
     `<p class="dr-more">Tracker · Quiz · Words · Materials · Sheets</p>` +
     `<button class="dr-link" type="button" data-tracker="1" aria-current="${trk}" style="--dc:var(--green)">${icon("calendar")}<span class="t"><b>Activity tracker</b><small>${DAYS.filter(tkFull).length}/${DAYS.length} days done</small></span></button>` +
     `<button class="dr-link" type="button" data-drq="1" aria-current="${quiz}" style="--dc:var(--coral)">${icon("target")}<span class="t"><b>Quiz</b><small>Pick one or more days</small></span></button>` +
-    (VOCAB.length ? `<button class="dr-link" type="button" data-words="1" aria-current="${wds}" style="--dc:var(--indigo)">${icon("book")}<span class="t"><b>Verbs & nouns</b><small>${VOCAB.filter(e => e.k === "v").length} verbs · ${VOCAB.filter(e => e.k === "n").length} nouns</small></span></button>` : "") +
+    (VOCAB.length ? `<button class="dr-link" type="button" data-words="1" aria-current="${wds}" style="--dc:var(--indigo)">${icon("book")}<span class="t"><b>Verbs & nouns</b><small>${VOCAB.filter(e => e.k === "v").length} verbs · ${VOCAB.filter(e => e.k === "n").length} nouns · ${VOCAB.filter(e => e.k === "a").length} describing</small></span></button>` : "") +
     (MATS.length ? `<button class="dr-link" type="button" data-drm="1" aria-current="${mats}" style="--dc:var(--teal)">${icon("file")}<span class="t"><b>Materials</b><small>${MATS.length} PDFs · ${VIDS.length} videos</small></span></button>` : "") +
     SHEET_SETS.map(k => `<div class="dr-fold${drFold.has(k) ? " open" : ""}"><div class="dr-frow"><button class="dr-link" type="button" data-sheets="${k}" aria-current="${shs && shSet === k}" style="--dc:${SETS[k].color}">${icon(SETS[k].icon)}<span class="t"><b>${SETS[k].title}</b><small>${SETS[k].sub} · ${setSheets(k).length} sheets</small></span></button>
       <button class="dr-chev" type="button" data-drfold="${k}" aria-expanded="${drFold.has(k)}" aria-label="Show the ${SETS[k].title} list">›</button></div>

@@ -171,8 +171,12 @@ def vocab(days):
                 notes = " " + vnorm(" | ".join([r[1] for r in it["w"] if isinstance(r[1], str)] + [s["note"] if isinstance(s.get("note"), str) else ""])) + " "  # "(lesson: …)" notes
                 cards.append((d["day"], c, it, text, rows, notes))
                 c += 1
+    wpics_path = os.path.join(DATA, "word_pics.json")  # Gemini picture per word (scripts/add_word_pics.py)
+    wpics = json.load(open(wpics_path, encoding="utf-8")) if os.path.exists(wpics_path) else {}
     bad = 0
     for e in V:
+        if e["ar"] in wpics:
+            e["pic"] = wpics[e["ar"]]
         keys = [e["ar"]] + [x["ar"] for x in e.get("forms", []) + e.get("more", [])] + e.get("m", [])
         own_keys = [k for k in dict.fromkeys(" " + vnorm(k) + " " for k in keys) if k.strip()]
         if e.get("lesson"):  # the formal lesson word: checked, but not used to place the word on days
@@ -198,7 +202,8 @@ def vocab(days):
             best = sorted(clips, key=lambda t: (not t[0], t[1]))[0]
             e["clip"] = list(best[2])
         e.pop("m", None)
-    print(f"Verbs & nouns: {sum(e['k'] == 'v' for e in V)} verbs, {sum(e['k'] == 'n' for e in V)} nouns"
+    print(f"Verbs & nouns: {sum(e['k'] == 'v' for e in V)} verbs, {sum(e['k'] == 'n' for e in V)} nouns, {sum(e['k'] == 'a' for e in V)} describing words"
+          f", {sum(1 for e in V if 'pic' in e)} with a picture"
           f", {sum(1 for e in V if 'clip' in e)} with the teacher's word clip" + (f", {bad} WARNINGS" if bad else ""))
     return V
 

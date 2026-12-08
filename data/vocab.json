@@ -4905,5 +4905,322 @@
   "tta": "",
   "en": "",
   "tm": ""
+ },
+ {
+  "k": "a",
+  "g": "Size & speed",
+  "ar": "كَبِيرْ",
+  "ten": "kabeer",
+  "tta": "கபீர்",
+  "en": "big",
+  "tm": "பெரியது"
+ },
+ {
+  "k": "a",
+  "g": "Size & speed",
+  "ar": "صْغَيِّرْ",
+  "ten": "sghayyir",
+  "tta": "ஸ்கய்யிர்",
+  "en": "small (Gulf)",
+  "tm": "சிறியது",
+  "lesson": {
+   "ar": "صَغِيرْ",
+   "ten": "sagheer"
+  }
+ },
+ {
+  "k": "a",
+  "g": "Size & speed",
+  "ar": "طَوِيلْ",
+  "ten": "taweel",
+  "tta": "தவீல்",
+  "en": "tall, long",
+  "tm": "உயரமான / நீளமான"
+ },
+ {
+  "k": "a",
+  "g": "Size & speed",
+  "ar": "قْصَيِّرْ",
+  "ten": "gsayyir",
+  "tta": "க்ஸய்யிர்",
+  "en": "short (Gulf, ق = g)",
+  "tm": "குட்டையான",
+  "lesson": {
+   "ar": "قَصِيرْ",
+   "ten": "qaseer"
+  }
+ },
+ {
+  "k": "a",
+  "g": "Size & speed",
+  "ar": "سَرِيعْ",
+  "ten": "saree'",
+  "tta": "ஸரீஃ",
+  "en": "fast",
+  "tm": "வேகமான"
+ },
+ {
+  "k": "a",
+  "g": "Size & speed",
+  "ar": "بَطِيءْ",
+  "ten": "batee'",
+  "tta": "பத்தீஃ",
+  "en": "slow",
+  "tm": "மெதுவான"
+ },
+ {
+  "k": "a",
+  "g": "Size & speed",
+  "ar": "ثَقِيلْ",
+  "ten": "thageel",
+  "tta": "சகீல்",
+  "en": "heavy (ق = g)",
+  "tm": "கனமான"
+ },
+ {
+  "k": "a",
+  "g": "Size & speed",
+  "ar": "خَفِيفْ",
+  "ten": "khafeef",
+  "tta": "ஹஃபீஃப்",
+  "en": "light (not heavy)",
+  "tm": "இலேசான"
+ },
+ {
+  "k": "a",
+  "g": "How many & price",
+  "ar": "كْثِيرْ",
+  "ten": "katheer",
+  "tta": "கஸீர்",
+  "en": "many, a lot",
+  "tm": "பல / அதிகம்"
+ },
+ {
+  "k": "a",
+  "g": "How many & price",
+  "ar": "قَلِيلْ",
+  "ten": "qaleel",
+  "tta": "கலீல்",
+  "en": "little, few",
+  "tm": "குறைவானது"
+ },
+ {
+  "k": "a",
+  "g": "How many & price",
+  "ar": "غَالِي",
+  "ten": "ghali",
+  "tta": "ஙாலீ",
+  "en": "expensive",
+  "tm": "விலை உயர்ந்தது"
+ },
+ {
+  "k": "a",
+  "g": "How many & price",
+  "ar": "رْخِيصْ",
+  "ten": "rkhees",
+  "tta": "ர்ஹீஸ்",
+  "en": "cheap",
+  "tm": "மலிவானது"
+ },
+ {
+  "k": "a",
+  "g": "How many & price",
+  "ar": "غَنِي",
+  "ten": "ghani",
+  "tta": "கனீ",
+  "en": "rich",
+  "tm": "வசதியான"
+ },
+ {
+  "k": "a",
+  "g": "How many & price",
+  "ar": "فَقِيرْ",
+  "ten": "fageer",
+  "tta": "ஃபகீர்",
+  "en": "poor (ق = g)",
+  "tm": "ஏழ்மையான",
+  "trick": "fageer: \"fakir\", the poor holy man."
+ },
+ {
+  "k": "a",
+  "g": "Things",
+  "ar": "حِلُو",
+  "ten": "hilu",
+  "tta": "ஹிலு",
+  "en": "nice, sweet, beautiful",
+  "tm": "அருமையானது / அழகானது"
+ },
+ {
+  "k": "a",
+  "g": "Things",
+  "ar": "يْدِيدْ",
+  "ten": "ydeed",
+  "tta": "யதீத்",
+  "en": "new (UAE, ج→ي)",
+  "tm": "புதிய",
+  "lesson": {
+   "ar": "جَدِيدْ",
+   "ten": "jadeed"
+  }
+ },
+ {
+  "k": "a",
+  "g": "Things",
+  "ar": "قَدِيمْ",
+  "ten": "gadeem",
+  "tta": "கதீம்",
+  "en": "old (for things, ق = g)",
+  "tm": "பழைய (பொருட்கள்)"
+ },
+ {
+  "k": "a",
+  "g": "Things",
+  "ar": "جَاهِزْ",
+  "ten": "jahiz",
+  "tta": "ஜாஹிஸ்",
+  "en": "ready",
+  "tm": "தயாரான",
+  "more": [
+   {
+    "ar": "جَاهْزَة",
+    "ten": "jahza (a woman)"
+   }
+  ]
+ },
+ {
+  "k": "a",
+  "g": "Things",
+  "ar": "مَفْتُوحْ",
+  "ten": "maftooh",
+  "tta": "மஃப்தூஹ்",
+  "en": "open",
+  "tm": "திறந்த"
+ },
+ {
+  "k": "a",
+  "g": "Things",
+  "ar": "مْسَكَّرْ",
+  "ten": "msakkar",
+  "tta": "மிஸக்கர்",
+  "en": "closed, shut (Gulf)",
+  "tm": "மூடிய"
+ },
+ {
+  "k": "a",
+  "g": "People",
+  "ar": "عْيُوزْ",
+  "ten": "'yooz",
+  "tta": "உயூஸ்",
+  "en": "old man (UAE, ج→ي)",
+  "tm": "வயோதிகர்",
+  "lesson": {
+   "ar": "عَجُوزْ",
+   "ten": "'ajooz"
+  }
+ },
+ {
+  "k": "a",
+  "g": "People",
+  "ar": "شِيبَة",
+  "ten": "sheeba",
+  "tta": "ஷீபா",
+  "en": "old woman (lit. grey-haired)",
+  "tm": "வயோதிகர் (பெண்)"
+ },
+ {
+  "k": "a",
+  "g": "People",
+  "ar": "طَيِّبْ",
+  "ten": "tayyib",
+  "tta": "தய்யிப்",
+  "en": "kind, good",
+  "tm": "கனிவான",
+  "more": [
+   {
+    "ar": "طَيْبَة",
+    "ten": "tayba (a woman)"
+   }
+  ]
+ },
+ {
+  "k": "a",
+  "g": "People",
+  "ar": "كَسْلَانْ",
+  "ten": "kaslan",
+  "tta": "கஸ்லான்",
+  "en": "lazy",
+  "tm": "சோம்பலான"
+ },
+ {
+  "k": "a",
+  "g": "People",
+  "ar": "بَخِيلْ",
+  "ten": "bakheel",
+  "tta": "பஹீல்",
+  "en": "stingy",
+  "tm": "கஞ்சமான"
+ },
+ {
+  "k": "a",
+  "g": "People",
+  "ar": "مِتْوَاضِعْ",
+  "ten": "mitwadhi'",
+  "tta": "மித்வாழிஃ",
+  "en": "humble",
+  "tm": "பணிவான"
+ },
+ {
+  "k": "a",
+  "g": "People",
+  "ar": "حَقَّاقْ",
+  "ten": "haqqaq",
+  "tta": "ஹக்காக்",
+  "en": "arrogant (as taught)",
+  "tm": "பிடிவாதமான"
+ },
+ {
+  "k": "a",
+  "g": "People",
+  "ar": "ذَكِي",
+  "ten": "dhaki",
+  "tta": "தகீ",
+  "en": "smart, intelligent",
+  "tm": "திறமையான"
+ },
+ {
+  "k": "a",
+  "g": "People",
+  "ar": "غَبِي",
+  "ten": "ghabi",
+  "tta": "கபீ",
+  "en": "stupid",
+  "tm": "முட்டாளான"
+ },
+ {
+  "k": "a",
+  "g": "People",
+  "ar": "شَاطِرْ",
+  "ten": "shatir",
+  "tta": "ஷாதிர்",
+  "en": "clever, skilled",
+  "tm": "புத்திசாலியான"
+ },
+ {
+  "k": "a",
+  "g": "Feelings",
+  "ar": "مَلَّانْ",
+  "ten": "mallan",
+  "tta": "மல்லான்",
+  "en": "bored (Gulf)",
+  "tm": "சலிப்பான"
+ },
+ {
+  "k": "a",
+  "g": "Feelings",
+  "ar": "مِتْحَمِّسْ",
+  "ten": "mithammis",
+  "tta": "மித்ஹம்மிஸ்",
+  "en": "excited, keen",
+  "tm": "ஆர்வமான"
  }
 ]
