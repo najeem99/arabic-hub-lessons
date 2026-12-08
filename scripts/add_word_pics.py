@@ -15,8 +15,10 @@ VOCAB = os.path.join(ROOT, "data", "vocab.json")
 SIZE = 400
 
 def trim(im):
-    """Cut away plain white or black borders (gutters of the 2x2 sheet, screen background)."""
-    for bg in ((255, 255, 255), (0, 0, 0)):
+    """Cut away plain black, white or frame-coloured borders (screen background, gutters and frames of the 2x2 sheet)."""
+    for bg in ((0, 0, 0), (255, 255, 255), "corner", "corner"):
+        if bg == "corner":
+            bg = im.getpixel((2, 2))
         diff = ImageChops.difference(im, Image.new("RGB", im.size, bg)).convert("L").point(lambda v: 255 if v > 28 else 0)
         box = diff.getbbox()
         if box:
