@@ -4,6 +4,186 @@
  "rule": "Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
  "phrases": [
   {
+   "key": "30.0.0.0",
+   "file": "d30-0-0-0.webp",
+   "day": 30,
+   "ar": "أَبْغَى شَايْ",
+   "ten": "Abgha shaay",
+   "en": "I want tea",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I want · أَبْغَى / أَبَا): the speaker says \"I want tea\" (Gulf Arabic: Abgha shaay). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "30.0.0.1",
+   "file": "d30-0-0-1.webp",
+   "day": 30,
+   "ar": "أَبَا قَهْوَة، مُمْكِنْ تْجَهِّزْ لِي؟",
+   "ten": "Aba gahwa, mumkin tjahhiz li?",
+   "en": "I want coffee. Can you prepare it for me?",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I want · أَبْغَى / أَبَا): the speaker says \"I want coffee. Can you prepare it for me?\" (Gulf Arabic: Aba gahwa, mumkin tjahhiz li?). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "30.0.0.2",
+   "file": "d30-0-0-2.webp",
+   "day": 30,
+   "ar": "أَبْغَى رَاتِبْ أَكْثَرْ",
+   "ten": "Abgha raatib akthar",
+   "en": "I want more salary / a raise",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I want · أَبْغَى / أَبَا): the speaker says \"I want more salary / a raise\" (Gulf Arabic: Abgha raatib akthar). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "30.0.0.3",
+   "file": "d30-0-0-3.webp",
+   "day": 30,
+   "ar": "أَبَا خُرْدَة",
+   "ten": "Aba kharda",
+   "en": "I want change (for money)",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I want · أَبْغَى / أَبَا): the speaker says \"I want change (for money)\" (Gulf Arabic: Aba kharda). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "30.0.0.4",
+   "file": "d30-0-0-4.webp",
+   "day": 30,
+   "ar": "أَبَا شُغُلْ فَوْرًا",
+   "ten": "Aba shughul fawran",
+   "en": "I want work immediately",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I want · أَبْغَى / أَبَا): the speaker says \"I want work immediately\" (Gulf Arabic: Aba shughul fawran). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "30.0.0.5",
+   "file": "d30-0-0-5.webp",
+   "day": 30,
+   "ar": "أَبَا أَزُورْ مَكْتَبْ مِحْوَرْ اللُّغَة الْعَرَبِيَّة",
+   "ten": "Aba azoor maktab mihwar al-lugha al-'arabiyya",
+   "en": "I want to visit the Arabic Language Hub office",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I want · أَبْغَى / أَبَا): the speaker says \"I want to visit the Arabic Language Hub office\" (Gulf Arabic: Aba azoor maktab mihwar al-lugha al-'arabiyya). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "30.0.0.6",
+   "file": "d30-0-0-6.webp",
+   "day": 30,
+   "ar": "أَبَا إِجَازَة يُومْ الْإِثْنَيْنْ، عِنْدِي زْوَاجْ",
+   "ten": "Aba ijaaza yoom al-ithnain, 'indi zwaaj",
+   "en": "I want leave on Monday, I have a wedding",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I want · أَبْغَى / أَبَا): the speaker says \"I want leave on Monday, I have a wedding\" (Gulf Arabic: Aba ijaaza yoom al-ithnain, 'indi zwaaj). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "30.0.0.7",
+   "file": "d30-0-0-7.webp",
+   "day": 30,
+   "ar": "أَبَا إِجَازَة لِشَهْرَيْنْ حَقّ الْعِرْسْ",
+   "ten": "Aba ijaaza li-shahrain hagg al-'irs",
+   "en": "I want two months' leave for the wedding",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I want · أَبْغَى / أَبَا): the speaker says \"I want two months' leave for the wedding\" (Gulf Arabic: Aba ijaaza li-shahrain hagg al-'irs). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "30.0.0.8",
+   "file": "d30-0-0-8.webp",
+   "day": 30,
+   "ar": "أَبَا أَقُولْ لَكْ اِقْتِرَاحِي",
+   "ten": "Aba agool lak iqtiraahi",
+   "en": "I want to tell you my suggestion",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I want · أَبْغَى / أَبَا): the speaker says \"I want to tell you my suggestion\" (Gulf Arabic: Aba agool lak iqtiraahi). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "30.0.0.9",
+   "file": "d30-0-0-9.webp",
+   "day": 30,
+   "ar": "أَبَا أَسِيرْ إِلَى الدَّوَامْ",
+   "ten": "Aba aseer ilad-dawaam",
+   "en": "I want to go to work",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I want · أَبْغَى / أَبَا): the speaker says \"I want to go to work\" (Gulf Arabic: Aba aseer ilad-dawaam). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "29.1.0.0",
+   "file": "d29-1-0-0.webp",
+   "day": 29,
+   "ar": "أَحِبّْ أَتَابِعْ الْأَفْلَامْ الْمُضْحِكَة",
+   "ten": "Ahibb atābi' al-aflām al-mudhika",
+   "en": "I like to watch funny movies",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Feelings): the speaker says \"I like to watch funny movies\" (Gulf Arabic: Ahibb atābi' al-aflām al-mudhika). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "29.1.0.1",
+   "file": "d29-1-0-1.webp",
+   "day": 29,
+   "ar": "أَحِسّْ بِالْاِشْمِئْزَازْ مِنَ الْأَوْسَاخْ",
+   "ten": "Ahiss bil-ishmi'zaaz minal-awsaakh",
+   "en": "I feel disgusted by the dirt",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Feelings): the speaker says \"I feel disgusted by the dirt\" (Gulf Arabic: Ahiss bil-ishmi'zaaz minal-awsaakh). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "29.1.0.2",
+   "file": "d29-1-0-2.webp",
+   "day": 29,
+   "ar": "نَتَايِجْ وَلَدِي كَانْ مُدْهِشْ",
+   "ten": "Natāyij waladi kān mud-hish",
+   "en": "My son's results were amazing",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Feelings): the speaker says \"My son's results were amazing\" (Gulf Arabic: Natāyij waladi kān mud-hish). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "29.1.0.3",
+   "file": "d29-1-0-3.webp",
+   "day": 29,
+   "ar": "أَخُوِي زَعْلَانْ",
+   "ten": "Akhooy za'laan",
+   "en": "My brother is upset",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Feelings): the speaker says \"My brother is upset\" (Gulf Arabic: Akhooy za'laan). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "29.1.0.4",
+   "file": "d29-1-0-4.webp",
+   "day": 29,
+   "ar": "أَتْوَتَّرْ يُومْ أَتْكَلَّمْ قِدَّامْ النَّاسْ",
+   "ten": "Atwattar yoom atkallam giddaam in-naas",
+   "en": "I get nervous when I speak in front of people",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Feelings): the speaker says \"I get nervous when I speak in front of people\" (Gulf Arabic: Atwattar yoom atkallam giddaam in-naas). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "29.1.0.5",
+   "file": "d29-1-0-5.webp",
+   "day": 29,
+   "ar": "أَنَا سَعِيدْ بِنَجَاحِي",
+   "ten": "Ana sa'eed bi-najaahi",
+   "en": "I am happy with my success",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Feelings): the speaker says \"I am happy with my success\" (Gulf Arabic: Ana sa'eed bi-najaahi). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "29.1.0.6",
+   "file": "d29-1-0-6.webp",
+   "day": 29,
+   "ar": "سَالِمْ غَضِبْ عَلَى حَامِدْ",
+   "ten": "Saalim ghadib 'ala Haamid",
+   "en": "Salem was angry at Hamed",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Feelings): the speaker says \"Salem was angry at Hamed\" (Gulf Arabic: Saalim ghadib 'ala Haamid). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "29.1.0.7",
+   "file": "d29-1-0-7.webp",
+   "day": 29,
+   "ar": "الطِّفْلْ يِخَافْ مِنَ الظَّلَامْ",
+   "ten": "Attifl yikhaaf minad-dhalaam",
+   "en": "The child is afraid of the dark",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Feelings): the speaker says \"The child is afraid of the dark\" (Gulf Arabic: Attifl yikhaaf minad-dhalaam). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
    "key": "28.1.0.0",
    "file": "d28-1-0-0.webp",
    "day": 28,
@@ -5195,6 +5375,49 @@
   }
  ],
  "sheets": [
+  {
+   "keys": [
+    "30.0.0.0",
+    "30.0.0.1",
+    "30.0.0.2",
+    "30.0.0.3"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"I want tea\" (Gulf Arabic: Abgha shaay). PANEL 2: the speaker says \"I want coffee. Can you prepare it for me?\" (Gulf Arabic: Aba gahwa, mumkin tjahhiz li?). PANEL 3: the speaker says \"I want more salary / a raise\" (Gulf Arabic: Abgha raatib akthar). PANEL 4: the speaker says \"I want change (for money)\" (Gulf Arabic: Aba kharda). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "30.0.0.4",
+    "30.0.0.5",
+    "30.0.0.6",
+    "30.0.0.7"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"I want work immediately\" (Gulf Arabic: Aba shughul fawran). PANEL 2: the speaker says \"I want to visit the Arabic Language Hub office\" (Gulf Arabic: Aba azoor maktab mihwar al-lugha al-'arabiyya). PANEL 3: the speaker says \"I want leave on Monday, I have a wedding\" (Gulf Arabic: Aba ijaaza yoom al-ithnain, 'indi zwaaj). PANEL 4: the speaker says \"I want two months' leave for the wedding\" (Gulf Arabic: Aba ijaaza li-shahrain hagg al-'irs). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "30.0.0.8",
+    "30.0.0.9"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 2 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"I want to tell you my suggestion\" (Gulf Arabic: Aba agool lak iqtiraahi). PANEL 2: the speaker says \"I want to go to work\" (Gulf Arabic: Aba aseer ilad-dawaam). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "29.1.0.0",
+    "29.1.0.1",
+    "29.1.0.2",
+    "29.1.0.3"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"I like to watch funny movies\" (Gulf Arabic: Ahibb atābi' al-aflām al-mudhika). PANEL 2: the speaker says \"I feel disgusted by the dirt\" (Gulf Arabic: Ahiss bil-ishmi'zaaz minal-awsaakh). PANEL 3: the speaker says \"My son's results were amazing\" (Gulf Arabic: Natāyij waladi kān mud-hish). PANEL 4: the speaker says \"My brother is upset\" (Gulf Arabic: Akhooy za'laan). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "29.1.0.4",
+    "29.1.0.5",
+    "29.1.0.6",
+    "29.1.0.7"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"I get nervous when I speak in front of people\" (Gulf Arabic: Atwattar yoom atkallam giddaam in-naas). PANEL 2: the speaker says \"I am happy with my success\" (Gulf Arabic: Ana sa'eed bi-najaahi). PANEL 3: the speaker says \"Salem was angry at Hamed\" (Gulf Arabic: Saalim ghadib 'ala Haamid). PANEL 4: the speaker says \"The child is afraid of the dark\" (Gulf Arabic: Attifl yikhaaf minad-dhalaam). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
   {
    "keys": [
     "28.1.0.0",

@@ -1,0 +1,389 @@
+{
+ "day": 30,
+ "icon": "hand",
+ "title": "I want · أَبْغَى / أَبَا",
+ "arTitle": "أَبْغَى · أَبَا",
+ "ta": "எனக்கு வேண்டும் & எனக்கு வேண்டாம்",
+ "keys": [
+  "أَبْغَى",
+  "أَبَا",
+  "إِجَازَة",
+  "الدَّوَامْ"
+ ],
+ "blocks": [
+  {
+   "audio": [
+    "AUD-20261207-WA0017.mp3"
+   ],
+   "sections": [
+    {
+     "title": "1. I want",
+     "ar": "أَبْغَى / أَبَا",
+     "ta": "எனக்கு வேண்டும்",
+     "note": "أَبْغَى (abgha) and أَبَا (aba) both mean 'I want' in the Gulf. The lesson gave no 'I don't want' lines yet.",
+     "items": [
+      {
+       "ar": "أَبْغَى شَايْ",
+       "ten": "Abgha shaay",
+       "tta": "அப்கா ஷாய்",
+       "en": "I want tea",
+       "tm": "எனக்கு டீ வேண்டும்",
+       "w": [
+        [
+         "أَبْغَى",
+         "I want (Gulf)"
+        ],
+        [
+         "شَايْ",
+         "tea"
+        ]
+       ],
+       "wa": {
+        "ar": "أبغى شاي",
+        "lines": [
+         "(அப்கா ஷாய்)",
+         "(Abga shai)",
+         "I want tea.",
+         "எனக்கு டீ வேண்டும்."
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "أَبَا قَهْوَة، مُمْكِنْ تْجَهِّزْ لِي؟",
+       "ten": "Aba gahwa, mumkin tjahhiz li?",
+       "tta": "அபா கஹ்வா, மும்கின் தஜஹ்ஹிஸ் லீ?",
+       "en": "I want coffee. Can you prepare it for me?",
+       "tm": "எனக்கு காஃபி வேண்டும். எனக்கு அதை செய்துதர முடியுமா?",
+       "w": [
+        [
+         "أَبَا",
+         "I want (Gulf, same as أَبْغَى)"
+        ],
+        [
+         "قَهْوَة",
+         "coffee (ق = g)"
+        ],
+        [
+         "مُمْكِنْ",
+         "possible, can you"
+        ],
+        [
+         "تْجَهِّزْ",
+         "you prepare (to a man)"
+        ],
+        [
+         "لِي",
+         "for me"
+        ]
+       ],
+       "wa": {
+        "ar": "أبا قهوة، ممكن تجهز لي؟",
+        "lines": [
+         "(அபா கஹ்வா மும்கின் தஜஹ்ஹஜ் லீ)",
+         "(Aba gahwa mumkin tajahhaz li)",
+         "I want coffee. Can you prepare for me?",
+         "எனக்கு காஃபி வேண்டும். எனக்கு அதை செய்துதர முடியுமா?"
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "أَبْغَى رَاتِبْ [r:أَكْثَرْ|زِيَادَة]",
+       "ten": "Abgha raatib [r:akthar|ziyaada]",
+       "tta": "அப்கா ராதிப் [r:அக்சர்|ஜியாதா]",
+       "en": "I want more salary / a raise",
+       "tm": "எனக்கு அதிக / உயர்வான சம்பளம் வேண்டும்",
+       "w": [
+        [
+         "أَبْغَى",
+         "I want"
+        ],
+        [
+         "رَاتِبْ",
+         "salary"
+        ],
+        [
+         "[r:أَكْثَرْ]",
+         "more"
+        ],
+        [
+         "[r:زِيَادَة]",
+         "an increase, a raise"
+        ]
+       ],
+       "wa": {
+        "ar": "أبغى راتب اكثر / زياده",
+        "lines": [
+         "(அப்கா ராதிப் அக்சர் / ஜியாதா)",
+         "(Abga ratib akthar/ ziyada)",
+         "I want more salary / increase .",
+         "எனக்கு அதிக / உயர்வான சம்பளம் வேண்டும்"
+        ]
+       }
+      },
+      {
+       "ar": "أَبَا [r:خُرْدَة|صَرْفْ]",
+       "ten": "Aba [r:kharda|sarf]",
+       "tta": "அபா [r:ஹர்தா|ஸர்ஃப்]",
+       "en": "I want change (for money)",
+       "tm": "நான் பண மாற்றம் செய்ய வேண்டும்",
+       "w": [
+        [
+         "أَبَا",
+         "I want"
+        ],
+        [
+         "[r:خُرْدَة]",
+         "small change, coins (Gulf)"
+        ],
+        [
+         "[r:صَرْفْ]",
+         "change (money)"
+        ]
+       ],
+       "wa": {
+        "ar": "أبا خرده /صرف",
+        "lines": [
+         "(அபா ஹர்தா / ஸர்ஃப்)",
+         "(Aba kharda/ Sarf)",
+         "I want to get money change .",
+         "நான் பண மாற்றம் செய்ய வேண்டும்."
+        ]
+       }
+      },
+      {
+       "ar": "أَبَا شُغُلْ [r:فَوْرًا|عَلَى طُولْ]",
+       "ten": "Aba shughul [r:fawran|'ala tool]",
+       "tta": "அபா ஷுகுல் [r:ஃபௌரன்|அலா தூல்]",
+       "en": "I want work immediately",
+       "tm": "எனக்கு உடனடியாக வேலைசெய்ய வேண்டும்",
+       "w": [
+        [
+         "أَبَا",
+         "I want"
+        ],
+        [
+         "شُغُلْ",
+         "work, a job (Gulf)"
+        ],
+        [
+         "[r:فَوْرًا]",
+         "immediately"
+        ],
+        [
+         "[r:عَلَى طُولْ]",
+         "straight away (Gulf)"
+        ]
+       ],
+       "wa": {
+        "ar": "أبا شغل فورا/على طول",
+        "lines": [
+         "(அபா ஷுக்ல் ஃபௌரன்/ அலா தூல்)",
+         "(Aba shughl fawran/ ala tool)",
+         "I want to work immediately",
+         "எனக்கு உடனடியாக வேலைசெய்ய வேண்டும்."
+        ]
+       }
+      },
+      {
+       "ar": "أَبَا أَزُورْ مَكْتَبْ مِحْوَرْ اللُّغَة الْعَرَبِيَّة",
+       "ten": "Aba azoor maktab mihwar al-lugha al-'arabiyya",
+       "tta": "அபா அஸுர் மக்தப் மிஹ்வர் அல்லுகா அல்அரபிய்யா",
+       "en": "I want to visit the Arabic Language Hub office",
+       "tm": "நான் Arabic Language Hub அலுவலகத்திற்கு செல்ல வேண்டும்",
+       "w": [
+        [
+         "أَبَا",
+         "I want"
+        ],
+        [
+         "أَزُورْ",
+         "I visit"
+        ],
+        [
+         "مَكْتَبْ",
+         "office"
+        ],
+        [
+         "مِحْوَرْ",
+         "hub, centre"
+        ],
+        [
+         "اللُّغَة",
+         "the language"
+        ],
+        [
+         "الْعَرَبِيَّة",
+         "the Arabic"
+        ]
+       ],
+       "wa": {
+        "ar": "أبا أزور مكتب محور اللغة العربية",
+        "lines": [
+         "(அபா அஜுர் மக்தப் மெஹ்வர் அல்லுகா அரபிய்யா)",
+         "(Aba azoor maktab mehwar alluga arabiyya)",
+         "I want to visit the Arabic Language Hub office",
+         "நான் Arabic Language Hub அலுவலகத்திற்கு செல்ல வேண்டும்."
+        ]
+       }
+      },
+      {
+       "ar": "أَبَا إِجَازَة يُومْ الْإِثْنَيْنْ، عِنْدِي [r:زْوَاجْ|زِفَافْ]",
+       "ten": "Aba ijaaza yoom al-ithnain, 'indi [r:zwaaj|zifaaf]",
+       "tta": "அபா இஜாஸா யோம் அல்இஸ்னைன், இன்தீ [r:ஸ்வாஜ்|ஸிஃபாஃப்]",
+       "en": "I want leave on Monday, I have a wedding",
+       "tm": "எனக்கு திங்கட்கிழமை விடுப்பு வேண்டும். எனக்கு ஒரு திருமணத்திற்கு செல்ல வேண்டும்",
+       "w": [
+        [
+         "أَبَا",
+         "I want"
+        ],
+        [
+         "إِجَازَة",
+         "leave, holiday"
+        ],
+        [
+         "يُومْ",
+         "day (Gulf)"
+        ],
+        [
+         "الْإِثْنَيْنْ",
+         "Monday"
+        ],
+        [
+         "عِنْدِي",
+         "I have"
+        ],
+        [
+         "[r:زْوَاجْ]",
+         "marriage, wedding"
+        ],
+        [
+         "[r:زِفَافْ]",
+         "wedding (party)"
+        ]
+       ],
+       "wa": {
+        "ar": "أبا إجازة يوم الاثنين عندي زواج / زفاف",
+        "lines": [
+         "(அபா இஜாஜா யௌமல் இஸ்னைன் இன்தீ ஜிவாஜ் / ஜிஃபாஃப்)",
+         "(Aba ijazah yaumal Ithnain, Indi ziwaj/ Zifaf)",
+         "I want a leave on Monday, I have a wedding.",
+         "எனக்கு திங்கட்கிழமை விடுப்பு வேண்டும். எனக்கு ஒரு திருமணத்திற்கு செல்ல வேண்டும்."
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "أَبَا إِجَازَة لِشَهْرَيْنْ حَقّ الْعِرْسْ",
+       "ten": "Aba ijaaza li-shahrain hagg al-'irs",
+       "tta": "அபா இஜாஸா லிஷஹ்ரைன் ஹக்குல் அர்ஸ்",
+       "en": "I want two months' leave for the wedding",
+       "tm": "எனக்கு திருமணத்திற்காக இரண்டு மாதம் விடுமுறை வேண்டும்",
+       "w": [
+        [
+         "أَبَا",
+         "I want"
+        ],
+        [
+         "إِجَازَة",
+         "leave, holiday"
+        ],
+        [
+         "لِشَهْرَيْنْ",
+         "for two months (لِـ + شَهْرَيْنْ)"
+        ],
+        [
+         "حَقّ",
+         "for (Gulf, ق = g)"
+        ],
+        [
+         "الْعِرْسْ",
+         "the wedding"
+        ]
+       ],
+       "wa": {
+        "ar": "أبا إجازة لشهرين حق العرس",
+        "lines": [
+         "(அபா இஜாஜா லிஷஹ்ரைன் ஹக்குல் 'அர்ஸ்) (Aba Ijazah lishahrain Hag al-ars)",
+         "I want two months of vacation for the wedding.",
+         "எனக்கு திருமணத்திற்காக இரண்டு மாதம் விடுமுறை  வேண்டும்."
+        ]
+       }
+      },
+      {
+       "ar": "أَبَا أَقُولْ لَكْ اِقْتِرَاحِي",
+       "ten": "Aba agool lak iqtiraahi",
+       "tta": "அபா அகூல் லக் இக்திராஹீ",
+       "en": "I want to tell you my suggestion",
+       "tm": "நான் உன்னிடம் எனது ஆலோசனையை சொல்ல வேண்டும்",
+       "w": [
+        [
+         "أَبَا",
+         "I want"
+        ],
+        [
+         "أَقُولْ",
+         "I say, tell (ق = g)"
+        ],
+        [
+         "لَكْ",
+         "to you (to a man)"
+        ],
+        [
+         "اِقْتِرَاحِي",
+         "my suggestion"
+        ]
+       ],
+       "wa": {
+        "ar": "أبا اقول لك اقتراحي",
+        "lines": [
+         "(அபா அகூல் லக் இக்திராஹீ)",
+         "(Aba agul lak iktirahi)",
+         "I want to tell you my suggestion",
+         "நான் உன்னிடம் எனது ஆலோசனையை சொல்ல வேண்டும்."
+        ]
+       }
+      },
+      {
+       "ar": "أَبَا أَسِيرْ إِلَى الدَّوَامْ",
+       "ten": "Aba aseer ilad-dawaam",
+       "tta": "அபா அசீர் இலத் தவாம்",
+       "en": "I want to go to work",
+       "tm": "நான் வேலைக்கு செல்லவேண்டும்",
+       "w": [
+        [
+         "أَبَا",
+         "I want"
+        ],
+        [
+         "أَسِيرْ",
+         "I go (Gulf)"
+        ],
+        [
+         "إِلَى",
+         "to"
+        ],
+        [
+         "الدَّوَامْ",
+         "work, office hours (Gulf)"
+        ]
+       ],
+       "wa": {
+        "ar": "أبا أسير إلى الدوام",
+        "lines": [
+         "(அபா அசீர் இலத் தவாம்)",
+         "(Aba aseer ila dawam)",
+         "I want to go to work",
+         "நான் வேலைக்கு செல்லவேண்டும்."
+        ]
+       },
+       "key": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

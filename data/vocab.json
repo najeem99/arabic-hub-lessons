@@ -5222,5 +5222,419 @@
   "tta": "மித்ஹம்மிஸ்",
   "en": "excited, keen",
   "tm": "ஆர்வமான"
+ },
+ {
+  "k": "v",
+  "g": "See, know & think",
+  "ar": "أَتَابِعْ",
+  "ten": "atābi'",
+  "tta": "அதாபிஃ",
+  "en": "I follow, I watch (a show)",
+  "tm": "நான் பார்க்கிறேன் (தொடர்ந்து)"
+ },
+ {
+  "k": "v",
+  "g": "See, know & think",
+  "ar": "أَشَاهِدْ",
+  "ten": "ashāhid",
+  "tta": "அஷாஹித்",
+  "en": "I watch",
+  "tm": "நான் பார்க்கிறேன்"
+ },
+ {
+  "k": "v",
+  "g": "See, know & think",
+  "ar": "أَحِسّْ",
+  "ten": "ahiss",
+  "tta": "அஹிஸ்",
+  "en": "I feel",
+  "tm": "நான் உணர்கிறேன்",
+  "trick": "ahiss is the verb of إِحْسَاسْ, Hindi \"ehsaas\" (feeling)."
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "أَتْوَتَّرْ",
+  "ten": "atwattar",
+  "tta": "அத்வத்தர்",
+  "en": "I get nervous, tense",
+  "tm": "நான் பதற்றமடைகிறேன்"
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "غَضِبْ",
+  "ten": "ghadib",
+  "tta": "கழிப்",
+  "en": "got angry (he got angry)",
+  "tm": "கோபப்பட்டான்",
+  "trick": "Urdu \"ghazab\" (wrath) is the same word."
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "يِخَافْ",
+  "ten": "yikhāf",
+  "tta": "யிஹாஃப்",
+  "en": "he is afraid",
+  "tm": "பயப்படுகிறான்",
+  "trick": "from خَوْفْ khawf = Urdu \"khauf\" (fear)."
+ },
+ {
+  "k": "v",
+  "g": "Do & happen",
+  "ar": "تْجَهِّزْ",
+  "ten": "tjahhiz",
+  "tta": "தஜஹ்ஹிஸ்",
+  "en": "you prepare",
+  "tm": "நீ தயார் செய்கிறாய்",
+  "trick": "jahiz sounds like Hindi \"jahez\" (things prepared for a bride): same root."
+ },
+ {
+  "k": "v",
+  "g": "Go & come",
+  "ar": "أَزُورْ",
+  "ten": "azūr",
+  "tta": "அஸூர்",
+  "en": "I visit",
+  "tm": "நான் சந்திக்கச் செல்கிறேன்",
+  "trick": "ziyārat (a visit to a shrine) in Urdu is from the same word."
+ },
+ {
+  "k": "v",
+  "g": "Say, talk & call",
+  "ar": "أَقُولْ",
+  "ten": "agūl",
+  "tta": "அகூல்",
+  "en": "I say, I tell (ق = g)",
+  "tm": "நான் சொல்கிறேன்",
+  "trick": "qaul in Urdu = a saying, a promise."
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "دَهْشَة",
+  "ten": "dahsha",
+  "tta": "தஹ்ஷா",
+  "en": "amazement",
+  "tm": "திகைப்பு"
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "عَدَاء",
+  "ten": "'adā'",
+  "tta": "அதாஃ",
+  "en": "enmity",
+  "tm": "பகைமை"
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "شُعُورْ",
+  "ten": "shu'ūr",
+  "tta": "ஷுஊர்",
+  "en": "feeling",
+  "tm": "உணர்வு",
+  "trick": "Hindi \"shaoor\" (sense, good manners) is the same word."
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "إِحْسَاسْ",
+  "ten": "ihsās",
+  "tta": "இஹ்ஸாஸ்",
+  "en": "sensation, feeling",
+  "tm": "உணர்ச்சி",
+  "trick": "Hindi \"ehsaas\" (feeling): same word."
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "حُزْنْ",
+  "ten": "huzn",
+  "tta": "ஹுஸ்ன்",
+  "en": "sadness",
+  "tm": "சோகம்"
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "زَعَلْ",
+  "ten": "za'al",
+  "tta": "ஸஅல்",
+  "en": "being upset (Gulf)",
+  "tm": "மனவருத்தம்"
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "خَوْفْ",
+  "ten": "khawf",
+  "tta": "ஹவ்ஃப்",
+  "en": "fear",
+  "tm": "பயம்",
+  "trick": "Urdu \"khauf\" (fear): same word."
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "رُعْبْ",
+  "ten": "ru'b",
+  "tta": "ருஃப்",
+  "en": "panic, terror",
+  "tm": "பீதி",
+  "trick": "Hindi \"rob / raub\" (fear you put in others): same word."
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "غَضَبْ",
+  "ten": "ghadab",
+  "tta": "கழப்",
+  "en": "anger",
+  "tm": "கோபம்",
+  "trick": "Urdu \"ghazab\" (wrath): same word."
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "تَوَتُّرْ",
+  "ten": "tawattur",
+  "tta": "தவத்துர்",
+  "en": "tension, nervousness",
+  "tm": "பதற்றம்"
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "فَرَحْ",
+  "ten": "farah",
+  "tta": "ஃபரஹ்",
+  "en": "happiness, gladness",
+  "tm": "மகிழ்ச்சி"
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "اِشْمِئْزَازْ",
+  "ten": "ishmi'zāz",
+  "tta": "இஷ்மிஃஸாஸ்",
+  "en": "disgust",
+  "tm": "அருவருப்பு",
+  "m": [
+   "بِالْاِشْمِئْزَازْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "اِحْتِقَارْ",
+  "ten": "ihtiqār",
+  "tta": "இஹ்திகார்",
+  "en": "contempt",
+  "tm": "இகழ்ச்சி",
+  "trick": "Urdu \"tahqeer\" (insult) comes from the same word."
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "كَرَاهِيَة",
+  "ten": "karāhiya",
+  "tta": "கராஹியா",
+  "en": "hatred",
+  "tm": "வெறுப்பு"
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "تَعَجُّبْ",
+  "ten": "ta'ajjub",
+  "tta": "தஅஜ்ஜுப்",
+  "en": "wonder, surprise",
+  "tm": "வியப்பு",
+  "trick": "Urdu \"ta'ajjub\" (surprise): same word."
+ },
+ {
+  "k": "n",
+  "g": "Feelings & blessings",
+  "ar": "لَخْبَطَة",
+  "ten": "lakhbata",
+  "tta": "லஹ்பதா",
+  "en": "confusion, mess (Gulf)",
+  "tm": "குழப்பம்"
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "أَفْلَامْ",
+  "ten": "aflām",
+  "tta": "அஃப்லாம்",
+  "en": "movies, films",
+  "tm": "திரைப்படங்கள்",
+  "trick": "aflām = plural of \"film\"."
+ },
+ {
+  "k": "n",
+  "g": "Things",
+  "ar": "أَوْسَاخْ",
+  "ten": "awsākh",
+  "tta": "அவ்ஸாஹ்",
+  "en": "dirt",
+  "tm": "அழுக்கு"
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "نَتَايِجْ",
+  "ten": "natāyij",
+  "tta": "நதாயிஜ்",
+  "en": "results (Gulf)",
+  "tm": "முடிவுகள்"
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "نَجَاحْ",
+  "ten": "najāh",
+  "tta": "நஜாஹ்",
+  "en": "success",
+  "tm": "வெற்றி",
+  "m": [
+   "بِنَجَاحِي"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "People",
+  "ar": "طِفْلْ",
+  "ten": "tifl",
+  "tta": "திஃப்ல்",
+  "en": "child",
+  "tm": "குழந்தை",
+  "m": [
+   "الطِّفْلْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Time",
+  "ar": "ظَلَامْ",
+  "ten": "dhalām",
+  "tta": "ழலாம்",
+  "en": "the dark, darkness",
+  "tm": "இருள்",
+  "m": [
+   "الظَّلَامْ"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Live & work",
+  "ar": "زِيَادَة",
+  "ten": "ziyāda",
+  "tta": "ஸியாதா",
+  "en": "increase, a raise",
+  "tm": "உயர்வு",
+  "trick": "Hindi \"zyaada\" (more): same word."
+ },
+ {
+  "k": "n",
+  "g": "Places",
+  "ar": "مِحْوَرْ",
+  "ten": "mihwar",
+  "tta": "மிஹ்வர்",
+  "en": "hub, centre",
+  "tm": "மையம்"
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "لُغَة",
+  "ten": "lugha",
+  "tta": "லுகா",
+  "en": "language",
+  "tm": "மொழி",
+  "m": [
+   "اللُّغَة"
+  ]
+ },
+ {
+  "k": "n",
+  "g": "Everyday words",
+  "ar": "زْوَاجْ",
+  "ten": "zwāj",
+  "tta": "ஸ்வாஜ்",
+  "en": "marriage, wedding",
+  "tm": "திருமணம்"
+ },
+ {
+  "k": "n",
+  "g": "Live & work",
+  "ar": "اِقْتِرَاحْ",
+  "ten": "iqtirāh",
+  "tta": "இக்திராஹ்",
+  "en": "suggestion",
+  "tm": "ஆலோசனை",
+  "m": [
+   "اِقْتِرَاحِي"
+  ]
+ },
+ {
+  "k": "a",
+  "g": "Feelings",
+  "ar": "مُدْهِشْ",
+  "ten": "mud-hish",
+  "tta": "முத்ஹிஷ்",
+  "en": "amazing",
+  "tm": "ஆச்சரியமான"
+ },
+ {
+  "k": "a",
+  "g": "Feelings",
+  "ar": "زَعْلَانْ",
+  "ten": "za'lān",
+  "tta": "ஸஃலான்",
+  "en": "upset (Gulf)",
+  "tm": "வருத்தமான"
+ },
+ {
+  "k": "a",
+  "g": "Feelings",
+  "ar": "سَعِيدْ",
+  "ten": "sa'īd",
+  "tta": "ஸஈத்",
+  "en": "happy",
+  "tm": "மகிழ்ச்சியான"
+ },
+ {
+  "k": "a",
+  "g": "Feelings",
+  "ar": "مُضْحِكْ",
+  "ten": "mud-hik",
+  "tta": "முழ்ஹிக்",
+  "en": "funny",
+  "tm": "வேடிக்கையான",
+  "m": [
+   "الْمُضْحِكَة"
+  ]
+ },
+ {
+  "k": "a",
+  "g": "Feelings",
+  "ar": "طَفْشَانْ",
+  "ten": "tafshān",
+  "tta": "தஃப்ஷான்",
+  "en": "fed up (Gulf)",
+  "tm": "சலிப்படைந்த"
+ },
+ {
+  "k": "a",
+  "g": "Feelings",
+  "ar": "زَهْقَانْ",
+  "ten": "zahqān",
+  "tta": "ஸஹ்கான்",
+  "en": "bored (Gulf)",
+  "tm": "அலுப்பான"
  }
 ]

@@ -136,7 +136,7 @@ scripts/match.py            # updates data/clips.json and data splits
 CLAUDE.md                this file (keep it current)
 README.md                human-facing overview, build and add-a-day steps
 src/app.html             the whole app: CSS + JS; placeholders __DATA__, __MATERIALS__, __SHEETS__, __VOCAB__, __VIDEOS__, __BUILT__, __BUILT_ISO__
-data/days/dayNN.json     lesson content, one file per day (Days 3–28 now; no 11, no 21 yet)
+data/days/dayNN.json     lesson content, one file per day (Days 3–30 now; no 11, no 21 yet)
 data/clips.json          per-phrase teacher clips {day: {items: {"block.sec.item": {f,s,e,r,approx?,w?}}, splits}} (match.py)
 data/clips_manual.json   hand-checked clips that override match.py
 data/transcripts/        whisper word timestamps per note (transcribe.py)
@@ -192,6 +192,7 @@ Only when Najeem asks. `python3 scripts/build.py` writes `dist/artifact.html`; p
 
 ## 9. History of Najeem's requests (newest first)
 
+- 2026-12-09: Days 29 (Feelings · شُعُورْ: 21 feeling words + 8 sentences, 2 notes) and 30 (I want · أَبْغَى / أَبَا: 10 sentences, 1 note), all 39 phrases with a teacher clip (8 hand-checked in clips_manual.json) and 39 big-player cues (5 cue fixes). Day 29's notes run WA0016 (word list) then WA0015 (sentences), in chat order. 41 new words on Verbs & nouns (incl. 6 describing words). The lesson title says "I don't want" too, but no don't-want lines were shared yet. No PDFs in this export.
 - 2026-12-08: Gemini pictures for words ("tall = a tall man, fast = a race car, sit / run / walk showing the action") and for hard-to-remember conversation phrases, made in Najeem's own Chrome. Describing words from Days 18 and 28 (32) added to the Words page as a third kind. Word pictures go in batches; see section 5 "Word pictures". Status end of 2026-12-08: all 32 describing words + 59 of 87 verbs have pictures (يِتْخَيَّلْ redone: the first try had a superhero logo letter); the 28 remaining verbs are تِسَكِّرْ (Do & happen) onward incl. the Blessings group, all nouns and the conversation scenes are still to do. Gemini stops at a daily image limit ("I can create more images as soon as your limit resets") after about 20 sheets; continue the next day.
 
 - 2026-12-04: Day 28 (Adjectives · الصِّفَاتْ: 21 describing words + 7 sentences, 2 notes), 27 of 28 phrases with a teacher clip (2 hand-checked: ثَقِيلْ, عْيُوزْ), 27 big-player cues; جُوتِي and عِرْسْ added to Verbs & nouns (عَمَلْ under شُغُلْ). Live-class PDFs "Daily Routines" (1 Dec) and "Hospital Conversations" (3 Dec) in Materials; their Cheat sheet / On the go tables are still to do. Note 1 (WA0003) was dated 4 Dec but explains the word list, so it comes first.

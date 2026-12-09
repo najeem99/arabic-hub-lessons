@@ -1,0 +1,729 @@
+{
+ "day": 29,
+ "icon": "hand",
+ "title": "Feelings",
+ "arTitle": "شُعُورْ",
+ "ta": "உணர்வுகள்",
+ "keys": [
+  "زَعْلَانْ",
+  "سَعِيدْ",
+  "يِخَافْ",
+  "أَتْوَتَّرْ",
+  "طَفْشَانْ",
+  "أَحِسّْ"
+ ],
+ "blocks": [
+  {
+   "audio": [
+    "AUD-20261207-WA0016.mp3"
+   ],
+   "sections": [
+    {
+     "title": "1. Feelings",
+     "ar": "شُعُورْ",
+     "ta": "உணர்வுகள்",
+     "note": "These are nouns (sadness, fear…). For 'I am upset / happy' the course uses زَعْلَانْ, سَعِيدْ (see the sentences).",
+     "grid": true,
+     "items": [
+      {
+       "ar": "دَهْشَة",
+       "ten": "Dahsha",
+       "tta": "தஹ்ஷா",
+       "en": "Amazement",
+       "tm": "திகைப்பு",
+       "w": [
+        [
+         "دَهْشَة",
+         "amazement, astonishment"
+        ]
+       ],
+       "wa": {
+        "ar": "دهشة",
+        "lines": [
+         "دهشة – dahsha (Amazement)"
+        ]
+       }
+      },
+      {
+       "ar": "عَدَاء",
+       "ten": "'Adaa'",
+       "tta": "அதாஃ",
+       "en": "Enmity",
+       "tm": "பகைமை",
+       "w": [
+        [
+         "عَدَاء",
+         "enmity, hostility"
+        ]
+       ],
+       "wa": {
+        "ar": "عداء",
+        "lines": [
+         "عداء – ‘adaa’ (Enmity)"
+        ]
+       }
+      },
+      {
+       "ar": "شُعُورْ",
+       "ten": "Shu'oor",
+       "tta": "ஷுஊர்",
+       "en": "Feeling",
+       "tm": "உணர்வு",
+       "w": [
+        [
+         "شُعُورْ",
+         "feeling (pl. مَشَاعِرْ)"
+        ]
+       ],
+       "wa": {
+        "ar": "شعور",
+        "lines": [
+         "شعور – shu‘oor (Feelings)"
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "إِحْسَاسْ",
+       "ten": "Ihsaas",
+       "tta": "இஹ்ஸாஸ்",
+       "en": "Sensation / feeling",
+       "tm": "உணர்ச்சி",
+       "w": [
+        [
+         "إِحْسَاسْ",
+         "sensation, feeling (from أَحِسّْ I feel)"
+        ]
+       ],
+       "wa": {
+        "ar": "إحساس",
+        "lines": [
+         "إحساس – ihsaas (Sensation)"
+        ]
+       }
+      },
+      {
+       "ar": "حُزْنْ",
+       "ten": "Huzn",
+       "tta": "ஹுஸ்ன்",
+       "en": "Sadness",
+       "tm": "சோகம்",
+       "w": [
+        [
+         "حُزْنْ",
+         "sadness"
+        ]
+       ],
+       "wa": {
+        "ar": "حزن",
+        "lines": [
+         "حزن – huzn (Sadness)"
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "زَعَلْ",
+       "ten": "Za'al",
+       "tta": "ஸஅல்",
+       "en": "Upset",
+       "tm": "மனவருத்தம்",
+       "w": [
+        [
+         "زَعَلْ",
+         "being upset (Gulf; زَعْلَانْ = upset)"
+        ]
+       ],
+       "wa": {
+        "ar": "زعل",
+        "lines": [
+         "زعل – za‘al (Upset)"
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "خَوْفْ",
+       "ten": "Khawf",
+       "tta": "ஹவ்ஃப்",
+       "en": "Fear",
+       "tm": "பயம்",
+       "w": [
+        [
+         "خَوْفْ",
+         "fear (يِخَافْ = he is afraid)"
+        ]
+       ],
+       "wa": {
+        "ar": "خوف",
+        "lines": [
+         "خوف – khawf (Fear)"
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "رُعْبْ",
+       "ten": "Ru'b",
+       "tta": "ருஃப்",
+       "en": "Panic / terror",
+       "tm": "பீதி",
+       "w": [
+        [
+         "رُعْبْ",
+         "panic, terror (teacher wrote ra'b)"
+        ]
+       ],
+       "wa": {
+        "ar": "رعب",
+        "lines": [
+         "رعب – ra'b (Panic)"
+        ]
+       }
+      },
+      {
+       "ar": "غَضَبْ",
+       "ten": "Ghadab",
+       "tta": "கழப்",
+       "en": "Anger",
+       "tm": "கோபம்",
+       "w": [
+        [
+         "غَضَبْ",
+         "anger"
+        ]
+       ],
+       "wa": {
+        "ar": "غضب",
+        "lines": [
+         "غضب – ghadab (Anger)"
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "تَوَتُّرْ",
+       "ten": "Tawattur",
+       "tta": "தவத்துர்",
+       "en": "Tension",
+       "tm": "பதற்றம்",
+       "w": [
+        [
+         "تَوَتُّرْ",
+         "tension, nervousness (أَتْوَتَّرْ = I get nervous)"
+        ]
+       ],
+       "wa": {
+        "ar": "توتر",
+        "lines": [
+         "توتر – tawattur (Tension)"
+        ]
+       }
+      },
+      {
+       "ar": "فَرَحْ",
+       "ten": "Farah",
+       "tta": "ஃபரஹ்",
+       "en": "Happiness",
+       "tm": "மகிழ்ச்சி",
+       "w": [
+        [
+         "فَرَحْ",
+         "happiness, gladness"
+        ]
+       ],
+       "wa": {
+        "ar": "فرح",
+        "lines": [
+         "فرح – farah (Happiness)"
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "سَعَادَة",
+       "ten": "Sa'aada",
+       "tta": "ஸஆதா",
+       "en": "Joy",
+       "tm": "ஆனந்தம்",
+       "w": [
+        [
+         "سَعَادَة",
+         "joy, happiness (سَعِيدْ = happy)"
+        ]
+       ],
+       "wa": {
+        "ar": "سعادة",
+        "lines": [
+         "سعادة – sa‘aada (Joy)"
+        ]
+       }
+      },
+      {
+       "ar": "اِشْمِئْزَازْ",
+       "ten": "Ishmi'zaaz",
+       "tta": "இஷ்மிஃஸாஸ்",
+       "en": "Disgust",
+       "tm": "அருவருப்பு",
+       "w": [
+        [
+         "اِشْمِئْزَازْ",
+         "disgust"
+        ]
+       ],
+       "wa": {
+        "ar": "اشمئزاز",
+        "lines": [
+         "اشمئزاز – ishmi’zaaz (Disgust)"
+        ]
+       }
+      },
+      {
+       "ar": "اِحْتِقَارْ",
+       "ten": "Ihtiqaar",
+       "tta": "இஹ்திகார்",
+       "en": "Contempt",
+       "tm": "இகழ்ச்சி",
+       "w": [
+        [
+         "اِحْتِقَارْ",
+         "contempt, looking down on someone"
+        ]
+       ],
+       "wa": {
+        "ar": "إحتقار",
+        "lines": [
+         "إحتقار – ihtiqaar (Contempt)"
+        ]
+       }
+      },
+      {
+       "ar": "كَرَاهِيَة",
+       "ten": "Karaahiya",
+       "tta": "கராஹியா",
+       "en": "Hatred",
+       "tm": "வெறுப்பு",
+       "w": [
+        [
+         "كَرَاهِيَة",
+         "hatred"
+        ]
+       ],
+       "wa": {
+        "ar": "كراهية",
+        "lines": [
+         "كراهية – karaahiya (Hatred)"
+        ]
+       }
+      },
+      {
+       "ar": "حُبّْ",
+       "ten": "Hubb",
+       "tta": "ஹுப்",
+       "en": "Love",
+       "tm": "அன்பு",
+       "w": [
+        [
+         "حُبّْ",
+         "love (أَحِبّْ = I like / love)"
+        ]
+       ],
+       "wa": {
+        "ar": "حب",
+        "lines": [
+         "حب – hubb (Love)"
+        ]
+       }
+      },
+      {
+       "ar": "تَعَجُّبْ",
+       "ten": "Ta'ajjub",
+       "tta": "தஅஜ்ஜுப்",
+       "en": "Amazement / wonder",
+       "tm": "வியப்பு",
+       "w": [
+        [
+         "تَعَجُّبْ",
+         "wonder, surprise"
+        ]
+       ],
+       "wa": {
+        "ar": "تعجب",
+        "lines": [
+         "تعجب – ta‘ajjub (Amazement)"
+        ]
+       }
+      },
+      {
+       "ar": "مُضْحِكْ",
+       "ten": "Mudhik",
+       "tta": "முழ்ஹிக்",
+       "en": "Funny",
+       "tm": "வேடிக்கையான",
+       "w": [
+        [
+         "مُضْحِكْ",
+         "funny (f. مُضْحِكَة)"
+        ]
+       ],
+       "wa": {
+        "ar": "مضحك",
+        "lines": [
+         "مضحك – mudhik (Funny)"
+        ]
+       }
+      },
+      {
+       "ar": "لَخْبَطَة",
+       "ten": "Lakhbata",
+       "tta": "லஹ்பதா",
+       "en": "Confusion / mess",
+       "tm": "குழப்பம்",
+       "w": [
+        [
+         "لَخْبَطَة",
+         "confusion, mess (Gulf)"
+        ]
+       ],
+       "wa": {
+        "ar": "لخبطه",
+        "lines": [
+         "لخبطه - lakhbatah (Confusion / Mess)"
+        ]
+       }
+      },
+      {
+       "ar": "طَفْشَانْ",
+       "ten": "Tafshaan",
+       "tta": "தஃப்ஷான்",
+       "en": "Fed up",
+       "tm": "சலிப்படைந்த",
+       "w": [
+        [
+         "طَفْشَانْ",
+         "fed up (Gulf)"
+        ]
+       ],
+       "wa": {
+        "ar": "طفشان",
+        "lines": [
+         "طفشان – tafshaan (Fed up)"
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "زَهْقَانْ",
+       "ten": "Zahqaan",
+       "tta": "ஸஹ்கான்",
+       "en": "Bored",
+       "tm": "அலுப்பான",
+       "w": [
+        [
+         "زَهْقَانْ",
+         "bored (Gulf; ق often g: zahgaan)"
+        ]
+       ],
+       "wa": {
+        "ar": "زَهقان",
+        "lines": [
+         "زَهقان – zahqaan (Bored)"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "audio": [
+    "AUD-20261207-WA0015.mp3"
+   ],
+   "sections": [
+    {
+     "title": "2. In sentences",
+     "ar": "جُمَلْ",
+     "ta": "வாக்கியங்களில்",
+     "items": [
+      {
+       "ar": "أَحِبّْ [r:أَتَابِعْ|أَشَاهِدْ] الْأَفْلَامْ الْمُضْحِكَة",
+       "ten": "Ahibb [r:atābi'|ashāhid] al-aflām al-mudhika",
+       "tta": "அஹிப் [r:அதாபிஃ|அஷாஹித்] அல் அஃப்லாம் அல்முழ்ஹிகா",
+       "en": "I like to watch funny movies",
+       "tm": "எனக்கு வேடிக்கையான படங்களைப் பார்க்க பிடிக்கும்",
+       "w": [
+        [
+         "أَحِبّْ",
+         "I like, I love"
+        ],
+        [
+         "[r:أَتَابِعْ]",
+         "I follow, I watch (a show)"
+        ],
+        [
+         "[r:أَشَاهِدْ]",
+         "I watch"
+        ],
+        [
+         "الْأَفْلَامْ",
+         "the movies"
+        ],
+        [
+         "الْمُضْحِكَة",
+         "the funny (f., goes with a plural)"
+        ]
+       ],
+       "wa": {
+        "ar": "أحب أتابع / أشاهد الأفلام المضحكة",
+        "lines": [
+         "(அஹிப்  அதாபிஃ / அஷாஹித் அல் அஃப்லாம் அல்முழ்ஹிகா)",
+         "(Ahib atabiq / Ashahid al-aflam mudhhika)",
+         "I like to watch funny movies.",
+         "எனக்கு வேடிக்கையான படங்களைப் பார்க்க பிடிக்கும்"
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "أَحِسّْ بِالْاِشْمِئْزَازْ مِنَ الْأَوْسَاخْ",
+       "ten": "Ahiss bil-ishmi'zaaz minal-awsaakh",
+       "tta": "அஹிஸ் பில்இஷ்மிஃஸாஸ் மினல் அவ்சாஹ்",
+       "en": "I feel disgusted by the dirt",
+       "tm": "அழுக்குகளின் காரணமாக நான் அருவருப்பாக உணர்கிறேன்",
+       "w": [
+        [
+         "أَحِسّْ",
+         "I feel"
+        ],
+        [
+         "بِالْاِشْمِئْزَازْ",
+         "with disgust (بِـ + الْـ)"
+        ],
+        [
+         "مِنَ",
+         "from, by"
+        ],
+        [
+         "الْأَوْسَاخْ",
+         "the dirt (sg. وَسَخْ)"
+        ]
+       ],
+       "wa": {
+        "ar": "أحس بالإشمئزاز من الأوساخ",
+        "lines": [
+         "(அஹிஸ் பில்இஷ்மிஃஜஸாஜ் மினல் அவ்சாஹ்)",
+         "(Ahiss bil ishmiqzaz minal awsakh)",
+         "I feel disgusted by the dirt",
+         "அழுக்குகளின் காரணமாக நான் அருவருப்பாக உணர்கிறேன்."
+        ]
+       }
+      },
+      {
+       "ar": "نَتَايِجْ وَلَدِي كَانْ مُدْهِشْ",
+       "ten": "Natāyij waladi kān mud-hish",
+       "tta": "நதாயிஜ் வலதீ கான் முத்ஹிஷ்",
+       "en": "My son's results were amazing",
+       "tm": "எனது மகனின் (தேர்வு) முடிவுகள் ஆச்சரியமானதாக இருந்தது",
+       "w": [
+        [
+         "نَتَايِجْ",
+         "results (Gulf; formal نَتَائِجْ)"
+        ],
+        [
+         "وَلَدِي",
+         "my son"
+        ],
+        [
+         "كَانْ",
+         "was (Gulf, used for plural things too)"
+        ],
+        [
+         "مُدْهِشْ",
+         "amazing (from دَهْشَة)"
+        ]
+       ],
+       "wa": {
+        "ar": "نتايج ولدي كان مدهش",
+        "lines": [
+         "(நதாயிஜ் வலதீ கான் முத்ஹிஸ்)",
+         "(Nataiz waladi Kan mudhish)",
+         "My son's results were amazing",
+         "எனது மகனின் (தேர்வு) முடிவுகள் ஆச்சரியமானதாக இருந்தது."
+        ]
+       }
+      },
+      {
+       "ar": "أَخُوِي زَعْلَانْ",
+       "ten": "Akhooy za'laan",
+       "tta": "அஹுய் ஸஃலான்",
+       "en": "My brother is upset",
+       "tm": "எனது சகோதரன் சோகமாக இருக்கிறான்",
+       "w": [
+        [
+         "أَخُوِي",
+         "my brother (Gulf; formal أَخِي)"
+        ],
+        [
+         "زَعْلَانْ",
+         "upset (Gulf; f. زَعْلَانَة)"
+        ]
+       ],
+       "wa": {
+        "ar": "أخوي زعلان",
+        "lines": [
+         "(அஹுய் ஜஃலான்)",
+         "(Akhui zaqlan)",
+         "My brother is upset",
+         "எனது சகோதரன் சோகமாக இருக்கிறான்."
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "أَتْوَتَّرْ يُومْ أَتْكَلَّمْ [r:قِدَّامْ|أَمَامْ] النَّاسْ",
+       "ten": "Atwattar yoom atkallam [r:giddaam|amaam] in-naas",
+       "tta": "அத்வத்தர் யோம் அத்கல்லம் [r:கித்தாம்|அமாம] நாஸ்",
+       "en": "I get nervous when I speak in front of people",
+       "tm": "மக்கள் முன்னிலையில் பேசும்பொழுது நான் நடுக்கம் அடைகிறேன்",
+       "w": [
+        [
+         "أَتْوَتَّرْ",
+         "I get nervous, tense"
+        ],
+        [
+         "يُومْ",
+         "when (Gulf)"
+        ],
+        [
+         "أَتْكَلَّمْ",
+         "I speak"
+        ],
+        [
+         "[r:قِدَّامْ]",
+         "in front of (Gulf, ق = g)"
+        ],
+        [
+         "[r:أَمَامْ]",
+         "in front of (lesson word)"
+        ],
+        [
+         "النَّاسْ",
+         "the people"
+        ]
+       ],
+       "wa": {
+        "ar": "أتوتر يوم أتكلم أمام الناس",
+        "lines": [
+         "(அதவத்துர் யோம் அத்கல்லம் அமாம நாஸ்)",
+         "(Atwattar yoam atkallam amam nas)",
+         "I get nervous when I speak in front of people",
+         "மக்கள் முன்னிலையில் பேசும்பொழுது நான் நடுக்கம் அடைகிறேன்."
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "أَنَا سَعِيدْ بِنَجَاحِي",
+       "ten": "Ana sa'eed bi-najaahi",
+       "tta": "அன ஸஈத் பிநஜாஹீ",
+       "en": "I am happy with my success",
+       "tm": "நான் எனது வெற்றியை கொண்டு மகிழ்ச்சியடைகிறேன்",
+       "w": [
+        [
+         "أَنَا",
+         "I"
+        ],
+        [
+         "سَعِيدْ",
+         "happy (f. سَعِيدَة)"
+        ],
+        [
+         "بِنَجَاحِي",
+         "with my success (بِـ + نَجَاحْ + ـي)"
+        ]
+       ],
+       "wa": {
+        "ar": "أنا سعيد بنجاحي",
+        "lines": [
+         "(அன சஈத் பிநஜாஹீ)",
+         "(Ana Sa'eed bi najaahi)",
+         "I am happy with my success",
+         "நான் எனது வெற்றியை கொண்டு மகிழ்ச்சியடைகிறேன்."
+        ]
+       },
+       "key": true
+      },
+      {
+       "ar": "سَالِمْ غَضِبْ عَلَى حَامِدْ",
+       "ten": "Saalim ghadib 'ala Haamid",
+       "tta": "சாலிம் கழிப் அலா ஹாமித்",
+       "en": "Salem was angry at Hamed",
+       "tm": "சாலீம் ஹாமிதின் மீது கோபமாக இருந்தான்",
+       "w": [
+        [
+         "سَالِمْ",
+         "Salem (name)"
+        ],
+        [
+         "غَضِبْ",
+         "got angry (from غَضَبْ)"
+        ],
+        [
+         "عَلَى",
+         "at, on"
+        ],
+        [
+         "حَامِدْ",
+         "Hamed (name)"
+        ]
+       ],
+       "wa": {
+        "ar": "سالم غضب على حامد",
+        "lines": [
+         "(சாலிம் கழிப் அலா ஹாமித்)",
+         "Salim ghalab ala Hamid)",
+         "Salem was angry at Hamed",
+         "சாலீம் ஹாமிதின் மீது கோபமாக இருந்தான்."
+        ]
+       }
+      },
+      {
+       "ar": "الطِّفْلْ يِخَافْ مِنَ الظَّلَامْ",
+       "ten": "Attifl yikhaaf minad-dhalaam",
+       "tta": "அத் திஃப்ல் யிஹாஃப் மினழ் ழலாம்",
+       "en": "The child is afraid of the dark",
+       "tm": "இந்த குழந்தை இருளைக்கண்டு பயப்படுகிறது",
+       "w": [
+        [
+         "الطِّفْلْ",
+         "the child"
+        ],
+        [
+         "يِخَافْ",
+         "he is afraid (from خَوْفْ)"
+        ],
+        [
+         "مِنَ",
+         "of, from"
+        ],
+        [
+         "الظَّلَامْ",
+         "the dark"
+        ]
+       ],
+       "wa": {
+        "ar": "الطفل يخاف من الظلام",
+        "lines": [
+         "(அத் திஃப்ல் யஹாஃப் மினழ் ழலாம்)",
+         "(Attifl yikhaf minal ẓalam)",
+         "The child is afraid of the dark",
+         "இந்த குழந்தை இருளைக்கண்டு பயப்படுகிறது."
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
