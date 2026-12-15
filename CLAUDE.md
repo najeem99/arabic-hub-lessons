@@ -25,7 +25,7 @@ One page (`docs/index.html`) built from `src/app.html` + the JSON in `data/`. Ph
 
 | Area | What it does | Notes |
 |---|---|---|
-| **Day tabs / side menu** | One tab per lesson day, **newest day first** (tabs, menu, quiz picker, materials). Hash `#day-N`. In the side menu's "Menu · all days" list the **days come first**; Tracker, Quiz, Materials, Cheat sheets and On the go sit **below the days** under a "Tracker · Quiz · Materials · Sheets" divider (2026-11-19; Tracker added 2026-12-01). | Najeem mostly studies the latest day. |
+| **Day tabs / side menu** | One tab per lesson day, **newest day first** (tabs, menu, quiz picker, materials). Hash `#day-N`. In the side menu's "Menu · all days" list the **days come first**; Tracker, Quiz, Materials, Cheat sheets and On the go sit **below the days** under a "Tracker · Quiz · Words · Materials · Sheets · Offline" divider (2026-11-19; Tracker added 2026-12-01; "Install & offline" last, 2026-12-15). | Najeem mostly studies the latest day. |
 | **Phrase cards** | Arabic with full harakat, English + Tamil transliteration, English + Tamil meaning, expandable **word-by-word**, colour groups for interchangeable words. | |
 | **Voice notes** | Teacher's notes placed **before** the phrases they explain ("Explains the N phrases below"). | Najeem plays audio first, then scrolls through the words. |
 | **Teacher says it** | Per-phrase button that plays just that moment of the voice note (from `data/clips.json`). Dashed "≈" = approximate clip. | |
@@ -49,6 +49,7 @@ One page (`docs/index.html`) built from `src/app.html` + the JSON in `data/`. Ph
 | **🚶 On the go** (`#onthego`) | Practical sheets: everyday phrases from the lessons (I'm at work, I'm coming now…), numbers, ordinals, days, time, directions, greetings, plurals. | Numbers belong here, **not** in Cheat sheets. |
 | **✅ Activity tracker** (`#tracker`) | One card per lesson day (newest first) with tick buttons: 🎧 Listened (shows notes played), 📖 Learned, 🗣️ Said out loud, 🔖 Activity (only days with an `activity`), 🎯 Quiz, 🔁 Revised. Each tick stores the date (`alh-track` = `{day: {item: "YYYY-MM-DD"}}`), summary "N of M days fully done", filter All / Still to do / Done (`alh-tkf`), "Day N all done" toast. Side-menu entry under the days, side-menu "This day" list jumps to a day's card, ✅ Tracker chip in the hero. Items list = `TRACK` in `src/app.html`. | Najeem asked for it (2026-12-01); browser-only, per phone. |
 | **Last updated stamp** | Last line of the side menu: "Last updated · 15 Nov 2026, 11:07 PM (UAE time)". `build.py` fills `__BUILT__` / `__BUILT_ISO__` in `src/app.html` with the build time in Asia/Dubai. | Najeem uses it to see whether a deploy went live. Every rebuild changes it, so always rebuild right before committing. |
+| **📲 Install & offline** (`#offline`) | Installable app (PWA): `docs/manifest.webmanifest` + service worker `docs/sw.js`, both **written by `build.py`** (`write_pwa()`; template `src/sw.js`). The `#offline` page has an Install button (Chrome's install prompt; Safari gets "Share → Add to Home Screen"), and per group (🖼️ Pictures · 🎧 Voice notes · 📄 PDFs) how many files are saved, a Download button, "Download everything" with a progress bar + Stop, and Remove saved files. Pictures (scene, word, PDF covers) save by themselves; audio/PDFs after a Download (`alh-offline` = `{audio:1, pdf:1}`), after which **new/changed files save by themselves** each time the site opens online. A voice note played online is kept too. Side-menu entry at the bottom, hero chip "📲 Install & offline". | Najeem asked for it (2026-12-15) to learn with no internet. **Nothing to bump**: `build.py` lists every `docs/audio/*.mp3`, `docs/pics/**/*.webp`, `docs/materials/*.jpg/.pdf` with a 10-char content hash (`OFFLINE` in the page, `FILES` in sw.js); the sw.js version is a hash of those, so a new day or redone picture makes a new service worker that drops stale copies. Caches: `alh-shell-<ver>` (page, network-first with a 4 s timeout so deploys show), `alh-media` (files under `path?v=hash`, byte ranges served for `<audio>`), `alh-ext` (Google Fonts, pdf.js). Registration is skipped inside iframes (the claude.ai artifact). |
 | **Favicon** | Chrome tab / home-screen icon: cream ع on a rounded dusk-over-dunes tile (site colours). `docs/favicon.svg` is the source; `docs/favicon.ico` (16/32/48), `favicon-32.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` (square, 180 px) are rendered from it by `node scripts/make_icons.js`. `build.py` adds the `<link rel="icon">` tags + `theme-color` to the page head. | Najeem asked for it (2026-11-19). Change the SVG, then re-run the script. |
 | Other | ☆ "I know this" stars, ✓ listened progress, light/dark theme (`alh-theme`), last day opened (`alh-last`). | localStorage keys all start `alh-`. |
 
@@ -114,7 +115,7 @@ scripts/match.py            # updates data/clips.json and data splits
 5. **WhatsApp text**: `python3 scripts/whatsapp_source.py "path/to/WhatsApp Chat with ….txt"` → `data/whatsapp.json`. **Careful:** it rewrites the whole file and empties days that are not in this export, so back the file up first and merge in only the new day (`indent=0`). Days 15–19 carry their WhatsApp text inline as `"wa"` on each item.
 5b. **Verbs & nouns**: add the day's new verbs and nouns to `data/vocab.json` (section 5); existing words pick up the new day automatically.
 5c. **Big-player text**: make and check the day's cues (step 4b).
-6. **Build, check, push**: `python3 scripts/build.py` (prints phrases / voice notes per day and warns on missing audio, materials or transliteration), commit `data/ docs/` (and README/CLAUDE.md if counts or features changed: README says "Days 3–N are included"), push to `main`, check the Pages run.
+6. **Build, check, push**: `python3 scripts/build.py` (also rewrites `docs/sw.js` + `docs/manifest.webmanifest` for offline use, so commit those too; prints phrases / voice notes per day and warns on missing audio, materials or transliteration), commit `data/ docs/` (and README/CLAUDE.md if counts or features changed: README says "Days 3–N are included"), push to `main`, check the Pages run.
 7. **Reply** in 2–3 lines: days added, phrase and voice-note counts, how many phrases got a teacher clip, and anything skipped. Then offer to teach the new day (section 3).
 
 ---
@@ -151,6 +152,9 @@ data/cheatsheets.json    Cheat sheets + On the go tables
 data/word_pics.json      Gemini picture per word {headword ar: file in docs/pics/words/} (add_word_pics.py)
 data/vocab.json          Verbs & nouns page: every verb and noun from the lessons (build.py adds days, example, clip)
 docs/index.html          BUILT site served by GitHub Pages (don't hand-edit)
+docs/sw.js               BUILT offline service worker (from src/sw.js; don't hand-edit)
+docs/manifest.webmanifest BUILT install manifest (build.py write_pwa())
+src/sw.js                service worker template: __VERSION__, __SHELL__, __FILES__
 docs/audio/              compressed voice notes (AUD-*.mp3)
 docs/materials/          PDFs + .jpg covers
 docs/favicon.svg + .ico/.png  site icons (source = the SVG; scripts/make_icons.js renders the rest)
@@ -179,7 +183,7 @@ Needs Python 3.10+ and `ffmpeg`/`ffprobe` (build.py reads note durations). Previ
 - Keep player controls big and simple (Najeem listens while driving).
 - Arabic always with harakat and its transliteration next to it.
 - Newest content first (days, materials sort default desc).
-- New views get a hash route (`#tracker`, `#quiz`, `#materials`, `#sheets`, `#onthego`, `#words`, `#day-N`) and a side-menu entry.
+- New views get a hash route (`#offline`, `#tracker`, `#quiz`, `#materials`, `#sheets`, `#onthego`, `#words`, `#day-N`) and a side-menu entry.
 - Store per-viewer settings in `localStorage` with an `alh-` prefix, wrapped so the page works without it.
 
 ---
@@ -192,6 +196,7 @@ Only when Najeem asks. `python3 scripts/build.py` writes `dist/artifact.html`; p
 
 ## 9. History of Najeem's requests (newest first)
 
+- 2026-12-15: installable app (PWA) + offline: every voice note, picture and PDF can be saved on the phone (`#offline`, ~103 MB in all: audio 67, PDFs 34, pictures 2); new days save by themselves after the first download. Tested in Chromium: after Download everything, the page, Day 30's voice note, word pictures and a PDF all loaded with the network off.
 - 2026-12-09: Days 29 (Feelings · شُعُورْ: 21 feeling words + 8 sentences, 2 notes) and 30 (I want · أَبْغَى / أَبَا: 10 sentences, 1 note), all 39 phrases with a teacher clip (8 hand-checked in clips_manual.json) and 39 big-player cues (5 cue fixes). Day 29's notes run WA0016 (word list) then WA0015 (sentences), in chat order. 41 new words on Verbs & nouns (incl. 6 describing words). The lesson title says "I don't want" too, but no don't-want lines were shared yet. No PDFs in this export.
 - 2026-12-08: Gemini pictures for words ("tall = a tall man, fast = a race car, sit / run / walk showing the action") and for hard-to-remember conversation phrases, made in Najeem's own Chrome. Describing words from Days 18 and 28 (32) added to the Words page as a third kind. Word pictures go in batches; see section 5 "Word pictures". Status end of 2026-12-08: all 32 describing words + 59 of 87 verbs have pictures (يِتْخَيَّلْ redone: the first try had a superhero logo letter); the 28 remaining verbs are تِسَكِّرْ (Do & happen) onward incl. the Blessings group, all nouns and the conversation scenes are still to do. Gemini stops at a daily image limit ("I can create more images as soon as your limit resets") after about 20 sheets; continue the next day.
 

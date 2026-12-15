@@ -236,7 +236,8 @@ def main():
                .replace("__MATERIALS__", json.dumps(mats, ensure_ascii=False, separators=(",", ":")))
                .replace("__SHEETS__", json.dumps(sheets, ensure_ascii=False, separators=(",", ":")))
                .replace("__VIDEOS__", json.dumps(vids, ensure_ascii=False, separators=(",", ":")))
-               .replace("__VOCAB__", json.dumps(vocab(days), ensure_ascii=False, separators=(",", ":"))))
+               .replace("__VOCAB__", json.dumps(vocab(days), ensure_ascii=False, separators=(",", ":")))
+               .replace("__OFFLINE__", json.dumps(offline_files(), separators=(",", ":"))))
     # "Last updated" stamp at the end of the side menu: build time in UAE time (Asia/Dubai)
     from datetime import datetime
     from zoneinfo import ZoneInfo
@@ -257,12 +258,63 @@ def main():
             '<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">\n'
             '<link rel="apple-touch-icon" href="apple-touch-icon.png">\n'
             '<meta name="theme-color" content="#2b2f6b">\n'
+            '<link rel="manifest" href="manifest.webmanifest">\n'
+            '<meta name="mobile-web-app-capable" content="yes">\n'
+            '<meta name="apple-mobile-web-app-capable" content="yes">\n'
+            '<meta name="apple-mobile-web-app-title" content="Arabic Hub">\n'
+            '<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">\n'
             '</head>\n<body>\n' + body + '\n</body>\n</html>\n')
     open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8").write(page)
+    write_pwa()
     # dist/artifact.html: same page without the document wrapper (for a claude.ai Artifact)
     os.makedirs(os.path.join(ROOT, "dist"), exist_ok=True)
     open(os.path.join(ROOT, "dist", "artifact.html"), "w", encoding="utf-8").write(body)
     print(f"{len(days)} days, {len(used)} voice notes, {len(mats)} materials, {len(sheets)} cheat sheets -> docs/index.html")
+
+
+# ---------- Installable app + offline (PWA), 2026-12-15 ----------
+# docs/manifest.webmanifest makes the site installable; docs/sw.js (from src/sw.js) is the service worker.
+# Every audio note, picture and PDF is listed with a short content hash: the page saves the files for offline
+# use (pictures always, audio / PDFs after "Download for offline") and the service worker drops a saved copy
+# whose hash no longer matches. So new days and redone pictures are picked up on their own; nothing to bump.
+def _h(path):
+    import hashlib
+    return hashlib.sha1(open(path, "rb").read()).hexdigest()[:10]
+
+
+def offline_files():
+    """{"pics": [[path, hash, bytes]], "audio": [...], "pdf": [...]} for every file the page can show or play."""
+    groups = {"pics": [], "audio": [], "pdf": []}
+    for full in sorted(glob.glob(os.path.join(DOCS, "pics", "**", "*.webp"), recursive=True)) + sorted(glob.glob(os.path.join(DOCS, "materials", "*.jpg"))):
+        groups["pics"].append(full)
+    groups["audio"] = sorted(glob.glob(os.path.join(AUDIO, "*.mp3")))
+    groups["pdf"] = sorted(glob.glob(os.path.join(DOCS, "materials", "*.pdf")))
+    return {k: [[os.path.relpath(f, DOCS).replace(os.sep, "/"), _h(f), os.path.getsize(f)] for f in v] for k, v in groups.items()}
+
+
+SHELL_FILES = ["manifest.webmanifest", "favicon.svg", "favicon.ico", "favicon-32.png", "icon-192.png", "icon-512.png", "apple-touch-icon.png"]
+
+
+def write_pwa():
+    import hashlib
+    manifest = {
+        "name": "Arabic Hub Lessons", "short_name": "Arabic Hub",
+        "description": "Gulf Arabic lessons with the teacher's voice notes, offline too.",
+        "id": "./", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait",
+        "background_color": "#eef3f2", "theme_color": "#2b2f6b", "lang": "en",
+        "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+                  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+                  {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}],
+        "shortcuts": [{"name": "Activity tracker", "url": "./#tracker"}, {"name": "Verbs & nouns", "url": "./#words"},
+                      {"name": "Quiz", "url": "./#quiz"}, {"name": "Offline & install", "url": "./#offline"}]}
+    open(os.path.join(DOCS, "manifest.webmanifest"), "w", encoding="utf-8").write(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n")
+    files = {p: h for g in offline_files().values() for p, h, _ in g}
+    tpl = open(os.path.join(ROOT, "src", "sw.js"), encoding="utf-8").read()
+    ver = hashlib.sha1((tpl + json.dumps(files, sort_keys=True) + "".join(_h(os.path.join(DOCS, f)) for f in SHELL_FILES)).encode()).hexdigest()[:10]
+    sw = (tpl.replace("__VERSION__", ver).replace("__SHELL__", json.dumps(SHELL_FILES))
+             .replace("__FILES__", json.dumps(files, separators=(",", ":"))))
+    open(os.path.join(DOCS, "sw.js"), "w", encoding="utf-8").write(sw)
+    print(f"PWA: sw.js version {ver}, {len(files)} offline files")
 
 
 if __name__ == "__main__":

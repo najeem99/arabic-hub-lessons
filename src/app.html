@@ -560,6 +560,24 @@ body.audio-only #day:not(.quizview) .pdf-link{display:none}
 .lesson-links{display:flex;gap:10px;flex-wrap:wrap}
 .mat .btns button{flex:1 1 auto;justify-content:center}
 .mat .btns .pri{background:var(--dc);border-color:var(--dc);color:#fff}
+/* ---------- 📲 Install & offline (#offline) ---------- */
+.off-card{display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow)}
+.off-card p{margin:0}
+.off-h{font-family:var(--f-display);font-weight:800;font-size:17px}
+.off-st{display:flex;align-items:center;gap:8px;font:600 13px var(--f-ui);color:var(--muted)}
+.off-st .dot{width:10px;height:10px;border-radius:50%;background:var(--coral)}.off-st .dot.on{background:var(--green)}
+.off-row{display:flex;align-items:center;gap:10px;min-width:0;padding:8px 0;border-top:1px solid var(--line)}
+.off-row .e{font-size:22px;flex:0 0 28px;text-align:center}
+.off-row .t{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.off-row b{font-size:15px}.off-row small{color:var(--muted);font-size:12.5px}
+.off-row .bar,.off-prog .bar{height:6px;border-radius:99px;background:var(--chip);overflow:hidden}.off-row .bar i,.off-prog .bar i{display:block;height:100%;background:var(--indigo);border-radius:99px;transition:width .3s}
+.off-row.done .bar i{background:var(--green)}
+.off-row .tbtn{flex:0 0 auto}
+.off-auto{flex:0 0 auto;font:600 12.5px var(--f-ui);color:var(--muted)}.off-row.done .off-auto{color:var(--green)}
+.off-prog{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.off-prog .bar{flex:1 1 100%;height:10px}.off-prog small{flex:1;color:var(--muted)}
+.off-acts{display:flex;flex-wrap:wrap;gap:8px}
+.off-big{min-height:48px;font-size:15px;padding:10px 16px;background:var(--indigo);color:#fff;border-color:var(--indigo);flex:1 1 auto;justify-content:center}
+.off-done{font:700 14px var(--f-ui);color:var(--green)}
 /* ---------- Activity tracker (#tracker): tick what you did for each lesson day ---------- */
 .tk-sum{display:flex;flex-direction:column;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow)}
 .tk-sum .big{font-family:var(--f-display);font-weight:800;font-size:20px}
@@ -785,6 +803,7 @@ table.sheet .usub{display:none}
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5zM4 20.5V5.5"/></symbol>
   <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></g></symbol>
   <symbol id="i-table" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M3.5 14.5h17M10 9.5v10"/></g></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></g></symbol>
   <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></g></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></g></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-8.3 14.1L2.5 21.5l5-1.2A9.5 9.5 0 1 0 12 2.5zm-4 8.2a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zm4 0a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zm4 0a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6z"/></symbol>
@@ -921,6 +940,7 @@ const MATS = __MATERIALS__;
 const VIDS = __VIDEOS__;
 const SHEETS = __SHEETS__;
 const VOCAB = __VOCAB__;
+const OFFLINE = __OFFLINE__;  // {pics|audio|pdf: [[path, hash, bytes]]} for offline saving (build.py)
 const NOTION_CLASS = "https://www.notion.so/3da403f939f28093bedccd24f25e0c0e";
 const HUES = ["--teal","--coral","--sand","--indigo","--green"];
 const $ = s => document.querySelector(s);
@@ -956,7 +976,7 @@ const totalCards = DAYS.reduce((n,d) => n + d.cards, 0), totalAud = DAYS.reduce(
 function renderStats(){
   const h = DAYS.reduce((n,d) => n + heardIn(d), 0), k = DAYS.reduce((n,d) => n + knownIn(d), 0);
   $("#stats").innerHTML = `<span class="stat">${DAYS.length} days</span><span class="stat">${totalCards} phrases</span>
-    <span class="stat">🎧 ${h}/${totalAud} voice notes heard</span><span class="stat">⭐ ${k} phrases known</span><button class="stat" type="button" data-tracker="1" style="color:inherit;font-family:inherit;cursor:pointer">✅ Tracker</button>${MATS.length ? `<button class="stat" type="button" data-mats="1" style="color:inherit;font-family:inherit;cursor:pointer">📄 ${MATS.length} PDFs · ▶ ${VIDS.length} videos</button>` : ""}${SHEET_SETS.map(k => `<button class="stat" type="button" data-sheets="${k}" style="color:inherit;font-family:inherit;cursor:pointer">${SETS[k].emoji} ${SETS[k].title}</button>`).join("")}${VOCAB.length ? `<button class="stat" type="button" data-words="1" style="color:inherit;font-family:inherit;cursor:pointer">🔤 Verbs & nouns</button>` : ""}`;
+    <span class="stat">🎧 ${h}/${totalAud} voice notes heard</span><span class="stat">⭐ ${k} phrases known</span><button class="stat" type="button" data-tracker="1" style="color:inherit;font-family:inherit;cursor:pointer">✅ Tracker</button>${MATS.length ? `<button class="stat" type="button" data-mats="1" style="color:inherit;font-family:inherit;cursor:pointer">📄 ${MATS.length} PDFs · ▶ ${VIDS.length} videos</button>` : ""}${SHEET_SETS.map(k => `<button class="stat" type="button" data-sheets="${k}" style="color:inherit;font-family:inherit;cursor:pointer">${SETS[k].emoji} ${SETS[k].title}</button>`).join("")}${VOCAB.length ? `<button class="stat" type="button" data-words="1" style="color:inherit;font-family:inherit;cursor:pointer">🔤 Verbs & nouns</button>` : ""}<button class="stat" type="button" data-offline="1" style="color:inherit;font-family:inherit;cursor:pointer">📲 Install & offline</button>`;
 }
 (function letters(){
   if (reduce) return;
@@ -1087,6 +1107,7 @@ const fromHash = () => { const m = location.hash.match(/^#day-(\d+)$/); return m
 addEventListener("hashchange", () => { if (location.hash === "#quiz") { if (mode !== "quiz") openQuizSetup(false); return; }
   if (location.hash === "#materials") { if (mode !== "materials") openMaterials(false); return; }
   if (location.hash === "#tracker") { if (mode !== "tracker") openTracker(false); return; }
+  if (location.hash === "#offline") { if (mode !== "offline") openOffline(false); return; }
   if (location.hash === "#words") { if (mode !== "words") openWords(false); return; }
   const hs = SHEET_SETS.find(k => SETS[k].hash === location.hash); if (hs) { if (mode !== "sheets" || shSet !== hs) openSheets(false, null, hs); return; }
   const n = fromHash(); if (n && (mode !== "day" || !cur || n !== cur.day)) go(n, false); });
@@ -1631,6 +1652,134 @@ document.addEventListener("click", e => {
   renderDrawer();
 });
 
+/* ---------- 📲 Offline & install (#offline), 2026-12-15 ----------
+   The site is an installable app (docs/manifest.webmanifest) with a service worker (src/sw.js -> docs/sw.js).
+   OFFLINE lists every picture, voice note and PDF with a content hash (build.py). Files are saved in the
+   "alh-media" cache as "<path>?v=<hash>"; the service worker answers from there, also with no internet.
+   Pictures are saved by themselves; voice notes and PDFs after "Download" (alh-offline = {audio:1, pdf:1}),
+   and then every new or changed file is saved by itself the next time the site opens online. */
+const OFF_G = {pics: {e: "🖼️", t: "Pictures", s: "scene + word pictures, PDF covers"}, audio: {e: "🎧", t: "Voice notes", s: "the teacher's notes"}, pdf: {e: "📄", t: "Course PDFs", s: "slides for the reader"}};
+const OFF_EXT = ["https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js", "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"];
+const offOK = "caches" in window && "serviceWorker" in navigator && window.isSecureContext && window.top === window;
+const offBase = new URL(".", location.href).href, offKey = ([p, h]) => offBase + p + "?v=" + h;
+let offWant = store.get("alh-offline"), offSaved = null, offJob = null, offInstall = null;
+const offMB = b => b >= 1e6 ? `${(b / 1e6).toFixed(b >= 1e8 ? 0 : 1)} MB` : `${Math.max(1, Math.round(b / 1e3))} KB`;
+const offSum = (g, only) => OFFLINE[g].filter(f => !only || only.has(offKey(f))).reduce((n, f) => n + f[2], 0);
+const offStandalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+async function offScan(){
+  if (!offOK) return null;
+  const c = await caches.open("alh-media"); offSaved = new Set((await c.keys()).map(r => r.url)); return offSaved;
+}
+/* Save the missing files of the given groups. onStep(done, total, bytesDone, bytesTotal) after each file. */
+async function offSync(groups, onStep){
+  if (!offOK || offJob) return 0;
+  const job = offJob = {stop: false};
+  try {
+    const c = await caches.open("alh-media"); await offScan();
+    const todo = groups.flatMap(g => OFFLINE[g]).filter(f => !offSaved.has(offKey(f)));
+    const total = todo.reduce((n, f) => n + f[2], 0); let done = 0, bytes = 0, saved = 0, failed = 0;
+    onStep?.(0, todo.length, 0, total);
+    const next = async () => { for (let f; (f = todo.shift()) && !job.stop;) {
+      try { const r = await fetch(offKey(f), {cache: "no-cache"}); if (!r.ok) throw new Error(r.status);
+        const b = await r.blob(); await c.put(offKey(f), new Response(b, {headers: {"Content-Type": r.headers.get("Content-Type") || b.type}}));
+        offSaved.add(offKey(f)); saved++; }
+      catch { failed++; }
+      done++; bytes += f[2]; onStep?.(done, done + todo.length, bytes, total); } };
+    await Promise.all([next(), next(), next()]);
+    if (groups.includes("pdf")) await Promise.all(OFF_EXT.map(u => fetch(u, {mode: "no-cors"}).catch(() => {})));  // pdf.js for the reader
+    job.failed = failed; return saved;
+  } finally { offJob = null; }
+}
+async function offRemove(){
+  if (offJob) offJob.stop = true;
+  await caches.delete("alh-media"); offWant = {}; store.set("alh-offline", offWant); offSaved = new Set();
+  toast("🗑️ Saved files removed. Pictures save again by themselves.");
+}
+function offRow(g){
+  const all = OFFLINE[g], n = offSaved ? all.filter(f => offSaved.has(offKey(f))).length : 0, full = n === all.length;
+  const btn = g === "pics" ? `<span class="off-auto">${full ? "✓ Saved" : "Saves by itself"}</span>`
+    : full ? `<span class="off-auto">✓ Saved</span>` : `<button class="tbtn" type="button" data-offget="${g}">⬇️ ${offWant[g] ? "Finish" : "Download"} · ${offMB(offSum(g) - offSum(g, offSaved))}</button>`;
+  return `<div class="off-row${full ? " done" : ""}"><span class="e" aria-hidden="true">${OFF_G[g].e}</span>
+    <span class="t"><b>${OFF_G[g].t}</b><small>${n} of ${all.length} saved · ${offMB(offSum(g))}${offWant[g] && !full ? " · new ones save by themselves" : ""}</small>
+    <span class="bar"><i style="width:${all.length ? n / all.length * 100 : 0}%"></i></span></span>${btn}</div>`;
+}
+async function offRender(){
+  const box = $("#offBox"); if (!box) return;
+  if (!offOK) { box.innerHTML = `<p class="mat-note">Offline saving works on the site itself (najeem99.github.io) in Chrome or Safari, not inside this preview.</p>`; return; }
+  await offScan();
+  const left = ["pics", "audio", "pdf"].reduce((n, g) => n + offSum(g) - offSum(g, offSaved), 0);
+  let est = ""; try { const s = await navigator.storage.estimate(); est = `Using ${offMB(s.usage || 0)} on this phone.`; } catch {}
+  box.innerHTML = `<div class="off-card">
+      <div class="off-st"><span class="dot ${navigator.onLine ? "on" : ""}"></span>${navigator.onLine ? "Online" : "📴 Offline: saved lessons still work"}</div>
+      ${["pics", "audio", "pdf"].map(offRow).join("")}
+      <div class="off-prog" id="offProg" hidden><span class="bar"><i></i></span><small></small><button class="tbtn" type="button" data-offstop="1">Stop</button></div>
+      <div class="off-acts">${left ? `<button class="tbtn off-big" type="button" data-offget="all">⬇️ Download everything · ${offMB(left)}</button>` : `<span class="off-done">✓ Everything is saved. Lessons work with no internet.</span>`}
+        ${offSaved.size ? `<button class="tbtn" type="button" data-offdel="1">🗑️ Remove saved files</button>` : ""}</div>
+      <p class="mat-note">${est} Wi-Fi is best for the big download. After a download, new days save by themselves whenever you open the site online. Voice notes you play are kept too.</p></div>`;
+  if (offJob && offLast) offProgress(...offLast);
+}
+function offInstallHtml(){
+  if (offStandalone()) return `<span class="off-done">✓ Installed. You are using it as an app.</span>`;
+  if (offInstall) return `<button class="tbtn off-big" type="button" data-offinst="1">📲 Install the app</button>`;
+  return /iphone|ipad|ipod/i.test(navigator.userAgent)
+    ? `<p>In Safari tap <b>Share</b> ⬆︎ then <b>Add to Home Screen</b>.</p>`
+    : `<p>In Chrome tap the menu <b>⋮</b> then <b>Install app</b> (or <b>Add to Home screen</b>).</p>`;
+}
+function openOffline(scroll){
+  stopAll(); mode = "offline"; renderTabs(cur ? cur.day : null);
+  const root = $("#day"); root.classList.remove("matview", "sheetview", "trackview", "wordview"); root.classList.add("quizview"); root.style.setProperty("--dc", "var(--indigo)");
+  if (location.hash !== "#offline") history.replaceState(null, "", "#offline");
+  root.innerHTML = `
+    <div class="qhero"><span class="eyebrow" style="color:var(--indigo);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700">App · Offline</span>
+      <h2>📲 Install & use offline</h2><p>Put the site on your home screen like an app, and save the voice notes, pictures and PDFs so you can learn with no internet.</p>
+      <span class="ta" lang="ta" style="font-family:var(--f-ta);color:var(--muted);font-size:13px">இணையம் இல்லாமலும் படிக்கலாம்</span></div>
+    <div class="off-card"><b class="off-h">1 · Install</b><div id="offInst">${offInstallHtml()}</div></div>
+    <div><b class="off-h" style="display:block;margin:0 0 8px">2 · Save for offline</b><div id="offBox"><p class="mat-note">Checking what is saved…</p></div></div>`;
+  renderDrawer(); offRender();
+  if (scroll) window.scrollTo({top: $(".daybar").offsetTop, behavior: reduce ? "auto" : "smooth"});
+}
+let offLast = null;
+function offProgress(done, total, bytes, all){
+  offLast = [done, total, bytes, all]; const p = $("#offProg"); if (!p) return; p.hidden = false;
+  p.querySelector("i").style.width = `${total ? done / total * 100 : 100}%`;
+  p.querySelector("small").textContent = `Saving ${done} of ${total} files · ${offMB(bytes)} of ${offMB(all)}`;
+}
+async function offGet(groups){
+  if (!navigator.onLine) { toast("📴 No internet right now. Try again when you are online."); return; }
+  groups.forEach(g => offWant[g] = 1); store.set("alh-offline", offWant);
+  try { await navigator.storage?.persist?.(); } catch {}
+  const n = await offSync(["pics", ...groups], offProgress);
+  await offRender();
+  const left = ["pics", ...groups].some(g => OFFLINE[g].some(f => !offSaved.has(offKey(f))));
+  toast(left ? `Saved ${n} files. Some are still missing: tap Download again.` : `<span class="ar">مَبْرُوكْ!</span> Saved for offline 🎉`);
+}
+document.addEventListener("click", e => {
+  if (e.target.closest("[data-offline]")) { e.preventDefault(); drawerOpen(false); openOffline(true); return; }
+  if (mode !== "offline") return;
+  const g = e.target.closest("[data-offget]"); if (g) { if (!offJob) offGet(g.dataset.offget === "all" ? ["audio", "pdf"] : [g.dataset.offget]); return; }
+  if (e.target.closest("[data-offstop]")) { if (offJob) offJob.stop = true; return; }
+  if (e.target.closest("[data-offdel]")) { offRemove().then(offRender); return; }
+  if (e.target.closest("[data-offinst]") && offInstall) { offInstall.prompt(); offInstall.userChoice.finally(() => { offInstall = null; const b = $("#offInst"); if (b) b.innerHTML = offInstallHtml(); }); }
+});
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); offInstall = e; const b = $("#offInst"); if (b) b.innerHTML = offInstallHtml(); });
+addEventListener("appinstalled", () => { offInstall = null; toast("📲 Installed. Open Arabic Hub from your home screen."); const b = $("#offInst"); if (b) b.innerHTML = offInstallHtml(); });
+addEventListener("offline", () => { toast("📴 Offline · saved lessons still work"); if (mode === "offline") offRender(); });
+addEventListener("online", () => { if (mode === "offline") offRender(); offAuto(); });
+/* On every visit online: save new pictures, and new voice notes / PDFs if they were downloaded before. */
+async function offAuto(){
+  if (!offOK || !navigator.onLine || offJob) return;
+  const groups = ["pics", ...["audio", "pdf"].filter(g => offWant[g])];
+  const before = new Set(await offScan() || []);
+  const n = await offSync(groups, mode === "offline" ? offProgress : null);
+  if (mode === "offline") offRender();
+  const big = groups.length > 1 && n && groups.slice(1).some(g => OFFLINE[g].some(f => !before.has(offKey(f))));
+  if (big) toast(`⬇️ Saved ${n} new file${n > 1 ? "s" : ""} for offline`);
+}
+if (offOK) {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+  addEventListener("load", () => setTimeout(offAuto, 4000));
+}
+
 /* ---------- Verbs & nouns: every verb and noun in the lessons (data/vocab.json; build.py adds days, first phrase, word clip) ---------- */
 const WK = {v: {title: "Verbs", ar: "أَفْعَالْ", ta: "வினைச்சொற்கள்"}, n: {title: "Nouns", ar: "أَسْمَاءْ", ta: "பெயர்ச்சொற்கள்"}, a: {title: "Describing words", ar: "صِفَاتْ", ta: "பெயரடைகள்"}};
 const WHUES = ["var(--coral)", "var(--teal)", "var(--indigo)", "var(--sand)", "var(--green)"];
@@ -1945,12 +2094,12 @@ function drawerOpen(on){
 }
 const drFold = new Set();  // Cheat sheets / On the go lists in the menu: closed until opened
 function renderDrawer(){
-  const quiz = mode === "quiz", mats = mode === "materials", shs = mode === "sheets", trk = mode === "tracker", wds = mode === "words";
-  $("#mcur").innerHTML = wds ? `<b>Verbs & nouns</b><small>${VOCAB.length} words</small>` : trk ? `<b>Tracker</b><small>What you did each day</small>` : quiz ? `<b>Quiz</b><small>Pick days · score</small>` : mats ? `<b>Materials</b><small>PDFs & videos</small>` : shs ? `<b>${SETS[shSet].title}</b><small>${SETS[shSet].sub}</small>` : `<b>Day ${cur.day}</b><small>${esc(cur.title)}</small>`;
+  const quiz = mode === "quiz", mats = mode === "materials", shs = mode === "sheets", trk = mode === "tracker", wds = mode === "words", off = mode === "offline";
+  $("#mcur").innerHTML = off ? `<b>Install & offline</b><small>Learn with no internet</small>` : wds ? `<b>Verbs & nouns</b><small>${VOCAB.length} words</small>` : trk ? `<b>Tracker</b><small>What you did each day</small>` : quiz ? `<b>Quiz</b><small>Pick days · score</small>` : mats ? `<b>Materials</b><small>PDFs & videos</small>` : shs ? `<b>${SETS[shSet].title}</b><small>${SETS[shSet].sub}</small>` : `<b>Day ${cur.day}</b><small>${esc(cur.title)}</small>`;
   $("#drQuizMode").setAttribute("aria-pressed", document.body.classList.contains("quiz"));
   $("#drOpen").setAttribute("aria-pressed", $("#openBtn")?.getAttribute("aria-pressed") === "true");
-  $("#drSecTitle").textContent = wds ? `Verbs & nouns · ${WK[wKind].title}` : trk ? "Tracker" : quiz ? "Quiz" : mats ? "Materials" : shs ? SETS[shSet].title : `Day ${cur.day} · sections`;
-  $("#drSections").innerHTML = wds ? wGroups(wKind).map((g, i) => `<button class="dr-link sec" type="button" data-wgo="${esc(g.replace(/\W+/g, "-"))}" style="--dc:${WHUES[i % WHUES.length]}"><span class="n">${i+1}</span><span class="t"><b>${esc(g)}</b><small>${VOCAB.filter(e => e.k === wKind && e.g === g).length} ${WK[wKind].title.toLowerCase()}</small></span></button>`).join("")
+  $("#drSecTitle").textContent = off ? "Install & offline" : wds ? `Verbs & nouns · ${WK[wKind].title}` : trk ? "Tracker" : quiz ? "Quiz" : mats ? "Materials" : shs ? SETS[shSet].title : `Day ${cur.day} · sections`;
+  $("#drSections").innerHTML = off ? `<button class="dr-link sec" type="button" data-offline="1"><span class="n">📲</span><span class="t"><b>Install & offline</b><small>Save audio, pictures, PDFs</small></span></button>` : wds ? wGroups(wKind).map((g, i) => `<button class="dr-link sec" type="button" data-wgo="${esc(g.replace(/\W+/g, "-"))}" style="--dc:${WHUES[i % WHUES.length]}"><span class="n">${i+1}</span><span class="t"><b>${esc(g)}</b><small>${VOCAB.filter(e => e.k === wKind && e.g === g).length} ${WK[wKind].title.toLowerCase()}</small></span></button>`).join("")
     : trk ? DAYS_NEWEST().map(d => `<button class="dr-link sec" type="button" data-drtk="${d.day}" style="--dc:${dayColor(d)}"><span class="n">${tkFull(d) ? "✓" : d.day}</span><span class="t"><b>Day ${d.day}</b><small>${tkDone(d)}/${tkItems(d).length} ticked</small></span></button>`).join("")
     : quiz ? `<button class="dr-link sec" type="button" data-drq="1"><span class="n">🎯</span><span class="t"><b>Quiz setup</b><small>Choose days and start</small></span></button>`
     : shs ? setSheets(shSet).map((s, i) => `<button class="dr-link sec" type="button" data-sheet="${esc(s.id)}" style="--dc:${shColor(s)}"><span class="n">${i+1}</span><span class="t"><b>${esc(s.title)}</b><small>${esc(s.group)} · ${s.rows.length} rows</small></span>${s.ar ? `<span class="ar" lang="ar">${esc(s.ar.split(" ")[0])}</span>` : ""}</button>`).join("")
@@ -1960,14 +2109,15 @@ function renderDrawer(){
       + `<button class="dr-link sec" type="button" data-drq="day"><span class="n">🎯</span><span class="t"><b>Quiz this day</b><small>10 random questions</small></span></button>`;
   $("#drDays").innerHTML = DAYS_NEWEST().map(d => `<button class="dr-link" type="button" data-drd="${d.day}" aria-current="${mode === "day" && cur.day === d.day}" style="--dc:${dayColor(d)}">${icon(d.icon)}
       <span class="t"><b>Day ${d.day}</b><small>${esc(d.title)}</small></span><span class="pc">🎧${heardIn(d)}/${d.audios.length}</span></button>`).join("") +
-    `<p class="dr-more">Tracker · Quiz · Words · Materials · Sheets</p>` +
+    `<p class="dr-more">Tracker · Quiz · Words · Materials · Sheets · Offline</p>` +
     `<button class="dr-link" type="button" data-tracker="1" aria-current="${trk}" style="--dc:var(--green)">${icon("calendar")}<span class="t"><b>Activity tracker</b><small>${DAYS.filter(tkFull).length}/${DAYS.length} days done</small></span></button>` +
     `<button class="dr-link" type="button" data-drq="1" aria-current="${quiz}" style="--dc:var(--coral)">${icon("target")}<span class="t"><b>Quiz</b><small>Pick one or more days</small></span></button>` +
     (VOCAB.length ? `<button class="dr-link" type="button" data-words="1" aria-current="${wds}" style="--dc:var(--indigo)">${icon("book")}<span class="t"><b>Verbs & nouns</b><small>${VOCAB.filter(e => e.k === "v").length} verbs · ${VOCAB.filter(e => e.k === "n").length} nouns · ${VOCAB.filter(e => e.k === "a").length} describing</small></span></button>` : "") +
     (MATS.length ? `<button class="dr-link" type="button" data-drm="1" aria-current="${mats}" style="--dc:var(--teal)">${icon("file")}<span class="t"><b>Materials</b><small>${MATS.length} PDFs · ${VIDS.length} videos</small></span></button>` : "") +
     SHEET_SETS.map(k => `<div class="dr-fold${drFold.has(k) ? " open" : ""}"><div class="dr-frow"><button class="dr-link" type="button" data-sheets="${k}" aria-current="${shs && shSet === k}" style="--dc:${SETS[k].color}">${icon(SETS[k].icon)}<span class="t"><b>${SETS[k].title}</b><small>${SETS[k].sub} · ${setSheets(k).length} sheets</small></span></button>
       <button class="dr-chev" type="button" data-drfold="${k}" aria-expanded="${drFold.has(k)}" aria-label="Show the ${SETS[k].title} list">›</button></div>
-      <div class="dr-flist" ${drFold.has(k) ? "" : "hidden"}>${setSheets(k).map(s => `<button class="dr-link sec" type="button" data-sheet="${esc(s.id)}" style="--dc:${shColor(s)}"><span class="t"><b>${esc(s.title)}</b><small>${esc(s.group)}</small></span></button>`).join("")}</div></div>`).join("");
+      <div class="dr-flist" ${drFold.has(k) ? "" : "hidden"}>${setSheets(k).map(s => `<button class="dr-link sec" type="button" data-sheet="${esc(s.id)}" style="--dc:${shColor(s)}"><span class="t"><b>${esc(s.title)}</b><small>${esc(s.group)}</small></span></button>`).join("")}</div></div>`).join("") +
+    `<button class="dr-link" type="button" data-offline="1" aria-current="${off}" style="--dc:var(--indigo)">${icon("download")}<span class="t"><b>Install & offline</b><small>Learn with no internet</small></span></button>`;
   drawerSync();
 }
 function drawerSync(){
@@ -2180,6 +2330,7 @@ go(DAYS.some(d => d.day === startDay) ? startDay : DAYS[DAYS.length-1].day, fals
 if (location.hash === "#quiz") openQuizSetup(false);
 if (location.hash === "#materials") openMaterials(false);
 if (location.hash === "#tracker") openTracker(false);
+if (location.hash === "#offline") openOffline(false);
 if (location.hash === "#words") openWords(false);
 { const hs = SHEET_SETS.find(k => SETS[k].hash === location.hash); if (hs) openSheets(false, null, hs); }
 </script>

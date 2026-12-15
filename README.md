@@ -17,6 +17,7 @@ Every lesson day becomes a tab with:
 - **Cheat sheets** (essentials: pronouns, possessive endings, and the tense charts from the live-class PPTs: past, present, future, past continuous, with their practice keys and a past · present · future table) and **On the go** (everyday phrases, numbers, days and time, directions, greetings, plurals): tables with Arabic + harakat, transliteration, English and Tamil, Gulf word first. Every sheet starts collapsed; tap to open, or Open all. Filter by topic, jump to the source PDF page, or hide the Arabic to test yourself. The side menu sections and the sheet lists fold too.
 - **🔤 Verbs & nouns** (`#words`): every verb (83) and noun (245) from the lessons in one searchable list, Gulf word first with the lesson's formal word under it, transliteration (English + Tamil letters), English + Tamil meaning, the forms seen in the lessons, a memory trick, the days it appears on, an example phrase (tap to jump to it) and ▶ the teacher saying the word. Toggle Verbs / Nouns, order by topic or newest day, hide the Arabic to test yourself. Data: `data/vocab.json`.
 - **Activity tracker** (`#tracker`): for each lesson day, tick what you did (🎧 listened, 📖 learned, 🗣️ said out loud, 🔖 activity, 🎯 quiz, 🔁 revised). The date of each tick is kept; filter All / Still to do / Done. Saved in the browser (`alh-track`).
+- **📲 Install & offline** (`#offline`): install the site as an app (web manifest + service worker) and save every voice note, picture and PDF on the phone, with a progress bar, so lessons work with no internet. Pictures save by themselves; after one download, new days' notes and PDFs save by themselves when the site opens online. `scripts/build.py` writes `docs/sw.js` (from `src/sw.js`) and `docs/manifest.webmanifest`; nothing to bump by hand.
 - star ☆ "I know this", listened ✓ progress, light / dark theme, phone side menu
 
 Days 3–30 are included (Day 2 had no text; Day 11 was a revision class; Day 21 has not been shared yet).
@@ -34,6 +35,8 @@ data/clips.json         where the teacher says each phrase (made by scripts/matc
 data/whatsapp.json      each phrase's original WhatsApp text (made by scripts/whatsapp_source.py)
 data/transcripts/       speech-recognition output per voice note (made by scripts/transcribe.py)
 docs/index.html         the built site (served by GitHub Pages)
+src/sw.js               offline service worker template -> docs/sw.js (build.py adds the version + file hashes)
+docs/manifest.webmanifest  install manifest (written by build.py)
 docs/audio/             compressed voice notes (mono 48 kbps MP3)
 docs/materials/         course PDFs + first-page covers (listed in data/materials.json)
 data/videos.json        training videos (YouTube ids, matched to days)
