@@ -71,6 +71,9 @@ def prepare(path):
         for s in secs:
             for it in s["items"]:
                 assert it.get("w"), f"Day {d['day']}: missing word-by-word for {it.get('ar')}"
+            if s.get("poster") and not os.path.exists(os.path.join(ROOT, "docs", "pics", "posters", s["poster"])):
+                print("WARNING missing poster in docs/pics/posters:", s["poster"])
+                del s["poster"]
         for f in b.get("intro", []):
             n += 1
             used.append(f)

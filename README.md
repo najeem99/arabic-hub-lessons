@@ -20,7 +20,7 @@ Every lesson day becomes a tab with:
 - **📲 Install & offline** (`#offline`): install the site as an app (web manifest + service worker) and save every voice note, picture and PDF on the phone, with a progress bar, so lessons work with no internet. Pictures save by themselves; after one download, new days' notes and PDFs save by themselves when the site opens online. `scripts/build.py` writes `docs/sw.js` (from `src/sw.js`) and `docs/manifest.webmanifest`; nothing to bump by hand.
 - star ☆ "I know this", listened ✓ progress, light / dark theme, phone side menu
 
-Days 3–30 are included (Day 2 had no text; Day 11 was a revision class; Day 21 has not been shared yet).
+Days 3–32 are included (Day 2 had no text; Day 11 was a revision class; Day 21 has not been shared yet).
 
 The end of the side menu shows **Last updated · <date, time> (UAE time)**: the moment `scripts/build.py` ran, in Asia/Dubai time. If the live page shows the new stamp, the deploy went through.
 

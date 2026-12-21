@@ -4,6 +4,236 @@
  "rule": "Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
  "phrases": [
   {
+   "key": "32.0.1.0",
+   "file": "d32-0-1-0.webp",
+   "day": 32,
+   "ar": "أَقْدَرْ أَتْكَلَّمْ عَرَبِي",
+   "ten": "Agdar atkallam 'arabi",
+   "en": "I can speak Arabic",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"I can speak Arabic\" (Gulf Arabic: Agdar atkallam 'arabi). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "32.0.1.1",
+   "file": "d32-0-1-1.webp",
+   "day": 32,
+   "ar": "أَقْدَرْ أَتْحَمَّلْ الْمَسْؤُولِيَّة",
+   "ten": "Agdar at-hammal al-mas'ūliyya",
+   "en": "I can take responsibility",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"I can take responsibility\" (Gulf Arabic: Agdar at-hammal al-mas'ūliyya). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "32.0.1.2",
+   "file": "d32-0-1-2.webp",
+   "day": 32,
+   "ar": "أَقْدَرْ أَسُوقْ السَّيَّارَة بْسُرْعَة",
+   "ten": "Agdar asūg is-sayyāra b-sur'a",
+   "en": "I can drive the car fast",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"I can drive the car fast\" (Gulf Arabic: Agdar asūg is-sayyāra b-sur'a). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "32.0.1.3",
+   "file": "d32-0-1-3.webp",
+   "day": 32,
+   "ar": "أَقْدَرْ أَوَدِّي الْأَمْتِعَة بَاجِرْ",
+   "ten": "Agdar awaddi al-amti'a bāchir",
+   "en": "I can bring the luggage tomorrow",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"I can bring the luggage tomorrow\" (Gulf Arabic: Agdar awaddi al-amti'a bāchir). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "32.0.2.0",
+   "file": "d32-0-2-0.webp",
+   "day": 32,
+   "ar": "مَا أَقْدَرْ أَخَلِّصْ الْمَشْرُوعْ خِلَالْ شَهْرَيْنْ",
+   "ten": "Ma agdar akhallis al-mashrū' khilāl shahrēn",
+   "en": "I can't finish the project within two months",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"I can't finish the project within two months\" (Gulf Arabic: Ma agdar akhallis al-mashrū' khilāl shahrēn). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "32.0.2.1",
+   "file": "d32-0-2-1.webp",
+   "day": 32,
+   "ar": "مَا أَقْدَرْ أَيِي بُكْرَة",
+   "ten": "Ma agdar ayi bukra",
+   "en": "I can't come tomorrow",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"I can't come tomorrow\" (Gulf Arabic: Ma agdar ayi bukra). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "32.0.2.2",
+   "file": "d32-0-2-2.webp",
+   "day": 32,
+   "ar": "مَا أَقْدَرْ أَسَامْحَكْ",
+   "ten": "Ma agdar asāmhak",
+   "en": "I can't forgive you",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"I can't forgive you\" (Gulf Arabic: Ma agdar asāmhak). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "32.0.2.3",
+   "file": "d32-0-2-3.webp",
+   "day": 32,
+   "ar": "مَا أَقْدَرْ أَشْتَغِلْ هْنِي عَشَانْ رَاتِبْ مَا فِي زِيَادَة",
+   "ten": "Ma agdar ashtaghil hni 'ashān rātib mā fī ziyāda",
+   "en": "I can't work here because there is no increase in salary",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"I can't work here because there is no increase in salary\" (Gulf Arabic: Ma agdar ashtaghil hni 'ashān rātib mā fī ziyāda). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "32.0.2.4",
+   "file": "d32-0-2-4.webp",
+   "day": 32,
+   "ar": "هْنِي",
+   "ten": "Hni",
+   "en": "Here",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"Here\" (Gulf Arabic: Hni). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "32.0.2.5",
+   "file": "d32-0-2-5.webp",
+   "day": 32,
+   "ar": "هْنَاكْ",
+   "ten": "Hnāk",
+   "en": "There",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"There\" (Gulf Arabic: Hnāk). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "32.0.2.6",
+   "file": "d32-0-2-6.webp",
+   "day": 32,
+   "ar": "مَا أَقْدَرْ أَشْتَغِلْ بِدُونْ تَرْقِيَة",
+   "ten": "Ma agdar ashtaghil bidūn tarqiya",
+   "en": "I can't work without a promotion",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"I can't work without a promotion\" (Gulf Arabic: Ma agdar ashtaghil bidūn tarqiya). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "32.0.2.7",
+   "file": "d32-0-2-7.webp",
+   "day": 32,
+   "ar": "مَا أَقْدَرْ أَنْسَاكْ",
+   "ten": "Ma agdar ansāk",
+   "en": "I can't forget you",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"I can't forget you\" (Gulf Arabic: Ma agdar ansāk). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "32.0.2.8",
+   "file": "d32-0-2-8.webp",
+   "day": 32,
+   "ar": "مَا أَقْدَرْ أَرْجَعْ مِنَ الشُّغُلْ قَبْلَ الْمَسَا",
+   "ten": "Ma agdar arja' min ish-shughul gabl il-masa",
+   "en": "I can't get back from work before evening",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: I can · أَقْدَرْ / I can't · مَا أَقْدَرْ): the speaker says \"I can't get back from work before evening\" (Gulf Arabic: Ma agdar arja' min ish-shughul gabl il-masa). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "31.0.0.0",
+   "file": "d31-0-0-0.webp",
+   "day": 31,
+   "ar": "خَلِّينِي وِيَّاكْ",
+   "ten": "Khallīni wiyyāk",
+   "en": "Let me be with you",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Let me · خَلِّينِي): the speaker says \"Let me be with you\" (Gulf Arabic: Khallīni wiyyāk). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "31.0.0.1",
+   "file": "d31-0-0-1.webp",
+   "day": 31,
+   "ar": "خَلِّيهْ بَعْدِينْ",
+   "ten": "Khallīh ba'dēn",
+   "en": "Let it be later",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Let me · خَلِّينِي): the speaker says \"Let it be later\" (Gulf Arabic: Khallīh ba'dēn). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "31.0.0.2",
+   "file": "d31-0-0-2.webp",
+   "day": 31,
+   "ar": "خَلِّينِي أَشُوفْ الْمِلَفّْ",
+   "ten": "Khallīni ashūf al-milaff",
+   "en": "Let me check the file",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Let me · خَلِّينِي): the speaker says \"Let me check the file\" (Gulf Arabic: Khallīni ashūf al-milaff). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "31.0.0.3",
+   "file": "d31-0-0-3.webp",
+   "day": 31,
+   "ar": "خَلْنَا نِطْلُبْ عِيشْ مَنْدِي",
+   "ten": "Khallna niṭlub 'eish mandi",
+   "en": "Let's order Mandi rice",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Let me · خَلِّينِي): the speaker says \"Let's order Mandi rice\" (Gulf Arabic: Khallna niṭlub 'eish mandi). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "31.0.0.4",
+   "file": "d31-0-0-4.webp",
+   "day": 31,
+   "ar": "خَلِّينِي أَتْكَلَّمْ وِيَّا مُدِيرْ وْبَعْدِينْ أَنَا أَخْبِرَكْ",
+   "ten": "Khallīni atkallam wiyya mudīr w ba'dēn ana akhbirak",
+   "en": "Let me talk to the manager and then I'll inform you",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Let me · خَلِّينِي): the speaker says \"Let me talk to the manager and then I'll inform you\" (Gulf Arabic: Khallīni atkallam wiyya mudīr w ba'dēn ana akhbirak). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "31.0.0.5",
+   "file": "d31-0-0-5.webp",
+   "day": 31,
+   "ar": "خَلِّينِي أَوْصَلْ مِنْ هْنَاكْ",
+   "ten": "Khallīni awṣal min hnāk",
+   "en": "Let me reach from there",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Let me · خَلِّينِي): the speaker says \"Let me reach from there\" (Gulf Arabic: Khallīni awṣal min hnāk). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "31.0.0.6",
+   "file": "d31-0-0-6.webp",
+   "day": 31,
+   "ar": "خَلِّي وِيَّاكْ",
+   "ten": "Khalli wiyyāk",
+   "en": "Keep it with you",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Let me · خَلِّينِي): the speaker says \"Keep it with you\" (Gulf Arabic: Khalli wiyyāk). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "31.0.0.7",
+   "file": "d31-0-0-7.webp",
+   "day": 31,
+   "ar": "خَلِّي وَلِّي",
+   "ten": "Khalli walli",
+   "en": "Let him go",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Let me · خَلِّينِي): the speaker says \"Let him go\" (Gulf Arabic: Khalli walli). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "31.0.0.8",
+   "file": "d31-0-0-8.webp",
+   "day": 31,
+   "ar": "خَلِّيهْ يْوَقِّعْ عَلَى الْاِتِّفَاقْ",
+   "ten": "Khallīh ywaqqi' 'alal-ittifāq",
+   "en": "Let him sign the agreement",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Let me · خَلِّينِي): the speaker says \"Let him sign the agreement\" (Gulf Arabic: Khallīh ywaqqi' 'alal-ittifāq). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
+   "key": "31.0.0.9",
+   "file": "d31-0-0-9.webp",
+   "day": 31,
+   "ar": "خَلِّيهْ يِتْكَلَّمْ وِيَّا الْكَفِيلْ عَنْ جَوَازْ السَّفَرْ",
+   "ten": "Khallīh yitkallam wiyya il-kafīl 'an jawāz is-safar",
+   "en": "Let him talk to the sponsor about the passport",
+   "prompt": "Create an image. Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). SCENE (lesson: Let me · خَلِّينِي): the speaker says \"Let him talk to the sponsor about the passport\" (Gulf Arabic: Khallīh yitkallam wiyya il-kafīl 'an jawāz is-safar). Act this line out in an everyday Gulf situation. Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture.",
+   "done": false
+  },
+  {
    "key": "30.0.0.0",
    "file": "d30-0-0-0.webp",
    "day": 30,
@@ -5375,6 +5605,64 @@
   }
  ],
  "sheets": [
+  {
+   "keys": [
+    "32.0.1.0",
+    "32.0.1.1",
+    "32.0.1.2",
+    "32.0.1.3"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"I can speak Arabic\" (Gulf Arabic: Agdar atkallam 'arabi). PANEL 2: the speaker says \"I can take responsibility\" (Gulf Arabic: Agdar at-hammal al-mas'ūliyya). PANEL 3: the speaker says \"I can drive the car fast\" (Gulf Arabic: Agdar asūg is-sayyāra b-sur'a). PANEL 4: the speaker says \"I can bring the luggage tomorrow\" (Gulf Arabic: Agdar awaddi al-amti'a bāchir). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "32.0.2.0",
+    "32.0.2.1",
+    "32.0.2.2",
+    "32.0.2.3"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"I can't finish the project within two months\" (Gulf Arabic: Ma agdar akhallis al-mashrū' khilāl shahrēn). PANEL 2: the speaker says \"I can't come tomorrow\" (Gulf Arabic: Ma agdar ayi bukra). PANEL 3: the speaker says \"I can't forgive you\" (Gulf Arabic: Ma agdar asāmhak). PANEL 4: the speaker says \"I can't work here because there is no increase in salary\" (Gulf Arabic: Ma agdar ashtaghil hni 'ashān rātib mā fī ziyāda). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "32.0.2.4",
+    "32.0.2.5",
+    "32.0.2.6",
+    "32.0.2.7"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"Here\" (Gulf Arabic: Hni). PANEL 2: the speaker says \"There\" (Gulf Arabic: Hnāk). PANEL 3: the speaker says \"I can't work without a promotion\" (Gulf Arabic: Ma agdar ashtaghil bidūn tarqiya). PANEL 4: the speaker says \"I can't forget you\" (Gulf Arabic: Ma agdar ansāk). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "32.0.2.8"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 1 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"I can't get back from work before evening\" (Gulf Arabic: Ma agdar arja' min ish-shughul gabl il-masa). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "31.0.0.0",
+    "31.0.0.1",
+    "31.0.0.2",
+    "31.0.0.3"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"Let me be with you\" (Gulf Arabic: Khallīni wiyyāk). PANEL 2: the speaker says \"Let it be later\" (Gulf Arabic: Khallīh ba'dēn). PANEL 3: the speaker says \"Let me check the file\" (Gulf Arabic: Khallīni ashūf al-milaff). PANEL 4: the speaker says \"Let's order Mandi rice\" (Gulf Arabic: Khallna niṭlub 'eish mandi). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "31.0.0.4",
+    "31.0.0.5",
+    "31.0.0.6",
+    "31.0.0.7"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 4 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"Let me talk to the manager and then I'll inform you\" (Gulf Arabic: Khallīni atkallam wiyya mudīr w ba'dēn ana akhbirak). PANEL 2: the speaker says \"Let me reach from there\" (Gulf Arabic: Khallīni awṣal min hnāk). PANEL 3: the speaker says \"Keep it with you\" (Gulf Arabic: Khalli wiyyāk). PANEL 4: the speaker says \"Let him go\" (Gulf Arabic: Khalli walli). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
+  {
+   "keys": [
+    "31.0.0.8",
+    "31.0.0.9"
+   ],
+   "prompt": "Create one square image split into a 2x2 grid of 2 separate equal panels with thin white gutters (top-left, top-right, bottom-left, bottom-right). Flat vector cartoon illustration, square 1:1. Soft rounded shapes, clean dark outlines, warm palette of sand, teal, coral and cream, simple background with a light hint of a modern UAE setting (villa, office, café, car or street as the scene needs). Friendly faces, big clear gestures, like a children's language book. Recurring characters, always drawn the same way: SAEED, young Emirati man, white kandura and white ghutra, short black beard; MARIAM, Emirati woman, black abaya and dark-blue shayla, kind smile; RAVI, South Indian man learning Arabic, glasses, light-blue shirt, dark trousers. Use one or two of them, as the line needs (MARIAM when the line is said to or by a woman). PANEL 1: the speaker says \"Let him sign the agreement\" (Gulf Arabic: Khallīh ywaqqi' 'alal-ittifāq). PANEL 2: the speaker says \"Let him talk to the sponsor about the passport\" (Gulf Arabic: Khallīh yitkallam wiyya il-kafīl 'an jawāz is-safar). Show the meaning only through the action, gestures and faces. One character is clearly the speaker, with an EMPTY speech bubble. Absolutely no text, letters, numbers or words anywhere in the picture."
+  },
   {
    "keys": [
     "30.0.0.0",

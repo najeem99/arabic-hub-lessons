@@ -148,6 +148,9 @@ section.collapsed .sec-head{border-bottom-style:dashed;opacity:.85}
 .sec-head .cnt{font:600 12px var(--f-ui);color:var(--muted);display:none}
 section.collapsed .sec-head .cnt{display:block}
 .note{background:var(--teal-soft);border-radius:12px;padding:10px 14px;font-size:14px}
+.poster{display:block;margin:8px auto 4px;max-width:340px;border-radius:14px;overflow:hidden;border:1.5px solid var(--line);background:var(--surface-2);text-decoration:none;color:var(--muted)}
+.poster img{display:block;width:100%;height:auto}
+.poster span{display:block;padding:6px 10px;font-size:12.5px;text-align:center}
 .note .ta{font-family:var(--f-ta);display:block;color:var(--muted);font-size:13px;margin-top:2px}
 .cards{display:flex;flex-direction:column;gap:12px}
 .cards.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
@@ -514,7 +517,7 @@ body.no-pics .scene{display:none}
 body.audio-only #day:not(.quizview) .ao-note{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
   background:linear-gradient(135deg,var(--sand-soft),var(--coral-soft));border:1px solid color-mix(in srgb,var(--sand) 40%,var(--line));border-radius:14px;padding:10px 14px;font-size:14px}
 .ao-note .ta{font-family:var(--f-ta);color:var(--muted);font-size:13px;display:block}
-body.audio-only #day:not(.quizview) :is(.card,.note,.legend,.guide,.keys,.activity,.qbtn,#quizBtn,#openBtn,#dayQuizBtn,.meter .m:nth-child(2)){display:none}
+body.audio-only #day:not(.quizview) :is(.card,.note,.poster,.legend,.guide,.keys,.activity,.qbtn,#quizBtn,#openBtn,#dayQuizBtn,.meter .m:nth-child(2)){display:none}
 body.audio-only #day:not(.quizview) .dhead .ta,body.audio-only #day:not(.quizview) .sec-head .ta{display:none}
 body.audio-only #day:not(.quizview) section:not(:has(.audio)){display:none}
 body.audio-only .dr-sec .sec small{visibility:hidden}
@@ -1078,8 +1081,9 @@ function renderDay(d){
     ${d.sections.map((s, si) => `<section id="sec-${si}"${folded[`${d.day}-${si}`] ? ' class="collapsed"' : ""}>
       <div class="sec-head" role="button" tabindex="0" data-fold="${si}" aria-expanded="${!folded[`${d.day}-${si}`]}"><div class="row"><h3>${esc(s.title)}</h3>${s.ar ? `<span class="ar" lang="ar">${fmt(s.ar)}</span>` : ""}<span class="chev" aria-hidden="true">▾</span></div>${s.ta ? `<span class="ta" lang="ta">${esc(s.ta)}</span>` : ""}
         <span class="cnt">${s.items.filter(i => !i.audio).length} phrases${s.items.some(i => i.audio) ? ` · 🎧 ${s.items.filter(i => i.audio).length}` : ""} · tap to open</span></div>
-      ${s.note ? `<div class="note">${esc(s.note.en)}${s.note.ta ? `<span class="ta" lang="ta">${esc(s.note.ta)}</span>` : ""}</div>` : ""}
+      ${s.note ? `<div class="note">${esc(typeof s.note === "string" ? s.note : s.note.en)}${s.note.ta ? `<span class="ta" lang="ta">${esc(s.note.ta)}</span>` : ""}</div>` : ""}
       <div class="cards${s.grid ? " grid" : ""}">${s.items.map(card).join("")}</div>
+      ${s.poster ? `<a class="poster" href="pics/posters/${esc(s.poster)}" target="_blank" rel="noopener" aria-label="Teacher's poster, open full size"><img src="pics/posters/${esc(s.poster)}" alt="Teacher's poster: ${esc(s.title)}" loading="lazy" decoding="async"><span>🖼️ Teacher's poster · tap to open full size</span></a>` : ""}
       <button class="qbtn" type="button" data-sq="${si}">${icon("target")}<span><b>Quiz this section</b><small>${s.items.filter(i => !i.audio).length} phrases · ${esc(s.title)}</small></span><span class="go">Start →</span></button></section>`).join("")}
     ${d.activity ? `<div class="activity"><h3>🔖 Activity · Day ${d.day}</h3><ol>${d.activity.items.map(x => `<li><span class="ta" lang="ta">${esc(x.ta)}</span><span class="en">${esc(x.en)}</span></li>`).join("")}</ol>${d.activity.hint ? `<div class="hint" lang="ta">${esc(d.activity.hint)}</div>` : ""}</div>` : ""}
     <div class="daynav">

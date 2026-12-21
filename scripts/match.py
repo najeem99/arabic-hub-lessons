@@ -229,7 +229,11 @@ def main():
     if os.path.exists(mp):
         for dy, its in json.load(open(mp, encoding='utf-8')).items():
             if dy in res:
-                res[dy]['items'].update(its)
+                for k, v in its.items():  # null = the teacher never says this phrase: no clip
+                    if v is None:
+                        res[dy]['items'].pop(k, None)
+                    else:
+                        res[dy]['items'][k] = v
     json.dump(res, open(os.path.join(ROOT, 'data', 'clips.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 
 
