@@ -791,9 +791,11 @@ table.sheet .usub{display:none}
   border:1px solid color-mix(in srgb,var(--wa) 35%,transparent);border-radius:999px;padding:3px 10px 3px 6px;cursor:pointer;transition:transform .12s}
 .wa-btn:hover{transform:scale(1.04)}
 .wa-btn svg{width:16px;height:16px}
+.wa-btn .wa-chev{font-size:11px;line-height:1;margin-left:1px}
 .wa-btn[aria-expanded="true"]{background:var(--wa);color:#fff}
 .wa-box{position:relative;background:var(--wa-bubble);border-radius:4px 14px 14px 14px;padding:8px 12px 10px;display:flex;flex-direction:column;gap:2px;
   box-shadow:0 1px 1px rgba(0,0,0,.12);animation:qin .2s both;max-width:100%}
+.wa-box[hidden]{display:none}
 .wa-box .wa-from{font-size:11px;font-weight:700;color:var(--wa);letter-spacing:.03em}
 .wa-box .wa-ar{font-family:"Noto Sans Arabic","Segoe UI","Geeza Pro",system-ui,sans-serif;font-size:21px;font-weight:600;line-height:1.7;text-align:right;color:var(--fg)}
 .wa-box .wa-l{font-size:13.5px;color:var(--fg);opacity:.85;overflow-wrap:anywhere}
@@ -1054,8 +1056,8 @@ const card = i => i.audio ? audioCard(i.audio) : `
     ${i.pic ? `<figure class="scene${i.clip ? " can" : ""}"><img src="pics/${esc(i.pic)}" alt="${esc(i.en)}" loading="lazy" decoding="async" width="480" height="480"></figure>` : ""}
     <div class="ar-line" lang="ar">${fmt(i.ar)}</div>
     <div class="sound"><span class="en">${fmt(i.ten)}</span>${i.tta ? `<span class="ta" lang="ta">${fmt(i.tta)}</span>` : ""}</div>
-    <div class="acts">${i.clip ? `<button class="say${i.clip.a ? " approx" : ""}" type="button" data-f="${esc(i.clip.f)}" data-s="${i.clip.s}" data-e="${i.clip.e}" aria-label="Hear the teacher say this${i.clip.a ? " (approximate timing)" : ""}" title="${i.clip.a ? "Approximate: from where the teacher explains this phrase, may start a second early or late" : "The teacher saying this phrase"}"><span class="dot">${icon("play")}</span>Teacher says it${i.clip.a ? " ≈" : ""}</button>` : ""}${i.wa ? `<button class="wa-btn" type="button" aria-expanded="false" aria-label="Show the original WhatsApp text" title="Show how it was written in the WhatsApp message">${icon("chat")}<span>WhatsApp text</span></button>` : ""}</div>
-    ${i.wa ? `<div class="wa-box" hidden><span class="wa-from">Original message · no harakat</span><div class="wa-ar" lang="ar" dir="rtl">${esc(i.wa.ar)}</div>${i.wa.lines.map(l => `<div class="wa-l">${esc(l)}</div>`).join("")}</div>` : ""}
+    <div class="acts">${i.clip ? `<button class="say${i.clip.a ? " approx" : ""}" type="button" data-f="${esc(i.clip.f)}" data-s="${i.clip.s}" data-e="${i.clip.e}" aria-label="Hear the teacher say this${i.clip.a ? " (approximate timing)" : ""}" title="${i.clip.a ? "Approximate: from where the teacher explains this phrase, may start a second early or late" : "The teacher saying this phrase"}"><span class="dot">${icon("play")}</span>Teacher says it${i.clip.a ? " ≈" : ""}</button>` : ""}${i.wa ? `<button class="wa-btn" type="button" aria-expanded="true" aria-label="Hide the original WhatsApp text" title="Tap to hide or show how it was written in the WhatsApp message">${icon("chat")}<span>WhatsApp text</span><span class="wa-chev" aria-hidden="true">▴</span></button>` : ""}</div>
+    ${i.wa ? `<div class="wa-box"><span class="wa-from">Original message · no harakat</span><div class="wa-ar" lang="ar" dir="rtl">${esc(i.wa.ar)}</div>${i.wa.lines.map(l => `<div class="wa-l">${esc(l)}</div>`).join("")}</div>` : ""}
     <div class="meaning"><span class="en">${esc(i.en)}</span>${i.tm ? `<span class="ta" lang="ta">${esc(i.tm)}</span>` : ""}</div>
     <details class="words"><summary>Word by word${i.clip?.w ? `<span class="w-hint"> · ▶ hear each word</span>` : ""}</summary><ul>${i.w.map(([a,e],k) => { const wc = i.clip?.w?.[k]; return `<li class="${wc ? "hasw" : ""}" style="animation-delay:${k*40}ms">${wc ? `<button class="say wsay" type="button" data-f="${esc(i.clip.f)}" data-s="${wc[0]}" data-e="${wc[1]}" aria-label="Hear the teacher say this word" title="The teacher saying this word"><span class="dot">${icon("play")}</span></button>` : ""}<span class="w-ar" lang="ar">${fmt(a)}</span><span class="w-en">${esc(e)}</span></li>`; }).join("")}</ul></details>
   </article>`;
@@ -2466,6 +2468,8 @@ document.addEventListener("click", e => {
   const b = e.target.closest(".wa-btn"); if (!b) return;
   const box = b.closest(".card")?.querySelector(".wa-box"); if (!box) return;
   const open = box.hidden; box.hidden = !open; b.setAttribute("aria-expanded", open);
+  b.setAttribute("aria-label", (open ? "Hide" : "Show") + " the original WhatsApp text");
+  const ch = b.querySelector(".wa-chev"); if (ch) ch.textContent = open ? "▴" : "▾";
 });
 /* ---------- start ---------- */
 try { const f = JSON.parse(localStorage.getItem("alh-drfold") || "{}"); document.querySelectorAll("[data-drsec]").forEach(h => { if (f[h.dataset.drsec]) { h.closest(".dr-sec").classList.add("folded"); h.setAttribute("aria-expanded", "false"); } }); } catch {}
