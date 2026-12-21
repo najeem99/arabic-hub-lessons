@@ -182,6 +182,8 @@ Needs Python 3.10+ and `ffmpeg`/`ffprobe` (build.py reads note durations). Previ
 ## 7. UI conventions
 
 - Phone-first; the same layout on desktop. No horizontal scrolling; on phones secondary table columns fold under the main one (`under`).
+- **Long text wraps, never spills or gets cut with "…"** (Najeem, 2026-12-21, Honor 400 Pro ≈ 412 px wide; also laptops). Use `flex-wrap`, `overflow-wrap:anywhere`, `<wbr>` after the "/" between alternatives; don't add `white-space:nowrap` + `text-overflow:ellipsis` to text (the mini player title is clamped to 2 lines). Before pushing a layout change, check every route at 412, 360, 320 and 1366/1920 px for elements past the screen edge (document `scrollWidth` must equal the viewport) and for ellipsis.
+- CSS class names are global: the phrase picture rules are `figure.scene` because the hero's desert `<svg class="scene">` shares the name (a bare `.scene` rule shrank the hero picture to a 340 px box on laptops).
 - Lists of things (cheat sheets, menu sections) start **collapsed**; offer Open all / Close all.
 - Audio comes before the text it explains.
 - Keep player controls big and simple (Najeem listens while driving).
@@ -200,6 +202,7 @@ Only when Najeem asks. `python3 scripts/build.py` writes `dist/artifact.html`; p
 
 ## 9. History of Najeem's requests (newest first)
 
+- 2026-12-21: text no longer runs off the phone screen (Honor 400 Pro) or gets cut with "…": word-by-word hint, Verbs & nouns toggle, long "/" alternatives, menu and player titles now wrap. Laptop: the desert picture at the top was squeezed into a 340 px box on the left (a picture-card CSS rule hit it) and the closed side menu left a grey shadow strip on the left edge; both fixed.
 - 2026-12-21: ⚙️ Settings page (`#settings`) with **Refresh the whole app** (force-update to get new days), Full reset, a "New lessons are out" bar, and the display toggles. Tested in Chromium: a simulated new deploy showed the bar, and Refresh loaded the new copy.
 - 2026-12-21: mini player shows as soon as any audio plays, teacher clips and word clips too (shows "Loading…" until the clip starts). Fixed: on phones without the Wake Lock API the keep-awake video's `play` event stopped every teacher clip at once (the clip-stop listener now ignores non-audio elements).
 - 2026-12-21: Days 31 (Let me · خَلِّينِي: 10 phrases + 5 poster words, 1 note) and 32 (I can / I can't · أَقْدَرْ / مَا أَقْدَرْ: 15 phrases, 2 notes). Teacher's image posters now show on their days (`"poster"` on a section, files in `docs/pics/posters/`). Teacher clips: all 10 Day 31 phrases (4 hand-checked, 1 ≈; the teacher doesn't read the poster words) and all 15 of Day 32 (6 hand-checked); 25 big-player cues. 18 new words on Verbs & nouns. Day 32 uses the site's أَقْدَرْ agdar spelling (the teacher writes Agdir; his text stays in WhatsApp text). The Hospital Conversations PDF in the export was already in Materials. Fixed: plain-text section notes (Days 25+) were showing as an empty box.

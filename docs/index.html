@@ -58,7 +58,7 @@
 
 *{box-sizing:border-box}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 96px)}
-body{background:var(--bg);color:var(--fg);font-family:var(--f-ui);font-size:15px;line-height:1.5}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-ui);font-size:15px;line-height:1.5;overflow-wrap:break-word;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--teal);outline-offset:2px}
@@ -204,7 +204,7 @@ body.quiz .meaning.show{filter:none}
 .alt .or{color:var(--muted);font-weight:400;margin:0 3px}
 
 .words{border-top:1px solid var(--line);padding-top:8px}
-.words summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--dc);list-style:none;display:flex;align-items:center;gap:6px;width:max-content;border-radius:6px}
+.words summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--dc);list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 6px;width:fit-content;max-width:100%;border-radius:6px}
 .words summary::-webkit-details-marker{display:none}
 .words summary::before{content:"▸";transition:transform .15s}
 .words[open] summary::before{transform:rotate(90deg)}
@@ -279,7 +279,7 @@ body.quiz .meaning.show{filter:none}
 .fs-day{display:flex;flex-direction:column;gap:1px;min-width:0;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);border-radius:14px;padding:8px 12px;text-align:left}
 .fs-day.nx{text-align:right}
 .fs-day small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.8;font-weight:700}
-.fs-day b{font:700 14px var(--f-display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fs-day b{font:700 14px/1.25 var(--f-display);overflow-wrap:anywhere}
 .fsp.announcing .disc{animation:fsbreath 1.2s ease-in-out infinite}
 .fs-skip{width:60px;height:60px;flex:0 0 60px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
 .fs-skip span{font-size:24px}.fs-skip small{font:800 12px var(--f-ui);margin-top:2px}
@@ -359,7 +359,7 @@ footer .ar{font-family:var(--f-ar);font-size:18px}
 .mini .mtxt .mup{flex:0 0 auto;width:18px;height:18px;color:var(--coral)}
 .mini.clip .mtxt .mup{display:none}
 body.mini-on{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
-.mini .mtxt b{font-family:var(--f-display);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini .mtxt b{font-family:var(--f-display);font-size:14px;line-height:1.25;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow-wrap:anywhere}
 .mini .mtxt small{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
 .mini .mx{background:none;border:0;color:var(--muted);cursor:pointer;font-size:18px;line-height:1;padding:4px}
 
@@ -369,7 +369,7 @@ body.mini-on{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 .qbtn:hover{background:color-mix(in srgb,var(--dc) 10%,var(--surface));transform:translateY(-1px)}
 .qbtn>svg{width:28px;height:28px;color:var(--dc);flex:0 0 28px}
 .qbtn span{display:flex;flex-direction:column;min-width:0;flex:1}
-.qbtn small{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qbtn small{color:var(--muted);font-size:12px;overflow-wrap:anywhere}
 .qbtn .go{flex:0 0 auto;font-weight:700;color:var(--dc)}
 .qhero{display:flex;flex-direction:column;gap:6px}
 .qhero h2{margin:0;font-family:var(--f-display);font-weight:800;font-size:clamp(26px,6vw,34px)}
@@ -448,12 +448,12 @@ body.mini-on{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 .say.approx{background:transparent;border-style:dashed}
 .say.approx .dot{background:color-mix(in srgb,var(--coral) 75%,var(--surface))}
 /* Scene picture: the lesson characters acting the phrase out; tap it to hear the teacher */
-.scene{margin:6px 0 4px;border-radius:14px;overflow:hidden;background:var(--surface-2);border:1.5px solid var(--line);position:relative;aspect-ratio:1/1;max-width:340px;cursor:default}
-.scene img{display:block;width:100%;height:100%;object-fit:cover}
-.scene.can{cursor:pointer}
-.scene.can::after{content:"▶ Teacher says it";position:absolute;left:8px;bottom:8px;font:700 11px var(--f-ui);background:rgba(0,0,0,.55);color:#fff;border-radius:999px;padding:3px 9px}
-.card.saying .scene{border-color:var(--coral)}
-body.no-pics .scene{display:none}
+figure.scene{margin:6px 0 4px;border-radius:14px;overflow:hidden;background:var(--surface-2);border:1.5px solid var(--line);position:relative;aspect-ratio:1/1;max-width:340px;cursor:default}
+figure.scene img{display:block;width:100%;height:100%;object-fit:cover}
+figure.scene.can{cursor:pointer}
+figure.scene.can::after{content:"▶ Teacher says it";position:absolute;left:8px;bottom:8px;font:700 11px var(--f-ui);background:rgba(0,0,0,.55);color:#fff;border-radius:999px;padding:3px 9px}
+.card.saying figure.scene{border-color:var(--coral)}
+body.no-pics figure.scene{display:none}
 .card.saying{border-color:var(--coral);box-shadow:0 0 0 3px color-mix(in srgb,var(--coral) 25%,transparent),var(--shadow)}
 
 /* ---------- Mobile: compact bar + side drawer ---------- */
@@ -461,7 +461,7 @@ body.no-pics .scene{display:none}
 .scrim{position:fixed;inset:0;background:rgba(5,12,14,.5);z-index:44;backdrop-filter:blur(2px);animation:fade .2s}
 @keyframes fade{from{opacity:0}}
 .drawer{position:fixed;z-index:45;top:0;bottom:0;left:0;width:min(86vw,340px);background:var(--surface);border-right:1px solid var(--line);
-  box-shadow:20px 0 40px -20px rgba(0,0,0,.5);transform:translateX(-105%);transition:transform .28s cubic-bezier(.2,.9,.3,1);
+  box-shadow:20px 0 40px -20px rgba(0,0,0,.5);transform:translateX(calc(-100% - 64px));transition:transform .28s cubic-bezier(.2,.9,.3,1);
   display:flex;flex-direction:column;gap:14px;overflow-y:auto;overscroll-behavior:contain;
   padding:calc(14px + env(safe-area-inset-top,0px)) 14px calc(20px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px))}
 .drawer.open{transform:none}
@@ -486,7 +486,7 @@ body.no-pics .scene{display:none}
 .dr-link:hover,.dr-link[aria-current="true"]{background:color-mix(in srgb,var(--dc,var(--teal)) 13%,transparent)}
 .dr-link svg{width:22px;height:22px;flex:0 0 22px;color:var(--dc,var(--teal))}
 .dr-link .t{min-width:0;flex:1;display:flex;flex-direction:column;line-height:1.2}
-.dr-link .t small{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dr-link .t small{color:var(--muted);font-size:12px;overflow-wrap:anywhere}
 .dr-link .ar{font-family:var(--f-ar);color:var(--dc,var(--teal));font-weight:700;font-size:17px}
 .dr-link .pc{font-size:11px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
 .dr-link.sec{padding:7px 10px}
@@ -499,7 +499,7 @@ body.no-pics .scene{display:none}
   .menu-btn span{width:18px;height:2px;border-radius:2px;background:var(--fg)}
   .mcur{min-width:0;flex:1;display:flex;flex-direction:column;line-height:1.15}
   .mcur b{font-family:var(--f-display);font-size:17px}
-  .mcur small{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mcur small{color:var(--muted);font-size:12px;overflow-wrap:anywhere}
   .mquiz{flex:0 0 44px;width:44px;height:44px;border-radius:12px;border:0;background:var(--coral);color:#fff;display:grid;place-items:center;cursor:pointer}
   .mquiz svg{width:22px;height:22px}
   .hero .inner{padding-block:20px 50px}
@@ -625,7 +625,7 @@ body.audio-only #day:not(.quizview) .pdf-link{display:none}
 .tk-head .ic{width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:color-mix(in srgb,var(--dc) 18%,transparent);color:var(--dc);display:grid;place-items:center}.tk-head .ic svg{width:19px;height:19px}
 .tk-head .t{display:flex;flex-direction:column;min-width:0;flex:1}
 .tk-head b{font-family:var(--f-display);font-size:16px}
-.tk-head small{color:var(--muted);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tk-head small{color:var(--muted);font-size:12.5px;overflow-wrap:anywhere}
 .tk-cnt{flex:0 0 auto;font:700 13px var(--f-ui);border-radius:999px;padding:3px 10px;background:var(--chip);color:var(--muted)}
 .tk-day.done .tk-cnt{background:var(--green);color:var(--surface)}
 #day.trackview .chip[aria-pressed="true"]{color:var(--surface)}
@@ -638,7 +638,7 @@ body.audio-only #day:not(.quizview) .pdf-link{display:none}
 .tk-it[aria-pressed="true"] .bx{background:var(--green);border-color:var(--green)}
 .tk-links{display:flex;gap:8px;flex-wrap:wrap}
 /* ---------- Verbs & nouns (data/vocab.json): every verb and noun from the lessons ---------- */
-.w-kind{display:flex;gap:8px}
+.w-kind{display:flex;flex-wrap:wrap;gap:8px}
 .w-kind .chip{font-size:15px;padding:8px 16px}
 .w-search{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:8px 12px}
 .w-search svg{width:18px;height:18px;color:var(--indigo);flex:0 0 auto}
@@ -757,7 +757,7 @@ table.sheet .usub{display:none}
 .rd-bar{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);background:var(--surface);
   padding:calc(8px + env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) 8px max(12px,env(safe-area-inset-left,0px))}
 .rd-bar .t{min-width:0;flex:1;display:flex;flex-direction:column;line-height:1.2}
-.rd-bar .t b{font-family:var(--f-display);font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rd-bar .t b{font-family:var(--f-display);font-size:16px;overflow-wrap:anywhere}
 .rd-bar .t small{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
 .rd-bar .tbtn{padding:8px 11px;font-size:15px}.rd-bar .tbtn:disabled{opacity:.35}
 .rd-pages{flex:1;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;align-items:center;gap:12px;
@@ -913,7 +913,7 @@ table.sheet .usub{display:none}
   </div>
   <div class="dr-sec"><button class="dr-h" type="button" data-drsec="this" aria-expanded="true"><h4 id="drSecTitle">This day</h4><span class="sh-chev" aria-hidden="true">›</span></button><div id="drSections"></div></div>
   <div class="dr-sec"><button class="dr-h" type="button" data-drsec="all" aria-expanded="true"><h4>Menu · all days</h4><span class="sh-chev" aria-hidden="true">›</span></button><div id="drDays"></div></div>
-  <p class="dr-built" id="drBuilt">Last updated · <time datetime="2026-12-21T21:44+04:00">21 Dec 2026, 9:44 PM</time> (UAE time)</p>
+  <p class="dr-built" id="drBuilt">Last updated · <time datetime="2026-12-21T21:53+04:00">21 Dec 2026, 9:53 PM</time> (UAE time)</p>
 </aside>
 
 <main class="gut"><div class="inner" id="day"></div></main>
@@ -983,7 +983,7 @@ const HUES = ["--teal","--coral","--sand","--indigo","--green"];
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt = s => esc(s).replace(/\[([rbg]):([^\]]+)\]/g, (_, g, o) =>
-  `<span class="alt alt-${g}">` + o.split("|").map(x => `<span class="opt">${x}</span>`).join('<span class="or">/</span>') + `</span>`);
+  `<span class="alt alt-${g}">` + o.split("|").map(x => `<span class="opt">${x}</span>`).join('<span class="or">/</span><wbr>') + `</span>`);
 const mmss = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,"0")}`;
 const icon = (n, cls="") => `<svg class="${cls}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
