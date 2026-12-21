@@ -343,7 +343,7 @@ footer .ar{font-family:var(--f-ar);font-size:18px}
   border-radius:999px;padding:10px 18px;font-weight:700;z-index:40;transition:transform .35s cubic-bezier(.2,1.4,.4,1);max-width:calc(100% - 32px);text-align:center;visibility:hidden}
 .toast.on{transform:translate(-50%,0);visibility:visible}
 .toast .ar{font-family:var(--f-ar)}
-/* Floating mini-player: shows whenever a note is playing or paused part-way. Round button = play/pause, title area = open full player */
+/* Floating mini-player: shows the moment any audio starts (voice note, teacher clip, word clip) and while a note is paused part-way. Round button = play/pause, title area = open full player */
 .mini{position:fixed;z-index:38;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(76px + env(safe-area-inset-bottom,0px));
   display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid color-mix(in srgb,var(--coral) 45%,var(--line));
   border-radius:999px;padding:6px 14px 6px 6px;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);max-width:calc(100% - 32px);
@@ -357,6 +357,7 @@ footer .ar{font-family:var(--f-ar);font-size:18px}
 .mini .mtxt{min-width:0;flex:1 1 auto;display:flex;align-items:center;gap:8px;min-height:52px;background:none;border:0;padding:0 4px 0 2px;text-align:left;cursor:pointer;color:inherit;font:inherit;border-radius:12px}
 .mini .mtxt .mt{min-width:0;display:flex;flex-direction:column;line-height:1.2}
 .mini .mtxt .mup{flex:0 0 auto;width:18px;height:18px;color:var(--coral)}
+.mini.clip .mtxt .mup{display:none}
 body.mini-on{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 .mini .mtxt b{font-family:var(--f-display);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mini .mtxt small{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -912,7 +913,7 @@ table.sheet .usub{display:none}
   </div>
   <div class="dr-sec"><button class="dr-h" type="button" data-drsec="this" aria-expanded="true"><h4 id="drSecTitle">This day</h4><span class="sh-chev" aria-hidden="true">›</span></button><div id="drSections"></div></div>
   <div class="dr-sec"><button class="dr-h" type="button" data-drsec="all" aria-expanded="true"><h4>Menu · all days</h4><span class="sh-chev" aria-hidden="true">›</span></button><div id="drDays"></div></div>
-  <p class="dr-built" id="drBuilt">Last updated · <time datetime="2026-12-21T21:41+04:00">21 Dec 2026, 9:41 PM</time> (UAE time)</p>
+  <p class="dr-built" id="drBuilt">Last updated · <time datetime="2026-12-21T21:44+04:00">21 Dec 2026, 9:44 PM</time> (UAE time)</p>
 </aside>
 
 <main class="gut"><div class="inner" id="day"></div></main>
@@ -1164,6 +1165,8 @@ document.addEventListener("play", e => { const sec = e.target.closest?.("section
 
 /* ---------- audio ---------- */
 let autoNext = false, playingBox = null;
+// the teacher clip playing right now ({a, s, e, btn}); the mini player shows it too
+var clipInfo = null;
 function stopAll(){ if (typeof clipStop === "function") clipStop(); document.querySelectorAll(".audio audio").forEach(a => a.pause()); playingBox = null; if (typeof miniSync === "function") miniSync(); }
 function skip(a, s, box){
   const d = a.duration || +box?.querySelector("input[type=range]")?.max || Infinity;
@@ -1327,10 +1330,23 @@ function tick(){
 /* ---------- floating mini-player ---------- */
 const mini = $("#mini");
 function miniSync(){
+  const c = clipInfo;
+  mini.classList.toggle("clip", !!c);
+  if (c) {   // a teacher clip / word clip: show it at once, even while it is still loading
+    const a = c.a, run = !a.paused || c.wait, show = fsp.hidden, len = Math.max(0.1, c.e - c.s), t = Math.max(0, Math.min(len, a.currentTime - c.s));
+    mini.classList.toggle("on", show); document.body.classList.toggle("mini-on", show);
+    mini.classList.toggle("playing", run);
+    $("#miniBtn").setAttribute("aria-label", run ? "Pause" : "Play");
+    $("#miniBtn .ic").innerHTML = `<use href="#i-${run ? "pause" : "play"}"/>`;
+    $("#miniTitle").textContent = "Teacher says · " + c.label;
+    $("#miniTime").textContent = c.wait && a.paused ? "Loading…" : `${mmss(t)} / ${mmss(len)}${a.paused ? " · paused" : ""}`;
+    $("#miniRing").setAttribute("stroke-dashoffset", 169.6 * (1 - t / len));
+    return;
+  }
   const box = playingBox && document.body.contains(playingBox) ? playingBox : null;
   if (!box) { mini.classList.remove("on"); document.body.classList.remove("mini-on"); return; }
   const a = box.querySelector("audio");
-  const active = !a.paused || a.currentTime > 0;
+  const active = !a.paused || a.currentTime > 0 || fsp.classList.contains("announcing");
   const show = active && document.getElementById("fsp").hidden;
   mini.classList.toggle("on", show); document.body.classList.toggle("mini-on", show);
   mini.classList.toggle("playing", !a.paused);
@@ -1355,9 +1371,13 @@ addEventListener("scroll", () => { if (!miniRaf) miniRaf = requestAnimationFrame
 document.addEventListener("play", miniSync, true);
 document.addEventListener("pause", miniSync, true);
 document.addEventListener("timeupdate", miniSync, true);
-$("#miniBtn").addEventListener("click", () => { const box = playingBox && document.body.contains(playingBox) ? playingBox : null; if (!box) return;
+$("#miniBtn").addEventListener("click", () => {
+  if (clipInfo) { const a = clipInfo.a; if (a.paused) { clipInfo.wait = false; a.play().catch(()=>{}); } else a.pause(); miniSync(); return; }
+  const box = playingBox && document.body.contains(playingBox) ? playingBox : null; if (!box) return;
   const a = box.querySelector("audio"); a.paused ? a.play().catch(()=>{}) : a.pause(); });
-$("#miniGo").addEventListener("click", () => fsOpen(true));
+$("#miniGo").addEventListener("click", () => {
+  if (clipInfo) { const el = clipInfo.btn.closest(".card, .wcard, li, .answer") || clipInfo.btn; if (document.body.contains(el)) el.scrollIntoView({block:"center", behavior: reduce ? "auto" : "smooth"}); return; }
+  fsOpen(true); });
 
 /* ---------- full-screen player: play/pause, 5 s back/forward, seek, speed ---------- */
 const fsp = $("#fsp");
@@ -1420,8 +1440,8 @@ function playBox(box){
 }
 function announce(text, done){
   const tok = ++annTok; let fired = false;
-  const fin = () => { if (fired || tok !== annTok) return; fired = true; fsp.classList.remove("announcing"); done(); };
-  fsp.classList.add("announcing");
+  const fin = () => { if (fired || tok !== annTok) return; fired = true; fsp.classList.remove("announcing"); done(); miniSync(); };
+  fsp.classList.add("announcing"); miniSync();
   try {
     if (!window.speechSynthesis) throw 0;
     speechSynthesis.cancel();
@@ -1479,7 +1499,7 @@ addEventListener("keydown", e => { if (fsp.hidden) return;
   else if (e.key === "ArrowLeft") { e.preventDefault(); $("#fsBack").click(); }
   else if (e.key === "ArrowRight") { e.preventDefault(); $("#fsFwd").click(); }
   else if (e.key === " " && document.activeElement?.id !== "fsPlay") { e.preventDefault(); $("#fsPlay").click(); } });
-$("#miniClose").addEventListener("click", () => { if (playingBox) { const a = playingBox.querySelector("audio"); a.pause(); a.currentTime = 0; } playingBox = null; miniSync(); });
+$("#miniClose").addEventListener("click", () => { if (clipInfo) { clipStop(); return; } if (playingBox) { const a = playingBox.querySelector("audio"); a.pause(); a.currentTime = 0; } playingBox = null; miniSync(); });
 
 
 /* ---------- Quiz ---------- */
@@ -2194,19 +2214,29 @@ addEventListener("keydown", e => {
 /* ---------- teacher clips ---------- */
 const clipA = new Audio(); clipA.preload = "none"; let clipEnd = 0, clipBtn = null, clipRaf = 0;
 boostSync();
-function clipStop(){ clipA.pause(); cancelAnimationFrame(clipRaf); if (clipBtn) { clipBtn.classList.remove("on"); clipBtn.closest(".card")?.classList.remove("saying"); } clipBtn = null; }
+function clipStop(){ clipA.pause(); cancelAnimationFrame(clipRaf); if (clipBtn) { clipBtn.classList.remove("on"); clipBtn.closest(".card")?.classList.remove("saying"); } clipBtn = null;
+  if (clipInfo) { clipInfo = null; miniSync(); } }
+// what the mini player calls a clip: the word for a word clip, else the phrase's sound
+function clipLabel(btn){
+  const t = el => el ? el.textContent.trim() : "";
+  return t(btn.closest("li")?.querySelector(".w-ar")) || t(btn.closest(".wcard")?.querySelector(".w-snd b")) || t(btn.closest(".card")?.querySelector(".sound .en")).replace(/\s*\/\s*/g, " / ")
+    || t(btn.closest(".answer")?.querySelector(".a-ten")) || "phrase";
+}
+["play", "pause", "timeupdate"].forEach(ev => clipA.addEventListener(ev, () => { if (clipInfo) { if (ev === "play") clipInfo.wait = false; miniSync(); } }));
 function clipWatch(){ if (clipA.currentTime >= clipEnd || clipA.ended) { clipStop(); return; } clipRaf = requestAnimationFrame(clipWatch); }
 function playClip(btn){
   const same = clipBtn === btn; clipStop(); if (same) return;
   document.querySelectorAll(".audio audio").forEach(a => a.pause());
   const src = "audio/" + btn.dataset.f, s = +btn.dataset.s; clipEnd = +btn.dataset.e; clipBtn = btn;
   btn.classList.add("on"); btn.closest(".card")?.classList.add("saying");
-  const go = () => { clipA.currentTime = s; clipA.play().then(() => { clipRaf = requestAnimationFrame(clipWatch); }).catch(clipStop); };
+  clipInfo = {a: clipA, s, e: clipEnd, btn, label: clipLabel(btn), wait: true}; miniSync();   // show the mini player right away
+  const go = () => { clipA.currentTime = s; clipA.play().then(() => { cancelAnimationFrame(clipRaf); clipRaf = requestAnimationFrame(clipWatch); }).catch(clipStop); };
   boostRoute(clipA);
   if (!clipA.src.endsWith(src)) { clipA.src = src; clipA.addEventListener("loadedmetadata", go, {once: true}); clipA.load(); } else go();
 }
 document.addEventListener("click", e => { const b = e.target.closest(".say"); if (b) { e.stopPropagation(); playClip(b); } }, true);
-document.addEventListener("play", e => { if (e.target !== clipA) clipStop(); }, true);
+// another audio starting stops the clip (not the muted keep-awake video, which starts when the clip does)
+document.addEventListener("play", e => { if (e.target !== clipA && e.target.tagName === "AUDIO") clipStop(); }, true);
 /* tapping a scene picture plays that phrase's teacher clip */
 document.addEventListener("click", e => { const f = e.target.closest(".scene.can"); if (f) { const b = f.closest(".card")?.querySelector(".acts .say"); if (b) playClip(b); } });
 
