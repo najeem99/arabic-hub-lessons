@@ -61,6 +61,7 @@ async function page(req, e) {
     return r;
   });
   e.waitUntil(net.catch(() => {}));
+  if (/[?&](check|fresh)=/.test(new URL(req.url).search)) return net;  // Settings: "Check now" / "Refresh the whole app" want the live page
   const saved = await c.match(PAGE) || await caches.match(PAGE);
   if (!saved) return net;
   return Promise.race([net.catch(() => saved), new Promise(ok => setTimeout(() => ok(saved), 4000))]);

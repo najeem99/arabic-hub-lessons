@@ -582,6 +582,18 @@ body.audio-only #day:not(.quizview) .pdf-link{display:none}
 .lesson-links{display:flex;gap:10px;flex-wrap:wrap}
 .mat .btns button{flex:1 1 auto;justify-content:center}
 .mat .btns .pri{background:var(--dc);border-color:var(--dc);color:#fff}
+/* ---------- ⚙️ Settings (#settings) + "new version" bar ---------- */
+.set-ver{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font:600 13.5px var(--f-ui)}.set-ver span{color:var(--muted);font-weight:500}
+.set-st{font:600 13.5px var(--f-ui);color:var(--muted)}.set-st.new{color:var(--coral)}.set-st.ok{color:var(--green)}
+.set-tog{display:flex;flex-wrap:wrap;gap:8px}
+.set-row{display:flex;align-items:center;gap:10px;justify-content:space-between}.set-row small{color:var(--muted);display:block;font-size:12.5px}
+.set-big{min-height:48px;font-size:15px;padding:10px 16px;background:var(--teal);color:#fff;border-color:var(--teal);justify-content:center;width:100%}
+.set-warn{border-color:var(--coral);color:var(--coral)}.set-warn.armed{background:var(--coral);color:#fff}
+.upd-bar{position:fixed;z-index:70;left:50%;top:calc(10px + env(safe-area-inset-top,0px));transform:translateX(-50%);width:min(92vw,420px);display:flex;align-items:center;gap:10px;
+  background:var(--fg);color:var(--bg);border-radius:14px;padding:10px 10px 10px 14px;box-shadow:var(--shadow);font:600 14px var(--f-ui)}
+.upd-bar[hidden]{display:none}.upd-bar span{flex:1}
+.upd-bar button{font:700 14px var(--f-ui);border:0;border-radius:10px;padding:9px 12px;cursor:pointer;background:var(--teal);color:#fff}
+.upd-bar button.x{background:transparent;color:inherit;opacity:.7;padding:9px 8px}
 /* ---------- 📲 Install & offline (#offline) ---------- */
 .off-card{display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow)}
 .off-card p{margin:0}
@@ -825,6 +837,7 @@ table.sheet .usub{display:none}
   <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5zM4 20.5V5.5"/></symbol>
   <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></g></symbol>
   <symbol id="i-table" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M3.5 14.5h17M10 9.5v10"/></g></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></g></symbol>
   <symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></g></symbol>
   <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></g></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></g></symbol>
@@ -899,7 +912,7 @@ table.sheet .usub{display:none}
   </div>
   <div class="dr-sec"><button class="dr-h" type="button" data-drsec="this" aria-expanded="true"><h4 id="drSecTitle">This day</h4><span class="sh-chev" aria-hidden="true">›</span></button><div id="drSections"></div></div>
   <div class="dr-sec"><button class="dr-h" type="button" data-drsec="all" aria-expanded="true"><h4>Menu · all days</h4><span class="sh-chev" aria-hidden="true">›</span></button><div id="drDays"></div></div>
-  <p class="dr-built" id="drBuilt">Last updated · <time datetime="2026-12-21T10:40+04:00">21 Dec 2026, 10:40 AM</time> (UAE time)</p>
+  <p class="dr-built" id="drBuilt">Last updated · <time datetime="2026-12-21T21:41+04:00">21 Dec 2026, 9:41 PM</time> (UAE time)</p>
 </aside>
 
 <main class="gut"><div class="inner" id="day"></div></main>
@@ -921,6 +934,7 @@ table.sheet .usub{display:none}
   <div class="rd-pages" id="rdPages"></div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="upd-bar" id="updBar" role="status" hidden><span>🆕 New lessons are out</span><button type="button" data-apprefresh="1">🔄 Refresh</button><button class="x" type="button" data-updx="1" aria-label="Later">✕</button></div>
 <div class="mini" id="mini" role="region" aria-label="Now playing">
   <button class="mbtn" id="miniBtn" type="button" aria-label="Pause">
     <svg class="prog" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="27" fill="none" stroke="var(--coral-soft)" stroke-width="3.5"/>
@@ -998,7 +1012,7 @@ const totalCards = DAYS.reduce((n,d) => n + d.cards, 0), totalAud = DAYS.reduce(
 function renderStats(){
   const h = DAYS.reduce((n,d) => n + heardIn(d), 0), k = DAYS.reduce((n,d) => n + knownIn(d), 0);
   $("#stats").innerHTML = `<span class="stat">${DAYS.length} days</span><span class="stat">${totalCards} phrases</span>
-    <span class="stat">🎧 ${h}/${totalAud} voice notes heard</span><span class="stat">⭐ ${k} phrases known</span><button class="stat" type="button" data-tracker="1" style="color:inherit;font-family:inherit;cursor:pointer">✅ Tracker</button>${MATS.length ? `<button class="stat" type="button" data-mats="1" style="color:inherit;font-family:inherit;cursor:pointer">📄 ${MATS.length} PDFs · ▶ ${VIDS.length} videos</button>` : ""}${SHEET_SETS.map(k => `<button class="stat" type="button" data-sheets="${k}" style="color:inherit;font-family:inherit;cursor:pointer">${SETS[k].emoji} ${SETS[k].title}</button>`).join("")}${VOCAB.length ? `<button class="stat" type="button" data-words="1" style="color:inherit;font-family:inherit;cursor:pointer">🔤 Verbs & nouns</button>` : ""}<button class="stat" type="button" data-offline="1" style="color:inherit;font-family:inherit;cursor:pointer">📲 Install & offline</button>`;
+    <span class="stat">🎧 ${h}/${totalAud} voice notes heard</span><span class="stat">⭐ ${k} phrases known</span><button class="stat" type="button" data-tracker="1" style="color:inherit;font-family:inherit;cursor:pointer">✅ Tracker</button>${MATS.length ? `<button class="stat" type="button" data-mats="1" style="color:inherit;font-family:inherit;cursor:pointer">📄 ${MATS.length} PDFs · ▶ ${VIDS.length} videos</button>` : ""}${SHEET_SETS.map(k => `<button class="stat" type="button" data-sheets="${k}" style="color:inherit;font-family:inherit;cursor:pointer">${SETS[k].emoji} ${SETS[k].title}</button>`).join("")}${VOCAB.length ? `<button class="stat" type="button" data-words="1" style="color:inherit;font-family:inherit;cursor:pointer">🔤 Verbs & nouns</button>` : ""}<button class="stat" type="button" data-offline="1" style="color:inherit;font-family:inherit;cursor:pointer">📲 Install & offline</button><button class="stat" type="button" data-settings="1" style="color:inherit;font-family:inherit;cursor:pointer">⚙️ Settings</button>`;
 }
 (function letters(){
   if (reduce) return;
@@ -1131,6 +1145,7 @@ addEventListener("hashchange", () => { if (location.hash === "#quiz") { if (mode
   if (location.hash === "#materials") { if (mode !== "materials") openMaterials(false); return; }
   if (location.hash === "#tracker") { if (mode !== "tracker") openTracker(false); return; }
   if (location.hash === "#offline") { if (mode !== "offline") openOffline(false); return; }
+  if (location.hash === "#settings") { if (mode !== "settings") openSettings(false); return; }
   if (location.hash === "#words") { if (mode !== "words") openWords(false); return; }
   const hs = SHEET_SETS.find(k => SETS[k].hash === location.hash); if (hs) { if (mode !== "sheets" || shSet !== hs) openSheets(false, null, hs); return; }
   const n = fromHash(); if (n && (mode !== "day" || !cur || n !== cur.day)) go(n, false); });
@@ -1803,6 +1818,102 @@ if (offOK) {
   addEventListener("load", () => setTimeout(offAuto, 4000));
 }
 
+/* ---------- ⚙️ Settings (#settings), 2026-12-21 ----------
+   "Refresh the whole app": checks the site is reachable, deletes the saved page (alh-shell-*), unregisters the
+   service worker and reloads with ?fresh=… so the newest page + data come from the network (new days show at once).
+   "Full reset" also deletes the saved voice notes / PDFs / pictures (alh-media, alh-ext); they save again by themselves.
+   Progress (stars, ticks, listened, settings) lives in localStorage and is never touched.
+   On open and when the app comes back to the front, the live page's "Last updated" time is compared with this copy's;
+   if it is newer, a "New lessons are out · Refresh" bar shows (alh-updchk = "0" turns that off). */
+const appOK = window.top === window && /^https?:$/.test(location.protocol);
+const appBuilt = () => { const t = document.querySelector("#drBuilt time"); return {iso: t?.dateTime || "", txt: t?.textContent || ""}; };
+let appLive = null, appChecked = 0, appArmed = 0;
+const appAuto = () => { try { return localStorage.getItem("alh-updchk") !== "0"; } catch { return true; } };
+async function appCheck(){
+  if (!appOK || !navigator.onLine) return null;
+  try {
+    const r = await fetch(`./?check=${Date.now()}`, {cache: "no-store"}); if (!r.ok) return null;
+    const m = (await r.text()).match(/id="drBuilt">[^<]*<time datetime="([^"]+)">([^<]+)</);
+    appChecked = Date.now(); appLive = m ? {iso: m[1], txt: m[2]} : null; return appLive;
+  } catch { return null; }
+}
+const appNewer = () => !!(appLive && appLive.iso > appBuilt().iso);
+async function appRefresh(full){
+  if (!appOK) { location.reload(); return; }
+  if (!navigator.onLine) { toast("📴 No internet right now. Refresh when you are online."); return; }
+  toast("🔄 Getting the newest version…");
+  try { const r = await fetch(`./?check=${Date.now()}`, {cache: "no-store"}); if (!r.ok) throw 0; }
+  catch { toast("Couldn't reach the site. Try again in a minute."); return; }
+  stopAll();
+  try {
+    if ("caches" in window) for (const k of await caches.keys())
+      if (k.startsWith("alh-shell-") || (full && (k === "alh-media" || k === "alh-ext"))) await caches.delete(k);
+    if (navigator.serviceWorker) for (const reg of await navigator.serviceWorker.getRegistrations()) await reg.unregister();
+  } catch {}
+  try { sessionStorage.setItem("alh-refreshed", full ? "full" : "1"); } catch {}
+  location.replace(`${location.pathname}?fresh=${Date.now()}${location.hash}`);
+}
+function appBar(show){ const b = $("#updBar"); if (b) b.hidden = !show; }
+async function appAutoCheck(){
+  if (!appAuto() || Date.now() - appChecked < 15 * 60e3) return;
+  await appCheck(); appBar(appNewer());
+  if (mode === "settings") setRender();
+}
+function setRender(){
+  const box = $("#setBox"); if (!box) return;
+  const me = appBuilt(), st = !appOK ? `<span class="set-st">Refresh works on the site itself (najeem99.github.io).</span>`
+    : !navigator.onLine ? `<span class="set-st">📴 Offline: you are using the saved copy.</span>`
+    : !appLive ? `<span class="set-st">Checking for a newer version…</span>`
+    : appNewer() ? `<span class="set-st new">🆕 A newer version is out. Tap Refresh to get it.</span>` : `<span class="set-st ok">✓ You have the newest version.</span>`;
+  const chip = id => { const c = $("#" + id); return c ? `<button class="chip" type="button" data-setproxy="${id}" aria-pressed="${c.getAttribute("aria-pressed") || "false"}" style="--dc:var(--teal)">${esc(c.textContent)}</button>` : ""; };
+  box.innerHTML = `
+    <div class="off-card"><b class="off-h">1 · App updates</b>
+      <div class="set-ver"><span>This copy</span><b>${esc(me.txt)}</b>${appLive ? `<span>On the site</span><b>${esc(appLive.txt)}</b>` : ""}</div>
+      ${st}
+      <button class="tbtn set-big" type="button" data-apprefresh="1">🔄 Refresh the whole app</button>
+      <p class="mat-note">Loads the newest page with every new day, phrase and voice-note list. Your stars, ticks, listened notes and saved downloads stay.</p>
+      <div class="set-row"><span><b>Tell me when new lessons are out</b><small>Checks each time you open the app online</small></span>
+        <button class="chip" type="button" data-updchk="1" aria-pressed="${appAuto()}" style="--dc:var(--teal)">${appAuto() ? "On" : "Off"}</button></div>
+      <button class="tbtn" type="button" data-appcheck="1">🔍 Check now</button></div>
+    <div class="off-card"><b class="off-h">2 · Display</b><div class="set-tog">${["drTheme", "drPics", "drAudio", "drBoost", "drQuizMode"].map(chip).join("")}</div></div>
+    <div class="off-card"><b class="off-h">3 · Fix problems</b>
+      <p>If something still looks old or broken after a refresh, a full reset also deletes the saved voice notes, PDFs and pictures. They download again by themselves when you are online. Your progress stays.</p>
+      <button class="tbtn set-warn${appArmed ? " armed" : ""}" type="button" data-appreset="1">${appArmed ? "Tap again to reset" : "🧹 Full reset"}</button>
+      <button class="tbtn" type="button" data-offline="1">📲 Install & offline</button></div>`;
+}
+function openSettings(scroll){
+  stopAll(); mode = "settings"; renderTabs(cur ? cur.day : null);
+  const root = $("#day"); root.classList.remove("matview", "sheetview", "trackview", "wordview"); root.classList.add("quizview"); root.style.setProperty("--dc", "var(--teal)");
+  if (location.hash !== "#settings") history.replaceState(null, "", "#settings");
+  root.innerHTML = `
+    <div class="qhero"><span class="eyebrow" style="color:var(--teal);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700">App · Settings</span>
+      <h2>⚙️ Settings</h2><p>Get the newest days right away, and change how the page looks.</p>
+      <span class="ta" lang="ta" style="font-family:var(--f-ta);color:var(--muted);font-size:13px">அமைப்புகள்</span></div>
+    <div id="setBox" style="display:flex;flex-direction:column;gap:14px"></div>`;
+  appArmed = 0; renderDrawer(); setRender();
+  if (appOK && navigator.onLine) appCheck().then(() => { appBar(appNewer()); if (mode === "settings") setRender(); });
+  if (scroll) window.scrollTo({top: $(".daybar").offsetTop, behavior: reduce ? "auto" : "smooth"});
+}
+document.addEventListener("click", e => {
+  if (e.target.closest("[data-settings]")) { e.preventDefault(); drawerOpen(false); openSettings(true); return; }
+  if (e.target.closest("[data-apprefresh]")) { e.preventDefault(); drawerOpen(false); appBar(false); appRefresh(false); return; }
+  if (e.target.closest("[data-updx]")) { appBar(false); return; }
+  if (mode !== "settings") return;
+  const px = e.target.closest("[data-setproxy]"); if (px) { $("#" + px.dataset.setproxy)?.click(); setRender(); return; }
+  if (e.target.closest("[data-updchk]")) { try { localStorage.setItem("alh-updchk", appAuto() ? "0" : "1"); } catch {} setRender(); return; }
+  if (e.target.closest("[data-appcheck]")) { appLive = null; setRender(); appCheck().then(() => { appBar(appNewer()); setRender(); if (!navigator.onLine) toast("📴 No internet right now."); }); return; }
+  if (e.target.closest("[data-appreset]")) { if (appArmed) { appArmed = 0; appRefresh(true); } else { appArmed = 1; setRender(); setTimeout(() => { if (appArmed) { appArmed = 0; setRender(); } }, 5000); } }
+});
+(() => {  // after a refresh: tidy the address bar and say so
+  if (/[?&]fresh=/.test(location.search)) history.replaceState(null, "", location.pathname + location.hash);
+  let r = null; try { r = sessionStorage.getItem("alh-refreshed"); sessionStorage.removeItem("alh-refreshed"); } catch {}
+  if (r) setTimeout(() => toast(`✓ App refreshed${r === "full" ? " (full reset)" : ""} · updated ${esc(appBuilt().txt)}`), 600);
+  if (appOK) {
+    addEventListener("load", () => setTimeout(appAutoCheck, 6000));
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") appAutoCheck(); });
+  }
+})();
+
 /* ---------- Verbs & nouns: every verb and noun in the lessons (data/vocab.json; build.py adds days, first phrase, word clip) ---------- */
 const WK = {v: {title: "Verbs", ar: "أَفْعَالْ", ta: "வினைச்சொற்கள்"}, n: {title: "Nouns", ar: "أَسْمَاءْ", ta: "பெயர்ச்சொற்கள்"}, a: {title: "Describing words", ar: "صِفَاتْ", ta: "பெயரடைகள்"}};
 const WHUES = ["var(--coral)", "var(--teal)", "var(--indigo)", "var(--sand)", "var(--green)"];
@@ -2117,12 +2228,12 @@ function drawerOpen(on){
 }
 const drFold = new Set();  // Cheat sheets / On the go lists in the menu: closed until opened
 function renderDrawer(){
-  const quiz = mode === "quiz", mats = mode === "materials", shs = mode === "sheets", trk = mode === "tracker", wds = mode === "words", off = mode === "offline";
-  $("#mcur").innerHTML = off ? `<b>Install & offline</b><small>Learn with no internet</small>` : wds ? `<b>Verbs & nouns</b><small>${VOCAB.length} words</small>` : trk ? `<b>Tracker</b><small>What you did each day</small>` : quiz ? `<b>Quiz</b><small>Pick days · score</small>` : mats ? `<b>Materials</b><small>PDFs & videos</small>` : shs ? `<b>${SETS[shSet].title}</b><small>${SETS[shSet].sub}</small>` : `<b>Day ${cur.day}</b><small>${esc(cur.title)}</small>`;
+  const quiz = mode === "quiz", mats = mode === "materials", shs = mode === "sheets", trk = mode === "tracker", wds = mode === "words", off = mode === "offline", set = mode === "settings";
+  $("#mcur").innerHTML = set ? `<b>Settings</b><small>Refresh · display</small>` : off ? `<b>Install & offline</b><small>Learn with no internet</small>` : wds ? `<b>Verbs & nouns</b><small>${VOCAB.length} words</small>` : trk ? `<b>Tracker</b><small>What you did each day</small>` : quiz ? `<b>Quiz</b><small>Pick days · score</small>` : mats ? `<b>Materials</b><small>PDFs & videos</small>` : shs ? `<b>${SETS[shSet].title}</b><small>${SETS[shSet].sub}</small>` : `<b>Day ${cur.day}</b><small>${esc(cur.title)}</small>`;
   $("#drQuizMode").setAttribute("aria-pressed", document.body.classList.contains("quiz"));
   $("#drOpen").setAttribute("aria-pressed", $("#openBtn")?.getAttribute("aria-pressed") === "true");
-  $("#drSecTitle").textContent = off ? "Install & offline" : wds ? `Verbs & nouns · ${WK[wKind].title}` : trk ? "Tracker" : quiz ? "Quiz" : mats ? "Materials" : shs ? SETS[shSet].title : `Day ${cur.day} · sections`;
-  $("#drSections").innerHTML = off ? `<button class="dr-link sec" type="button" data-offline="1"><span class="n">📲</span><span class="t"><b>Install & offline</b><small>Save audio, pictures, PDFs</small></span></button>` : wds ? wGroups(wKind).map((g, i) => `<button class="dr-link sec" type="button" data-wgo="${esc(g.replace(/\W+/g, "-"))}" style="--dc:${WHUES[i % WHUES.length]}"><span class="n">${i+1}</span><span class="t"><b>${esc(g)}</b><small>${VOCAB.filter(e => e.k === wKind && e.g === g).length} ${WK[wKind].title.toLowerCase()}</small></span></button>`).join("")
+  $("#drSecTitle").textContent = set ? "Settings" : off ? "Install & offline" : wds ? `Verbs & nouns · ${WK[wKind].title}` : trk ? "Tracker" : quiz ? "Quiz" : mats ? "Materials" : shs ? SETS[shSet].title : `Day ${cur.day} · sections`;
+  $("#drSections").innerHTML = set ? `<button class="dr-link sec" type="button" data-apprefresh="1"><span class="n">🔄</span><span class="t"><b>Refresh the whole app</b><small>Get the newest days now</small></span></button>` : off ? `<button class="dr-link sec" type="button" data-offline="1"><span class="n">📲</span><span class="t"><b>Install & offline</b><small>Save audio, pictures, PDFs</small></span></button>` : wds ? wGroups(wKind).map((g, i) => `<button class="dr-link sec" type="button" data-wgo="${esc(g.replace(/\W+/g, "-"))}" style="--dc:${WHUES[i % WHUES.length]}"><span class="n">${i+1}</span><span class="t"><b>${esc(g)}</b><small>${VOCAB.filter(e => e.k === wKind && e.g === g).length} ${WK[wKind].title.toLowerCase()}</small></span></button>`).join("")
     : trk ? DAYS_NEWEST().map(d => `<button class="dr-link sec" type="button" data-drtk="${d.day}" style="--dc:${dayColor(d)}"><span class="n">${tkFull(d) ? "✓" : d.day}</span><span class="t"><b>Day ${d.day}</b><small>${tkDone(d)}/${tkItems(d).length} ticked</small></span></button>`).join("")
     : quiz ? `<button class="dr-link sec" type="button" data-drq="1"><span class="n">🎯</span><span class="t"><b>Quiz setup</b><small>Choose days and start</small></span></button>`
     : shs ? setSheets(shSet).map((s, i) => `<button class="dr-link sec" type="button" data-sheet="${esc(s.id)}" style="--dc:${shColor(s)}"><span class="n">${i+1}</span><span class="t"><b>${esc(s.title)}</b><small>${esc(s.group)} · ${s.rows.length} rows</small></span>${s.ar ? `<span class="ar" lang="ar">${esc(s.ar.split(" ")[0])}</span>` : ""}</button>`).join("")
@@ -2132,7 +2243,7 @@ function renderDrawer(){
       + `<button class="dr-link sec" type="button" data-drq="day"><span class="n">🎯</span><span class="t"><b>Quiz this day</b><small>10 random questions</small></span></button>`;
   $("#drDays").innerHTML = DAYS_NEWEST().map(d => `<button class="dr-link" type="button" data-drd="${d.day}" aria-current="${mode === "day" && cur.day === d.day}" style="--dc:${dayColor(d)}">${icon(d.icon)}
       <span class="t"><b>Day ${d.day}</b><small>${esc(d.title)}</small></span><span class="pc">🎧${heardIn(d)}/${d.audios.length}</span></button>`).join("") +
-    `<p class="dr-more">Tracker · Quiz · Words · Materials · Sheets · Offline</p>` +
+    `<p class="dr-more">Tracker · Quiz · Words · Materials · Sheets · Offline · Settings</p>` +
     `<button class="dr-link" type="button" data-tracker="1" aria-current="${trk}" style="--dc:var(--green)">${icon("calendar")}<span class="t"><b>Activity tracker</b><small>${DAYS.filter(tkFull).length}/${DAYS.length} days done</small></span></button>` +
     `<button class="dr-link" type="button" data-drq="1" aria-current="${quiz}" style="--dc:var(--coral)">${icon("target")}<span class="t"><b>Quiz</b><small>Pick one or more days</small></span></button>` +
     (VOCAB.length ? `<button class="dr-link" type="button" data-words="1" aria-current="${wds}" style="--dc:var(--indigo)">${icon("book")}<span class="t"><b>Verbs & nouns</b><small>${VOCAB.filter(e => e.k === "v").length} verbs · ${VOCAB.filter(e => e.k === "n").length} nouns · ${VOCAB.filter(e => e.k === "a").length} describing</small></span></button>` : "") +
@@ -2140,7 +2251,8 @@ function renderDrawer(){
     SHEET_SETS.map(k => `<div class="dr-fold${drFold.has(k) ? " open" : ""}"><div class="dr-frow"><button class="dr-link" type="button" data-sheets="${k}" aria-current="${shs && shSet === k}" style="--dc:${SETS[k].color}">${icon(SETS[k].icon)}<span class="t"><b>${SETS[k].title}</b><small>${SETS[k].sub} · ${setSheets(k).length} sheets</small></span></button>
       <button class="dr-chev" type="button" data-drfold="${k}" aria-expanded="${drFold.has(k)}" aria-label="Show the ${SETS[k].title} list">›</button></div>
       <div class="dr-flist" ${drFold.has(k) ? "" : "hidden"}>${setSheets(k).map(s => `<button class="dr-link sec" type="button" data-sheet="${esc(s.id)}" style="--dc:${shColor(s)}"><span class="t"><b>${esc(s.title)}</b><small>${esc(s.group)}</small></span></button>`).join("")}</div></div>`).join("") +
-    `<button class="dr-link" type="button" data-offline="1" aria-current="${off}" style="--dc:var(--indigo)">${icon("download")}<span class="t"><b>Install & offline</b><small>Learn with no internet</small></span></button>`;
+    `<button class="dr-link" type="button" data-offline="1" aria-current="${off}" style="--dc:var(--indigo)">${icon("download")}<span class="t"><b>Install & offline</b><small>Learn with no internet</small></span></button>` +
+    `<button class="dr-link" type="button" data-settings="1" aria-current="${set}" style="--dc:var(--teal)">${icon("gear")}<span class="t"><b>Settings</b><small>Refresh the app · display</small></span></button>`;
   drawerSync();
 }
 function drawerSync(){
@@ -2354,6 +2466,7 @@ if (location.hash === "#quiz") openQuizSetup(false);
 if (location.hash === "#materials") openMaterials(false);
 if (location.hash === "#tracker") openTracker(false);
 if (location.hash === "#offline") openOffline(false);
+if (location.hash === "#settings") openSettings(false);
 if (location.hash === "#words") openWords(false);
 { const hs = SHEET_SETS.find(k => SETS[k].hash === location.hash); if (hs) openSheets(false, null, hs); }
 </script>
